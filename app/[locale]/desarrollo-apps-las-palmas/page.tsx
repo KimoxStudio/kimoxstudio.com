@@ -5,7 +5,7 @@ const PATH = "/desarrollo-apps-las-palmas";
 
 export const generateMetadata = serviceMetadata(
   PATH,
-  "Desarrollo de apps en Las Palmas — Kimox Studio",
+  "Desarrollo de apps móviles y web en Las Palmas — Kimox Studio",
   "Desarrollo de aplicaciones web y móviles a medida en Las Palmas de Gran Canaria: iOS, Android y web. Apps web desde 1.500 € o 120 €/mes. Respuesta en 24 h.",
 );
 
