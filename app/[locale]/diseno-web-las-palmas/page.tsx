@@ -14,7 +14,7 @@ const CONTENT: ServiceContent = {
   serviceType: "Diseño y desarrollo web",
   h1: "Diseño web en Las Palmas de Gran Canaria",
   lede:
-    "Hacemos webs a medida para negocios de Gran Canaria. Las diseñamos desde cero, con el SEO técnico hecho desde la primera línea, y las pensamos para que tus clientes te llamen, te escriban o reserven. Sin plantillas.",
+    "Hacemos páginas web a medida para negocios de Gran Canaria. Las diseñamos desde cero, con el SEO técnico hecho desde la primera línea, y las pensamos para que tus clientes te llamen, te escriban o reserven. Sin plantillas.",
   priceHint: "Desde 500 € o 80 €/mes · sin IGIC · respuesta en menos de 24 h",
   includes: [
     {

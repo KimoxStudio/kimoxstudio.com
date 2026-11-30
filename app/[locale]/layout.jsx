@@ -29,7 +29,7 @@ const META = {
     ogLocale: 'es_ES',
   },
   en: {
-    title: 'Kimox Studio — Custom Web & App Development',
+    title: 'Kimox Studio — Custom Web & App Development in Las Palmas',
     description:
       'Software studio based in Las Palmas, Canary Islands: custom websites, web and mobile apps and AI consulting, from €80/month. Remote, with clients worldwide.',
     ogTitle: 'Kimox Studio — Software with soul that speaks your language',
