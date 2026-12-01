@@ -14,7 +14,7 @@ body:
   es: |
     Si tienes un pequeño negocio en Las Palmas y dudas entre WordPress y una web a medida, la respuesta depende de quién va a cuidar la web después de publicarla. WordPress encaja si vas a publicar contenido tú mismo con frecuencia y alguien se encarga de actualizar sus plugins. Una web a medida encaja si quieres que cargue rápido, que haga justo lo que necesita tu negocio y que no dependa de piezas de terceros que hay que vigilar.
 
-    Nosotros programamos casi siempre a medida, con Next.js, pero también trabajamos con WordPress: la web de [Alea Las Palmas](https://alealaspalmas.es), la asociación de juegos de rol y de mesa, está hecha en WordPress. Abajo explicamos en qué se diferencian las dos opciones y qué preguntas te ayudan a decidir.
+    Nosotros programamos casi siempre a medida, con Next.js, pero también trabajamos con WordPress si ya lo tienes o lo necesitas. Abajo explicamos en qué se diferencian las dos opciones y qué preguntas te ayudan a decidir.
 
     ## Qué es cada cosa
 

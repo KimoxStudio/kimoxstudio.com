@@ -90,6 +90,8 @@ const PROJECT_DATA = {
       mobile: ["/projects/mymedesp/mobile/1.webp", "/projects/mymedesp/mobile/2.webp", "/projects/mymedesp/mobile/3.webp"],
     },
   },
+  // Not listed anywhere for now: the site is in maintenance and moving to
+  // Next.js. Update the data and screenshots before listing it again.
   alea: {
     name: "Alea Las Palmas",
     url: "alealaspalmas.es",

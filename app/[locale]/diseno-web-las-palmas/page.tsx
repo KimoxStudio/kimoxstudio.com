@@ -67,12 +67,12 @@ const CONTENT: ServiceContent = {
   local: {
     title: "Un estudio de Las Palmas",
     paragraphs: [
-      "Kimox Studio tiene su base en Las Palmas de Gran Canaria. Hemos hecho webs para negocios de la ciudad como la Cafetería Bonita Vida, en Schamann, el centro Patri Santana Estética o la asociación Alea Las Palmas.",
+      "Kimox Studio tiene su base en Las Palmas de Gran Canaria. Hemos hecho webs para negocios de la ciudad como la Cafetería Bonita Vida, en Schamann, o el centro Patri Santana Estética.",
       "Trabajamos con negocios de toda Gran Canaria, y de fuera de la isla, en remoto, así que no tienes que desplazarte. Hablas directamente con quien diseña y programa tu web: no subcontratamos ni tenemos vendedores.",
     ],
   },
   projectsTitle: "Webs que hemos hecho.",
-  projects: ["bonitaVida", "patriSantana", "alea"],
+  projects: ["bonitaVida", "patriSantana"],
   faq: [
     {
       q: "¿Cuánto cuesta una página web en Las Palmas?",
@@ -92,7 +92,7 @@ const CONTENT: ServiceContent = {
     },
     {
       q: "¿Hacéis webs en WordPress?",
-      a: "Normalmente programamos la web a medida con Next.js, que da webs más rápidas. Si ya tienes un WordPress o lo necesitas, también trabajamos con él: la web de Alea Las Palmas está hecha en WordPress.",
+      a: "Normalmente programamos la web a medida con Next.js, que da webs más rápidas. Si ya tienes un WordPress o lo necesitas, también trabajamos con él.",
     },
     {
       q: "Ya tengo una web. ¿Podéis rehacerla o mantenerla?",

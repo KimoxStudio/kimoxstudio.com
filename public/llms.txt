@@ -25,7 +25,6 @@ No empezamos un proyecto buscando qué plantilla encaja. Primero entendemos el p
 - [Cafetería Bonita Vida](https://cafeteriabonitavida.com): web de la cafetería y repostería marroquí del barrio de Schamann, con carta online, galería del local, catering y reseñas de Google integradas.
 - [Holovisor](https://holovisor.app): escáner de cartas Pokémon TCG. Reconoce la carta con la cámara en cualquier idioma, sigue su valor con precios de Cardmarket y guarda la colección.
 - [Mymedesp](https://mymedesp.com): plataforma de recetas y planificación de menús. Importa recetas desde redes sociales o cualquier web, arma el menú semanal y genera la lista de la compra automáticamente.
-- [Alea Las Palmas](https://alealaspalmas.es): web de la asociación cultural de juegos de rol, mesa, wargames y miniaturas de Las Palmas, con eventos y directorio de tiendas y locales colaboradores.
 - [Patri Santana Estética](https://www.patrisantanaestetica.com): sitio para un centro de belleza y bienestar en Las Palmas de Gran Canaria, con presentación de servicios y contacto directo.
 - [RachaFit](https://rachafit.com): diario de entrenamiento social para gimnastas y corredores. Registro rápido, progreso con gráficos, rachas y competición amistosa.
 

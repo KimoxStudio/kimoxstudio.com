@@ -373,7 +373,7 @@ export default function HomePage() {
             ja: "私たちが手がけたプロジェクト。",
           },
           viewSite: { es: "Visitar →", en: "Visit →", ja: "訪問 →" },
-          items: projectItems(["bonitaVida", "holovisor", "mymedesp", "alea", "patriSantana", "rachafit"]),
+          items: projectItems(["bonitaVida", "holovisor", "mymedesp", "patriSantana", "rachafit"]),
         }}
         node={stubNode("work", "project-list")}
       />
