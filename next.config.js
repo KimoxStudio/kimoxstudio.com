@@ -19,6 +19,9 @@ const nextConfig = {
   //     each Spanish page has exactly one public URL (no duplicate content).
   async redirects() {
     return [
+      // Printed on the studio T-shirts as a QR (HTTPS://KIMOXSTUDIO.COM/C).
+      // Never remove it; change the destination instead, so keep it temporary.
+      { source: '/c', destination: '/?utm_source=camiseta&utm_medium=qr', permanent: false },
       { source: '/es', destination: '/', permanent: true },
       { source: '/es/:path*', destination: '/:path*', permanent: true },
     ];
