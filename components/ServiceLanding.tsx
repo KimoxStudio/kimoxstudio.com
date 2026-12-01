@@ -21,6 +21,8 @@ export type ServiceContent = {
   h1: string;
   lede: string;
   priceHint: string;
+  /** Main button; defaults to asking for a quote. */
+  ctaLabel?: string;
   includes: { title: string; body: string }[];
   prices: { name: string; body: string; oneOff: string; monthly: string }[];
   priceNote?: string;
@@ -29,6 +31,8 @@ export type ServiceContent = {
   local: { title: string; paragraphs: string[] };
   projectsTitle: string;
   projects: ProjectKey[];
+  /** Replaces the first question's options in the contact form. */
+  needs?: string[];
   faq: { q: string; a: string }[];
 };
 
@@ -79,7 +83,7 @@ export default function ServiceLanding({ content: c }: { content: ServiceContent
             <p className="svc-lede">{c.lede}</p>
             <div className="svc-ctas">
               <a href="#contact" className="btn-primary">
-                <span>Pedir presupuesto</span>
+                <span>{c.ctaLabel ?? "Pedir presupuesto"}</span>
                 <span className="arr">↗</span>
               </a>
               <a href={whatsapp} className="btn-secondary" target="_blank" rel="noopener noreferrer">
@@ -181,7 +185,10 @@ export default function ServiceLanding({ content: c }: { content: ServiceContent
           node={node("faq", "faq")}
         />
 
-        <ContactSectionComponent props={CONTACT_PROPS} node={node("contact", "contact-section")} />
+        <ContactSectionComponent
+          props={c.needs ? { ...CONTACT_PROPS, needs: { ...CONTACT_PROPS.needs, es: c.needs } } : CONTACT_PROPS}
+          node={node("contact", "contact-section")}
+        />
       </main>
       <FooterWordmarkComponent props={FOOTER_PROPS} node={node("footer", "footer-wordmark")} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(c) }} />
