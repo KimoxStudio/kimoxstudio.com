@@ -9,12 +9,12 @@ category:
   en: "Business"
   ja: "ビジネス"
 title:
-  es: "Cuánto cuesta una página web en Gran Canaria: precios reales y qué cambia el precio."
-  en: "How much does a website cost in Gran Canaria: real prices and what changes them."
+  es: "Cuánto cuesta una página web en Gran Canaria: precios reales."
+  en: "How much does a website cost in Gran Canaria: real prices."
   ja: "グラン・カナリア島でウェブサイトを作るといくら？ 実際の料金と、価格を左右するもの。"
 excerpt:
-  es: "En Kimox Studio, una landing page cuesta desde 500 € (u 80 €/mes) y una web con base de datos y panel desde 1.500 € (o 120 €/mes), sin IGIC; a partir de ahí, el precio depende de lo que tenga que hacer la web."
-  en: "At Kimox Studio, a landing page starts at €500 (or €80/month) and a website with a database and admin panel at €1,500 (or €120/month), IGIC not included; beyond that, the price depends on what the site has to do."
+  es: "En Kimox Studio, una landing page cuesta desde 500 € (u 80 €/mes) y una web con base de datos y panel desde 1.500 € (o 120 €/mes), sin IGIC."
+  en: "At Kimox Studio, a landing page starts at €500 (or €80/month) and a website with a database and admin panel at €1,500 (or €120/month), IGIC not included."
   ja: "Kimox Studioでは、ランディングページは500ユーロ（または月80ユーロ）から、データベースと管理画面付きのウェブサイトは1,500ユーロ（または月120ユーロ）から（IGIC別）。そこから先は、サイトに何をさせるかで決まります。"
 body:
   es: |

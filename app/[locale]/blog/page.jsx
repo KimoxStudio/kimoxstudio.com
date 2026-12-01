@@ -3,13 +3,13 @@ import { getFeaturedAndOthers } from '@/lib/posts';
 import { BASE_URL, OG_LOCALES, languageAlternates, localeUrl } from '@/lib/urls';
 import BlogClient from '@/components/BlogClient';
 
-// Localized index metadata — same copy as BlogClient's hero (existing site
-// copy, not new text).
+// Localized index metadata — based on BlogClient's hero copy; the Spanish one
+// names Las Palmas and the pricing article for local searches.
 const META = {
   es: {
-    title: 'Blog de desarrollo web y SEO — Kimox Studio',
+    title: 'Blog de diseño y desarrollo web en Las Palmas — Kimox Studio',
     description:
-      'Cuaderno del estudio: notas técnicas sobre desarrollo web, SEO, diseño de producto y migraciones.',
+      'Cuaderno de un estudio de Las Palmas de Gran Canaria: cuánto cuesta una página web, notas técnicas sobre desarrollo web, SEO, diseño de producto y migraciones.',
   },
   en: {
     title: 'Web Development & SEO Blog — Kimox Studio',
