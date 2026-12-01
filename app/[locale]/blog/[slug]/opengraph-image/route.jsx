@@ -1,7 +1,7 @@
 import { ImageResponse } from 'next/og';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { getAllPosts, getPost } from '@/lib/posts';
+import { getPost, getPostsFor } from '@/lib/posts';
 import { LOCALES } from '@/lib/urls';
 
 // Per-post OG image: same poster system as the site-wide app/opengraph-image.jsx
@@ -22,7 +22,7 @@ const size = { width: 1200, height: 630 };
 
 export function generateStaticParams() {
   return LOCALES.flatMap((locale) =>
-    getAllPosts().map((p) => ({ locale, slug: p.slug }))
+    getPostsFor(locale).map((p) => ({ locale, slug: p.slug }))
   );
 }
 
@@ -38,7 +38,7 @@ const LABEL = {
 
 export async function GET(request, { params }) {
   const { locale, slug } = await params;
-  const post = getPost(slug);
+  const post = getPost(slug, locale);
   // Unknown slug: 404, matching the sibling page's notFound() — don't render
   // a 200 image with the raw slug as the title.
   if (!post) return new Response('Not Found', { status: 404 });

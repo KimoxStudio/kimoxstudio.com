@@ -1,4 +1,4 @@
-import { getAllPosts } from '../lib/posts';
+import { getAllPosts, postLocales } from '../lib/posts';
 import { LOCALES, languageAlternates, localeUrl } from '../lib/urls';
 import { SERVICE_PAGES } from '../lib/service-pages';
 
@@ -9,12 +9,14 @@ export default function sitemap() {
   const posts = getAllPosts();
   const latestPostDate = posts[0]?.date ? new Date(posts[0].date) : new Date();
 
-  const perLocale = (path, extra) =>
-    LOCALES.map((locale) => ({
+  const perLocale = (path, extra, locales = LOCALES) => {
+    const languages = languageAlternates(path, locales);
+    return locales.map((locale) => ({
       url: localeUrl(locale, path),
-      alternates: { languages: languageAlternates(path) },
+      ...(languages && { alternates: { languages } }),
       ...extra,
     }));
+  };
 
   return [
     ...perLocale('/', { changeFrequency: 'monthly', priority: 1 }),
@@ -34,7 +36,7 @@ export default function sitemap() {
         lastModified: post.date ? new Date(post.date) : undefined,
         changeFrequency: 'yearly',
         priority: 0.6,
-      })
+      }, postLocales(post))
     ),
   ];
 }

@@ -20,13 +20,13 @@ function dedent(s) {
   return min > 0 ? lines.map((l) => l.slice(min)).join('\n') : s;
 }
 
-export default function BlogPostClient({ post }) {
+export default function BlogPostClient({ post, hideLangSwitch }) {
   const [lang] = useLang();
   useBlogCursor();
 
   return (
     <>
-      <Nav lang={lang} mode="post" activeBlog />
+      <Nav lang={lang} mode="post" activeBlog hideLangSwitch={hideLangSwitch} />
       <main>
       <article>
         <div className="wrap" style={{ paddingTop: 48, paddingBottom: 24 }}>

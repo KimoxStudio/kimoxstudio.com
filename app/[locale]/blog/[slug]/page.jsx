@@ -1,12 +1,12 @@
 import '../blog.css';
 import { notFound } from 'next/navigation';
-import { getAllPosts, getPost } from '@/lib/posts';
+import { getPost, getPostsFor, postLocales } from '@/lib/posts';
 import { BASE_URL, OG_LOCALES, ORG_ID, WEBSITE_ID, languageAlternates, localeUrl } from '@/lib/urls';
 import { serializeJsonLd } from '@/lib/jsonld';
 import BlogPostClient from '@/components/BlogPostClient';
 
-export function generateStaticParams() {
-  return getAllPosts().map((p) => ({ slug: p.slug }));
+export function generateStaticParams({ params }) {
+  return getPostsFor(params.locale).map((p) => ({ slug: p.slug }));
 }
 
 const SUFFIX = ' — Kimox Studio';
@@ -25,7 +25,7 @@ function pageTitle(title) {
 
 export async function generateMetadata({ params }) {
   const { locale, slug } = await params;
-  const post = getPost(slug);
+  const post = getPost(slug, locale);
   if (!post) return {};
   const title = post.title?.[locale] || post.title?.es || post.slug;
   const description = post.excerpt?.[locale] || post.excerpt?.es;
@@ -45,7 +45,7 @@ export async function generateMetadata({ params }) {
     description,
     alternates: {
       canonical: localeUrl(locale, path),
-      languages: languageAlternates(path),
+      languages: languageAlternates(path, postLocales(post)),
     },
     openGraph: {
       title,
@@ -68,7 +68,7 @@ export async function generateMetadata({ params }) {
 
 export default async function Page({ params }) {
   const { locale, slug } = await params;
-  const post = getPost(slug);
+  const post = getPost(slug, locale);
   if (!post) notFound();
 
   // BlogPosting + BreadcrumbList structured data — only facts from the post's
@@ -123,7 +123,7 @@ export default async function Page({ params }) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: articleJsonLd }}
       />
-      <BlogPostClient post={post} />
+      <BlogPostClient post={post} hideLangSwitch={postLocales(post).length < 2} />
     </>
   );
 }

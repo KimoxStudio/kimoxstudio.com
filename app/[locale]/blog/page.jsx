@@ -75,7 +75,8 @@ const card = (p) =>
     excerpt: p.excerpt,
   };
 
-export default function Page() {
-  const { featured, others } = getFeaturedAndOthers();
+export default async function Page({ params }) {
+  const { locale } = await params;
+  const { featured, others } = getFeaturedAndOthers(locale);
   return <BlogClient featured={card(featured)} others={others.map(card)} />;
 }
