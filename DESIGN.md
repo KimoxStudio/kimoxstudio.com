@@ -212,8 +212,9 @@ Fixed at top (`z-index 50`), `--nav-bg` with `backdrop-filter: blur(14px)`, bott
 
 ### Chips and tags
 
-- Interactive chip (`.svc-extras .tag`, `.budget-chips button`, `.filters button`): mono 11–12, `padding 8–9px 14px`, `border 1px --rule-2`, `--ink-2`. On `hover` the border and text turn `--orange` (or it fills). Active: `bg --orange`, text `--bg`.
-- Billing switch (`.billing-toggle` buttons in `PricingTableComponent`): same chip as `.budget-chips button`, uppercase, `aria-pressed` drives the active state. `.svc-note` below the table: mono 11, `--ink-3`.
+- Interactive chip (`.svc-extras .tag`, `.filters button`): mono 11–12, `padding 8–9px 14px`, `border 1px --rule-2`, `--ink-2`. On `hover` the border and text turn `--orange` (or it fills). Active: `bg --orange`, text `--bg`.
+- Contact form (`ContactSectionComponent`): three steps, one question visible at a time (need, budget, reply channel). `.step-count` mono 11, `.step-title` Familjen 700/32, `.step-chips button` is the chip at mono 12 with `min-height: 44px` and `aria-pressed`, `.step-link` (back, skip) is mono 12 `--ink-2`. Focus moves to the step title on every change. Step 3 stays mounted so going back keeps what was typed. Errors (`.field-error`, `--orange`, prefixed with `!`) sit under their field.
+- Billing switch (`.billing-toggle` buttons in `PricingTableComponent`): same chip, uppercase, `aria-pressed` drives the active state. `.svc-note` below the table: mono 11, `--ink-3`.
 - Secondary price line (`.svc-row .price-cell .alt`): under `sin IGIC`, names the OTHER billing mode (`o 500 € en pago único` while Monthly is selected, `o 80 €/mes` while One-off is). Mono 11 (13 at ≤640), `--ink-2`, no accent, so the main price stays the single accent element. It exists so both prices are in the server HTML for crawlers; the toggle behaves as before.
 - Static tag (project or team technologies): mono 10, `padding 4px 8–9px`, `border 1px --rule-2`, `--ink-3` or `--ink-2`.
 
