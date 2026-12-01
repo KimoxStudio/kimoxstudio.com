@@ -181,9 +181,9 @@ export default function HomePage() {
               },
               title: { es: "Aplicaciones web", en: "Web applications", ja: "ウェブアプリケーション" },
               body: {
-                es: "Apps web completas con base de datos, autenticación y panel propio. Como Mymedesp o Holovisor.",
-                en: "Full web apps with database, auth and admin panel. Like Mymedesp or Holovisor.",
-                ja: "データベース、認証、管理画面を備えた本格的なウェブアプリ。Mymedesp や Holovisor のような。",
+                es: "Apps web completas con base de datos, autenticación y panel propio, como Mymedesp o Holovisor. También tiendas online.",
+                en: "Full web apps with database, auth and admin panel, like Mymedesp or Holovisor. Online stores too.",
+                ja: "データベース、認証、管理画面を備えた本格的なウェブアプリ。Mymedesp や Holovisor のような。オンラインストアも承ります。",
               },
               bullets: {
                 es: ["Stack moderno", "Escalable", "Hosting incluido el primer año"],

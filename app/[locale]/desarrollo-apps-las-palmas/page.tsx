@@ -22,8 +22,8 @@ const CONTENT: ServiceContent = {
       body: "Desarrollo multiplataforma nativo para iOS, Android y escritorio cuando tiene sentido.",
     },
     {
-      title: "Aplicaciones web y PWA",
-      body: "Apps que se usan desde el navegador y se instalan en el móvil, como Holovisor, que reconoce cartas con la cámara.",
+      title: "Aplicaciones web, tiendas online y PWA",
+      body: "Apps que se usan desde el navegador y se instalan en el móvil, como Holovisor, que reconoce cartas con la cámara. También tiendas online.",
     },
     {
       title: "Base de datos, usuarios y panel",
@@ -45,7 +45,7 @@ const CONTENT: ServiceContent = {
   prices: [
     {
       name: "Aplicación web",
-      body: "App web completa con base de datos, autenticación y panel propio, como Mymedesp u Holovisor. Hosting incluido el primer año.",
+      body: "App web completa con base de datos, autenticación y panel propio, como Mymedesp u Holovisor. También tiendas online. Hosting incluido el primer año.",
       oneOff: "1.500 €",
       monthly: "o 120 €/mes",
     },

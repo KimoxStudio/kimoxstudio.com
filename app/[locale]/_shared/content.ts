@@ -194,9 +194,9 @@ export const CONTACT_PROPS = {
   stepNeed: { es: "¿Qué necesitas?", en: "What do you need?", ja: "何が必要ですか？" },
   stepReply: { es: "¿Cómo te respondemos?", en: "How should we reply?", ja: "どのようにお返事しましょうか？" },
   needs: {
-    es: ["Una página web", "Una app o aplicación web", "IA para mi empresa", "Otra cosa"],
-    en: ["A website", "An app or web application", "AI for my business", "Something else"],
-    ja: ["ウェブサイト", "アプリ・ウェブアプリ", "会社のためのAI", "その他"],
+    es: ["Una página web", "Una tienda online", "Una app o aplicación web", "IA para mi empresa", "Otra cosa"],
+    en: ["A website", "An online store", "An app or web application", "AI for my business", "Something else"],
+    ja: ["ウェブサイト", "オンラインストア", "アプリ・ウェブアプリ", "会社のためのAI", "その他"],
   },
   fieldName: { es: "Tu nombre", en: "Your name", ja: "お名前" },
   fieldEmail: { es: "Tu email", en: "Your email", ja: "メールアドレス" },
