@@ -33,7 +33,10 @@ No empezamos un proyecto buscando qué plantilla encaja. Primero entendemos el p
 - ¿Qué es Kimox Studio? Un estudio independiente de software con base en Las Palmas de Gran Canaria: webs, apps web y móviles a medida, sin plantillas, y consultoría de IA. Remoto, con clientes de cualquier país.
 - ¿Cuánto cuesta una landing page? Desde 80€/mes o 500€ en pago único, sin IGIC. Incluye diseño a medida, SEO técnico y entrega en 2-3 semanas.
 - ¿Cuánto cuesta una aplicación web? Desde 120€/mes o desde 1.500€ en pago único, sin IGIC; depende de las funcionalidades finales.
-- ¿Qué es "web y apps como servicio"? Tu web o app por una cuota mensual (diseño y desarrollo, hosting, mantenimiento, soporte y evolución), con un compromiso mínimo al empezar y mes a mes después.
+- ¿Cuánto cuesta una app móvil? Las apps móviles, los SaaS y las plataformas complejas se presupuestan a medida según sus funcionalidades. Desarrollo multiplataforma nativo para iOS, Android y escritorio.
+- ¿Hacéis tiendas online? Sí: una tienda online o una web con panel empieza en 1.500€ en pago único o 120€/mes, sin IGIC.
+- ¿Hacéis webs en WordPress? Normalmente programamos la web a medida con Next.js, que da webs más rápidas. Si ya tienes un WordPress o lo necesitas, también trabajamos con él.
+- ¿Qué es "web y apps como servicio"?Tu web o app por una cuota mensual (diseño y desarrollo, hosting, mantenimiento, soporte y evolución), con un compromiso mínimo al empezar y mes a mes después.
 - ¿Ofrecéis consultoría de IA? Sí: diagnóstico, formación, implantación y acompañamiento mensual. Precio a medida; la primera conversación es sin compromiso.
 - ¿Mantenéis proyectos que no habéis hecho vosotros? Sí: mantenimiento de proyectos existentes, migraciones de stack, auditorías SEO técnicas y refactor de código heredado.
 - ¿Trabajáis solo en Canarias? No: remoto con clientes de cualquier país. La web está en español, inglés y japonés.
