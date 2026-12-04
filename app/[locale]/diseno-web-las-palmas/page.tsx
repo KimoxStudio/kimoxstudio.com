@@ -51,7 +51,7 @@ const CONTENT: ServiceContent = {
     },
     {
       name: "Web con base de datos y panel",
-      body: "Una web completa con base de datos, usuarios y un panel propio para gestionar tu contenido o tu negocio. Hosting incluido el primer año.",
+      body: "Una web completa con base de datos, usuarios y un panel propio para gestionar tu contenido o tu negocio. También tiendas online. Hosting incluido el primer año.",
       oneOff: "1.500 €",
       monthly: "o 120 €/mes",
     },
@@ -89,6 +89,10 @@ const CONTENT: ServiceContent = {
     {
       q: "¿Me ayudáis a salir en Google?",
       a: "Sí. Todas nuestras webs llevan el SEO técnico incluido: estructura, velocidad, datos estructurados y sitemap. También hacemos auditorías SEO técnicas de webs que ya existen.",
+    },
+    {
+      q: "¿Hacéis tiendas online?",
+      a: "Sí. Una tienda online, como una web con panel propio, empieza en 1.500 € en pago único o 120 €/mes, sin IGIC. El precio final depende de sus funcionalidades, y te lo decimos antes de empezar.",
     },
     {
       q: "¿Hacéis webs en WordPress?",
