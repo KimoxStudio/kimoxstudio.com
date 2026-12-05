@@ -70,6 +70,10 @@ const CONTENT: ServiceContent = {
       "Kimox Studio tiene su base en Las Palmas de Gran Canaria. Hemos hecho webs para negocios de la ciudad como la Cafetería Bonita Vida, en Schamann, o el centro Patri Santana Estética.",
       "Trabajamos con negocios de toda Gran Canaria, y de fuera de la isla, en remoto, así que no tienes que desplazarte. Hablas directamente con quien diseña y programa tu web: no subcontratamos ni tenemos vendedores.",
     ],
+    links: [
+      { href: "/blog/elegir-estudio-diseno-web-las-palmas", label: "Cómo elegir estudio de diseño web en Las Palmas: criterios, reseñas y precios" },
+      { href: "/blog/wordpress-o-web-a-medida", label: "WordPress o web a medida para un pequeño negocio en Las Palmas: cuál te conviene" },
+    ],
   },
   projectsTitle: "Webs que hemos hecho.",
   projects: ["bonitaVida", "patriSantana"],

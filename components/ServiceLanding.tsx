@@ -28,7 +28,8 @@ export type ServiceContent = {
   priceNote?: string;
   priceLink?: { href: string; label: string };
   steps: { title: string; body: string }[];
-  local: { title: string; paragraphs: string[] };
+  /** `links` point to related blog posts, shown under the paragraphs. */
+  local: { title: string; paragraphs: string[]; links?: { href: string; label: string }[] };
   projectsTitle: string;
   projects: ProjectKey[];
   /** Replaces the first question's options in the contact form. */
@@ -166,6 +167,11 @@ export default function ServiceLanding({ content: c }: { content: ServiceContent
             <div className="svc-local-body">
               {c.local.paragraphs.map((p, i) => (
                 <p key={i}>{p}</p>
+              ))}
+              {c.local.links?.map((l) => (
+                <p key={l.href} className="svc-price-link">
+                  <a href={l.href}>{l.label} →</a>
+                </p>
               ))}
             </div>
           </div>

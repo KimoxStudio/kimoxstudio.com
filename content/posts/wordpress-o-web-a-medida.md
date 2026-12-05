@@ -55,7 +55,7 @@ body:
 
     Con la cuota mensual, el precio cubre el diseño y el desarrollo, el hosting, el mantenimiento técnico, el soporte y las mejoras. Hay un compromiso mínimo al empezar, porque la web se construye desde cero; después sigues mes a mes. En [cuánto cuesta una página web en Gran Canaria](/blog/precio-pagina-web-gran-canaria) explicamos qué sube el precio y cómo se suma el IGIC.
 
-    Si ya tienes un WordPress, también lo mantenemos o lo migramos a otra tecnología. El precio depende del estado en que esté la web, así que primero la revisamos.
+    Si ya tienes un WordPress, también lo mantenemos o lo migramos a otra tecnología (en [WordPress → headless](/blog/wordpress-headless) contamos cómo lo hacemos paso a paso). El precio depende del estado en que esté la web, así que primero la revisamos.
 
     ## Cinco preguntas para decidir
 

@@ -85,6 +85,7 @@
 .svc-price-link { margin: 12px 0 0; font-size: 16px; }
 .svc-price-link a { color: var(--orange); border-bottom: 1px solid var(--orange); transition: opacity .2s; }
 .svc-price-link a:hover { opacity: .7; }
+.svc-local-body p.svc-price-link { font-size: 16px; line-height: 1.5; margin: 0 0 12px; }
 
 .svc-step-list {
   list-style: none; margin: 0; padding: 0;
