@@ -55,6 +55,7 @@ export async function generateMetadata({ params }) {
       locale: OG_LOCALES[locale] ?? OG_LOCALES.es,
       type: 'article',
       publishedTime: post.date,
+      ...(post.updated && { modifiedTime: post.updated }),
       images: [ogImage],
     },
     twitter: {
@@ -88,8 +89,8 @@ export default async function Page({ params }) {
         description: post.excerpt?.[locale] || post.excerpt?.es,
         image: localeUrl(locale, `${path}/opengraph-image`),
         datePublished: post.date,
-        // Posts have no separate "updated" field.
-        dateModified: post.date,
+        // `updated` (optional frontmatter) is set when the figures in a post are revised.
+        dateModified: post.updated || post.date,
         inLanguage: locale,
         mainEntityOfPage: url,
         isPartOf: { '@id': WEBSITE_ID },

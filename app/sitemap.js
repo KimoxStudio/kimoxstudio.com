@@ -33,7 +33,7 @@ export default function sitemap() {
     }),
     ...posts.flatMap((post) =>
       perLocale(`/blog/${post.slug}`, {
-        lastModified: post.date ? new Date(post.date) : undefined,
+        lastModified: post.updated || post.date ? new Date(post.updated || post.date) : undefined,
         changeFrequency: 'yearly',
         priority: 0.6,
       }, postLocales(post))

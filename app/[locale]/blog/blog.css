@@ -367,6 +367,31 @@
   border-top: 1px solid var(--rule);
   margin: 2em 0;
 }
+.post-table {
+  margin: 1.6em 0;
+  overflow-x: auto;
+}
+.post-body table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85em;
+}
+.post-body th, .post-body td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+.post-body th {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.8em;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  border-bottom-color: var(--rule-2);
+}
+.post-body td { color: var(--ink-2); }
 
 /* ── Footer ── */
 footer.bot {
