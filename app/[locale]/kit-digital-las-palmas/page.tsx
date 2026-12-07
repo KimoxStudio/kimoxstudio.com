@@ -10,7 +10,7 @@ const PATH = "/kit-digital-las-palmas";
 export const generateMetadata = serviceMetadata(
   PATH,
   "Kit Digital en Las Palmas: tu web o tienda — Kimox Studio",
-  "Prepara tu Kit Digital en Las Palmas de Gran Canaria. Hacemos tu web o tienda online y nuestro agente digitalizador lleva el trámite. Te avisamos cuando abra.",
+  "Kit Digital en Las Palmas de Gran Canaria: la convocatoria está cerrada y te avisamos cuando abra. O haz ya tu web, desde 500 € o 80 €/mes, sin IGIC.",
 );
 
 const CONTENT: ServiceContent = {
