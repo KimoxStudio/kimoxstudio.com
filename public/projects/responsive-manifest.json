@@ -177,5 +177,53 @@
         "why": "Modo demo: estadísticas con la racha, el volumen semanal y las gráficas de progresión por ejercicio."
       }
     ]
+  },
+  "misopos": {
+    "desktop": [
+      "/projects/misopos/desktop/1.webp",
+      "/projects/misopos/desktop/2.webp"
+    ],
+    "tablet": [
+      "/projects/misopos/tablet/1.webp",
+      "/projects/misopos/tablet/2.webp"
+    ],
+    "mobile": [
+      "/projects/misopos/mobile/1.webp",
+      "/projects/misopos/mobile/2.webp"
+    ],
+    "views": [
+      {
+        "url": "https://www.misopos.app/",
+        "why": "Landing: 'Practica con exámenes cuando los necesites', con una pregunta de test de ejemplo y la nota media."
+      },
+      {
+        "url": "https://www.misopos.app/#landing-features-title",
+        "why": "Sección pública 'Qué encontrarás dentro': banco de preguntas por tema, simulacros con tiempo, métricas, racha, modo refuerzo y justificación de cada respuesta."
+      }
+    ]
+  },
+  "pokexia": {
+    "desktop": [
+      "/projects/pokexia/desktop/1.webp",
+      "/projects/pokexia/desktop/2.webp"
+    ],
+    "tablet": [
+      "/projects/pokexia/tablet/1.webp",
+      "/projects/pokexia/tablet/2.webp"
+    ],
+    "mobile": [
+      "/projects/pokexia/mobile/1.webp",
+      "/projects/pokexia/mobile/2.webp"
+    ],
+    "views": [
+      {
+        "url": "https://pokexia.com/",
+        "why": "Landing: la promesa (escanear tus cartas Pokémon gratis y ver cuánto valen) junto a una carta real con su precio de Cardmarket, y las funciones de la colección."
+      },
+      {
+        "url": "https://pokexia.com/cards/sv03.5-199",
+        "why": "Ficha de carta: precio de Cardmarket con su tendencia, media a 30 días, precio desde y el histórico de precios en gráfica."
+      }
+    ]
   }
 }
