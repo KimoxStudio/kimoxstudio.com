@@ -21,8 +21,9 @@ export default function sitemap() {
   return [
     ...perLocale('/', { changeFrequency: 'monthly', priority: 1 }),
     // Spanish-only service pages: no /en or /ja variant, so no alternates.
-    ...SERVICE_PAGES.map(({ path }) => ({
+    ...SERVICE_PAGES.map(({ path, updated }) => ({
       url: localeUrl('es', path),
+      ...(updated && { lastModified: new Date(updated) }),
       changeFrequency: 'monthly',
       priority: 0.9,
     })),

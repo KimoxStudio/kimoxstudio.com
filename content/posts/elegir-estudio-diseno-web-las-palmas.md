@@ -9,9 +9,9 @@ category:
   en: "Business"
   ja: "ビジネス"
 title:
-  es: "Cómo elegir estudio de diseño web en Las Palmas: criterios, reseñas y precios."
-  en: "How to choose a web design studio in Las Palmas: criteria, reviews and prices."
-  ja: "ラス・パルマスでウェブ制作スタジオを選ぶには：基準、レビュー、料金。"
+  es: "Cómo elegir estudio de diseño web en Las Palmas: 4 criterios."
+  en: "How to choose a web design studio in Las Palmas: 4 criteria."
+  ja: "ラス・パルマスでウェブ制作スタジオを選ぶ4つの基準。"
 excerpt:
   es: "Para elegir estudio de diseño web en Las Palmas, abre las webs que ha hecho, comprueba sus reseñas, pide un precio por escrito que aclare el IGIC y el hosting, y pregunta quién va a programar tu web."
   en: "To choose a web design studio in Las Palmas, open the sites it has built, check its reviews, ask for a written price that spells out IGIC and hosting, and ask who will actually build your site."

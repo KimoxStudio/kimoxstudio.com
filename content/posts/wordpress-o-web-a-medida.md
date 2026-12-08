@@ -7,7 +7,7 @@ featured: false
 category:
   es: "Negocio"
 title:
-  es: "WordPress o web a medida para un pequeño negocio en Las Palmas: cuál te conviene."
+  es: "WordPress o web a medida en Las Palmas: cuál te conviene."
 excerpt:
   es: "WordPress te conviene si vas a publicar contenido tú mismo a menudo y tienes quien lo actualice; una web a medida, si quieres una web rápida, con poco mantenimiento y que haga exactamente lo que necesita tu negocio."
 body:
