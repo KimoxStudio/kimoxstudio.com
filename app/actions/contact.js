@@ -4,19 +4,38 @@ import { headers } from 'next/headers';
 import { z } from 'zod';
 import { Resend } from 'resend';
 import { checkContactLimit } from '../../lib/ratelimit';
+import { normalizePhone } from '../../lib/phone';
 import { CONTACT_EMAIL } from '../../lib/urls';
 
-const Payload = z.object({
+const Base = z.object({
   name: z.string().trim().min(1).max(120),
-  email: z.string().trim().email().max(200),
+  // What the visitor needs and their budget: both optional chips.
+  need: z.string().trim().max(60).optional().default(''),
   budget: z.string().trim().max(40).optional().default(''),
-  message: z.string().trim().min(8).max(4000),
+  message: z.string().trim().max(4000).optional().default(''),
   // Honeypot — must be empty.
   website: z.string().max(0).optional().default(''),
   // Client timestamp of when the page mounted, set on form load.
   loadedAt: z.coerce.number().int().positive(),
   lang: z.enum(['es', 'en', 'ja']).optional().default('es'),
 });
+
+// How the visitor wants the reply decides which contact detail is required.
+const Payload = z.discriminatedUnion('channel', [
+  Base.extend({
+    channel: z.literal('whatsapp'),
+    phone: z.string().max(40).transform((value, ctx) => {
+      const phone = normalizePhone(value);
+      if (phone) return phone;
+      ctx.addIssue({ code: z.ZodIssueCode.custom, message: 'phone' });
+      return z.NEVER;
+    }),
+  }),
+  Base.extend({
+    channel: z.literal('email'),
+    email: z.string().trim().email().max(200),
+  }),
+]);
 
 const MIN_FILL_SECONDS = 2;
 
@@ -42,9 +61,12 @@ export async function submitContact(_prevState, formData) {
   // 1. Parse + validate (also catches the honeypot via z.max(0)).
   const parsed = Payload.safeParse({
     name: formData.get('name'),
-    email: formData.get('email'),
+    channel: formData.get('channel'),
+    email: formData.get('email') ?? '',
+    phone: formData.get('phone') ?? '',
+    need: formData.get('need') ?? '',
     budget: formData.get('budget') ?? '',
-    message: formData.get('message'),
+    message: formData.get('message') ?? '',
     website: formData.get('website') ?? '',
     loadedAt: formData.get('loadedAt'),
     lang: formData.get('lang') ?? 'es',
@@ -71,27 +93,34 @@ export async function submitContact(_prevState, formData) {
   const fromAddr = process.env.RESEND_FROM || 'Kimox Studio <onboarding@resend.dev>';
   const toAddr = process.env.RESEND_TO || CONTACT_EMAIL;
 
-  const subject = `[Web] ${data.name} — ${data.budget || 'sin presupuesto'}`;
+  const whatsapp = data.channel === 'whatsapp' ? `https://wa.me/${data.phone.slice(1)}` : null;
+  const contact = whatsapp ? `WhatsApp ${data.phone}` : data.email;
+  const contactHref = whatsapp ?? `mailto:${data.email}`;
+
+  const subject = `[Web] ${data.name} — ${data.need || 'sin especificar'} — ${data.budget || 'sin presupuesto'}`;
   const text = [
     `Nombre: ${data.name}`,
-    `Email: ${data.email}`,
+    `Responder por: ${contact}`,
+    ...(whatsapp ? [`Abrir WhatsApp: ${whatsapp}`] : []),
+    `Necesita: ${data.need || '—'}`,
     `Presupuesto: ${data.budget || '—'}`,
     `Idioma de envío: ${data.lang}`,
     `IP: ${ip}`,
     '',
     'Mensaje:',
-    data.message,
+    data.message || '—',
   ].join('\n');
   const html = `
     <table style="font-family: -apple-system, system-ui, sans-serif; font-size:14px; line-height:1.5;">
       <tr><td><b>Nombre</b></td><td>${escapeHtml(data.name)}</td></tr>
-      <tr><td><b>Email</b></td><td><a href="mailto:${escapeHtml(data.email)}">${escapeHtml(data.email)}</a></td></tr>
+      <tr><td><b>Responder por</b></td><td><a href="${escapeHtml(contactHref)}">${escapeHtml(contact)}</a></td></tr>
+      <tr><td><b>Necesita</b></td><td>${escapeHtml(data.need || '—')}</td></tr>
       <tr><td><b>Presupuesto</b></td><td>${escapeHtml(data.budget || '—')}</td></tr>
       <tr><td><b>Idioma</b></td><td>${escapeHtml(data.lang)}</td></tr>
       <tr><td><b>IP</b></td><td>${escapeHtml(ip)}</td></tr>
     </table>
     <hr style="margin:16px 0; border:0; border-top:1px solid #ddd;" />
-    <pre style="font-family: ui-monospace, monospace; white-space: pre-wrap; font-size:14px;">${escapeHtml(data.message)}</pre>
+    <pre style="font-family: ui-monospace, monospace; white-space: pre-wrap; font-size:14px;">${escapeHtml(data.message || '—')}</pre>
   `;
 
   if (!apiKey) {
@@ -105,7 +134,7 @@ export async function submitContact(_prevState, formData) {
     const result = await resend.emails.send({
       from: fromAddr,
       to: [toAddr],
-      replyTo: data.email,
+      ...(data.channel === 'email' ? { replyTo: data.email } : {}),
       subject,
       text,
       html,

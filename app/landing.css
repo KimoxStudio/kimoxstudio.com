@@ -1289,6 +1289,31 @@
       color: var(--ink);
     }
     .contact .email-big:hover .em { color: var(--orange); }
+    .contact .phone-big {
+      display: flex; flex-direction: column; gap: 8px;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+    .contact .phone-big .or {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 10px; letter-spacing: .12em; text-transform: uppercase;
+      color: var(--ink-3);
+    }
+    .contact .phone-big .em {
+      font-family: "Familjen Grotesk", sans-serif;
+      font-size: 28px; font-weight: 600; letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+    .contact .phone-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
+    .contact .phone-actions a {
+      display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px;
+      border: 1px solid var(--rule); border-radius: 999px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 12px; letter-spacing: .08em; text-transform: uppercase;
+      color: var(--ink);
+      transition: color .25s, border-color .25s;
+    }
+    .contact .phone-actions a:hover { color: var(--orange); border-color: var(--orange); }
 
     form .field { margin-bottom: 24px; }
     form label {
@@ -1310,16 +1335,43 @@
     form input::placeholder, form textarea::placeholder { color: var(--mute); }
     form textarea { min-height: 100px; resize: vertical; font-family: inherit; }
     .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
-    .budget-chips { display: flex; flex-wrap: wrap; gap: 6px; }
-    .budget-chips button {
-      padding: 9px 14px;
+    .step-count {
+      margin: 0 0 10px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 11px; letter-spacing: .12em; text-transform: uppercase;
+      color: var(--ink-3);
+    }
+    .step-title {
+      margin: 0 0 24px;
+      font-size: 32px; font-weight: 700; line-height: 1; letter-spacing: -0.025em;
+      text-wrap: balance;
+    }
+    /* Focus moves here: keep it clear of the fixed nav (68px) and its label. */
+    .step-title, .contact .field input, .contact .form-feedback { scroll-margin-top: 140px; }
+    .step-title:focus, .form-feedback:focus { outline: none; }
+    .step-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+    .step-chips button {
+      min-height: 44px; padding: 8px 18px;
       border: 1px solid var(--rule-2); background: transparent; color: var(--ink-2);
       font-family: "IBM Plex Mono", monospace;
-      font-size: 11px; letter-spacing: .04em;
+      font-size: 12px; letter-spacing: .04em; text-align: left;
       transition: background .2s, color .2s, border-color .2s;
     }
-    .budget-chips button:hover { border-color: var(--orange); color: var(--orange); }
-    .budget-chips button.active { background: var(--orange); color: var(--bg); border-color: var(--orange); }
+    .step-chips button:hover { border-color: var(--orange); color: var(--orange); }
+    .step-chips button[aria-pressed="true"] { background: var(--orange); color: var(--bg); border-color: var(--orange); }
+    .step-nav { display: flex; justify-content: space-between; gap: 16px; margin-top: 12px; }
+    .step-link {
+      min-height: 44px; padding: 0; border: 0; background: transparent; color: var(--ink-2);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 12px; letter-spacing: .04em;
+      transition: color .2s;
+    }
+    .step-link:hover { color: var(--orange); }
+    .step-chips button:focus-visible,
+    .step-link:focus-visible,
+    .submit-row button:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
+    .field-error { margin: 8px 0 0; font-size: 14px; line-height: 1.4; color: var(--orange); }
+    form [aria-invalid="true"] { border-bottom-color: var(--orange); }
     .billing-toggle { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 24px; }
     .billing-toggle button {
       padding: 9px 14px;

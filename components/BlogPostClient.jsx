@@ -3,11 +3,22 @@
 import React from 'react';
 import Link from 'next/link';
 import ReactMarkdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
 import { I18N as I } from '../lib/i18n';
 import { useLang, t } from '../lib/lang';
 import { localePath } from '../lib/urls';
+import { SERVICE_PAGES } from '../lib/service-pages';
 import { useBlogCursor } from '../lib/cursor';
 import Nav from './Nav';
+
+// Tables scroll inside their own box so a wide one never widens the page.
+const MD_COMPONENTS = {
+  table: ({ node, ...props }) => (
+    <div className="post-table">
+      <table {...props} />
+    </div>
+  ),
+};
 
 function dedent(s) {
   if (!s) return '';
@@ -19,13 +30,13 @@ function dedent(s) {
   return min > 0 ? lines.map((l) => l.slice(min)).join('\n') : s;
 }
 
-export default function BlogPostClient({ post }) {
+export default function BlogPostClient({ post, hideLangSwitch }) {
   const [lang] = useLang();
   useBlogCursor();
 
   return (
     <>
-      <Nav lang={lang} mode="post" activeBlog />
+      <Nav lang={lang} mode="post" activeBlog hideLangSwitch={hideLangSwitch} />
       <main>
       <article>
         <div className="wrap" style={{ paddingTop: 48, paddingBottom: 24 }}>
@@ -63,6 +74,9 @@ export default function BlogPostClient({ post }) {
               {t(post.category, lang)}
             </span>
             <span>{post.date}</span>
+            {post.updated && (
+              <span>· {t({ es: 'Actualizado', en: 'Updated', ja: '更新' }, lang)} {post.updated}</span>
+            )}
             <span>· {post.read_time}</span>
           </div>
           <h1
@@ -104,8 +118,23 @@ export default function BlogPostClient({ post }) {
             {t(post.excerpt, lang)}
           </p>
           <div className="post-body">
-            <ReactMarkdown>{dedent(t(post.body, lang) || post.content)}</ReactMarkdown>
+            <ReactMarkdown remarkPlugins={[remarkGfm]} components={MD_COMPONENTS}>
+              {dedent(t(post.body, lang) || post.content)}
+            </ReactMarkdown>
           </div>
+          {/* The service pages are Spanish-only, so only Spanish posts link to them. */}
+          {lang === 'es' && (
+            <nav className="post-services" aria-label="Servicios de Kimox Studio">
+              <p>¿Necesitas una web o una app para tu negocio?</p>
+              <ul>
+                {SERVICE_PAGES.map(({ path, label }) => (
+                  <li key={path}>
+                    <Link href={path}>{label} →</Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          )}
         </section>
       </article>
       </main>

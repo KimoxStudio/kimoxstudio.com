@@ -14,6 +14,12 @@ const COPY = {
     heading: ['Página', 'no encontrada'],
     sub: 'La dirección que buscas no existe o ha cambiado de sitio. Prueba con uno de estos enlaces.',
     links: { home: 'Inicio', services: 'Servicios', work: 'Proyectos', contact: 'Contacto', blog: 'Blog' },
+    // The service landings exist only in Spanish, so only the es block links them.
+    serviceLinks: [
+      { href: '/diseno-web-las-palmas', label: 'Diseño web en Las Palmas' },
+      { href: '/desarrollo-apps-las-palmas', label: 'Desarrollo de apps' },
+      { href: '/kit-digital-las-palmas', label: 'Kit Digital' },
+    ],
   },
   en: {
     title: 'Page not found — Kimox Studio',
@@ -62,6 +68,9 @@ function Block({ locale }) {
         <Link href={`${home}#work`}>{c.links.work}</Link>
         <Link href={`${home}#contact`}>{c.links.contact}</Link>
         <Link href={localePath(locale, '/blog')}>{c.links.blog}</Link>
+        {c.serviceLinks?.map((s) => (
+          <Link key={s.href} href={s.href}>{s.label}</Link>
+        ))}
       </div>
     </div>
   );

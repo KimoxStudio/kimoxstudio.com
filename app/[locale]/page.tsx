@@ -1,6 +1,7 @@
 import "../landing.css";
-import { CONTACT_EMAIL, languageAlternates, localeUrl } from "@/lib/urls";
+import { languageAlternates, localeUrl } from "@/lib/urls";
 import { getAllProjects } from "@/lib/projects";
+import { CONTACT_PROPS, FOOTER_PROPS } from "./_shared/content";
 import type { PageNode } from "@/kx/template-types";
 import { PageComponent } from "@/kx/templates/page/component";
 import { SiteNavComponent } from "@/kx/templates/site-nav/component";
@@ -181,9 +182,9 @@ export default function HomePage() {
               },
               title: { es: "Aplicaciones web", en: "Web applications", ja: "ウェブアプリケーション" },
               body: {
-                es: "Apps web completas con base de datos, autenticación y panel propio. Como Mymedesp o Holovisor.",
-                en: "Full web apps with database, auth and admin panel. Like Mymedesp or Holovisor.",
-                ja: "データベース、認証、管理画面を備えた本格的なウェブアプリ。Mymedesp や Holovisor のような。",
+                es: "Apps web completas con base de datos, autenticación y panel propio, como Mymedesp o Holovisor. También tiendas online.",
+                en: "Full web apps with database, auth and admin panel, like Mymedesp or Holovisor. Online stores too.",
+                ja: "データベース、認証、管理画面を備えた本格的なウェブアプリ。Mymedesp や Holovisor のような。オンラインストアも承ります。",
               },
               bullets: {
                 es: ["Stack moderno", "Escalable", "Hosting incluido el primer año"],
@@ -572,9 +573,9 @@ export default function HomePage() {
             {
               q: { es: "¿Cómo os contacto?", en: "How do I contact you?", ja: "どうすれば連絡できますか？" },
               a: {
-                es: "Escríbenos a info@kimoxstudio.com o usa el formulario de contacto de esta página. Respondemos en menos de 24h con preguntas, ideas o un plan.",
-                en: "Email us at info@kimoxstudio.com or use the contact form on this page. We reply within 24h with questions, ideas, or a plan.",
-                ja: "info@kimoxstudio.com までメールいただくか、このページのお問い合わせフォームをご利用ください。24時間以内に質問・アイデア・計画でお返事します。",
+                es: "Escríbenos a info@kimoxstudio.com, llámanos o escríbenos por WhatsApp al +34 618 41 03 78, o usa el formulario de contacto de esta página. Respondemos en menos de 24h con preguntas, ideas o un plan.",
+                en: "Email us at info@kimoxstudio.com, call or WhatsApp us at +34 618 41 03 78, or use the contact form on this page. We reply within 24h with questions, ideas, or a plan.",
+                ja: "info@kimoxstudio.com までメール、+34 618 41 03 78 まで電話またはWhatsApp、もしくはこのページのお問い合わせフォームをご利用ください。24時間以内に質問・アイデア・計画でお返事します。",
               },
             },
           ],
@@ -583,42 +584,14 @@ export default function HomePage() {
       />
 
       <ContactSectionComponent
-        props={{
-          title: { es: "¿Empezamos algo?", en: "Shall we start something?", ja: "何か始めませんか？" },
-          body: {
-            es: "Cuéntanos en dos líneas qué tienes en mente. Respondemos en menos de 24h con preguntas, ideas o un plan.",
-            en: "Tell us in two lines what you have in mind. We reply within 24h with questions, ideas, or a plan.",
-            ja: "考えていることを2行でお聞かせください。24時間以内に質問・アイデア・計画でお返事します。",
-          },
-          or: { es: "o escríbenos a", en: "or email us at", ja: "またはメールで" },
-          email: CONTACT_EMAIL,
-          fieldName: { es: "Tu nombre", en: "Your name", ja: "お名前" },
-          fieldEmail: { es: "Tu email", en: "Your email", ja: "メールアドレス" },
-          fieldBudget: { es: "Presupuesto aproximado", en: "Rough budget", ja: "おおよその予算" },
-          fieldMessage: { es: "Cuéntanos la idea", en: "Tell us the idea", ja: "アイデアをどうぞ" },
-          fieldSend: { es: "Enviar →", en: "Send it →", ja: "送信 →" },
-          budgets: {
-            es: ["< 1.000€", "1.000 – 5.000€", "5.000 – 15.000€", "15.000€ +", "Aún no lo sé"],
-            en: ["< €1,000", "€1,000 – 5,000", "€5,000 – 15,000", "€15,000 +", "Not sure yet"],
-            ja: ["1,000€未満", "1,000〜5,000€", "5,000〜15,000€", "15,000€以上", "まだ未定"],
-          },
-        }}
+        props={CONTACT_PROPS}
         node={stubNode("contact", "contact-section")}
       />
 
       </main>
 
       <FooterWordmarkComponent
-        props={{
-          rights: {
-            es: "© 2026 Kimox Studio · Hecho a mano en Las Palmas de Gran Canaria",
-            en: "© 2026 Kimox Studio · Handcrafted in Las Palmas de Gran Canaria",
-            ja: "© 2026 Kimox Studio · ラス・パルマス・デ・グラン・カナリアで手作り",
-          },
-          backToTop: { es: "Volver arriba ↑", en: "Back to top ↑", ja: "トップへ ↑" },
-          blogLabel: { es: "Blog", en: "Blog", ja: "ブログ" },
-          email: CONTACT_EMAIL,
-        }}
+        props={FOOTER_PROPS}
         node={stubNode("footer", "footer-wordmark")}
       />
     </PageComponent>
