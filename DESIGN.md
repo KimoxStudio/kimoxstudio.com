@@ -159,7 +159,7 @@ There are no spacing tokens. The recurring values (px) are: 4, 6, 8, 10, 12, 14,
 | Process `.steps` | `1.3fr 1fr 1fr 1fr` | 2 col | 1 col |
 | Stats | `repeat(4,1fr)` | 2 col | |
 | Team | `repeat(3,1fr)` | 1 col | |
-| Testimonials | `1fr 0.65fr` | 1 col | |
+| Testimonials | `1fr 0.65fr` (one item: `1fr`, quote `max-width: 32em`, about 65 characters) | 1 col | |
 | Contact | `1fr 1.2fr` | 1 col | |
 | Blog: featured / grid | `1.2fr 1fr` / `repeat(3,1fr)`, gap `56px 32px` | 1 col | |
 
@@ -275,6 +275,8 @@ Lives in the right column of `.ws-panel`, between the `.ws-feats` list and `.ws-
 
 Instrument Serif quote mark at 200 px in `--orange`, large quote, meta with 48 px square avatar (`bg --orange` and initial), side list of `.pip` (active with `border --orange` and `bg --bg-2`) and 44×44 buttons.
 
+With one item the nav, counter and pips are not rendered and the quote spans the full width. With two or more the section is a labelled carousel (`aria-roledescription`, `aria-label`); each `.pip` is a `<button>` whose `aria-label` starts with the visible name and adds the role and position ("Name, role: testimonio 2 de 3"; role omitted when empty) and has `aria-current="true"` when active, `:focus-visible` is a 2px `--orange` outline with 2px offset (same as the prev/next buttons), and a `.visually-hidden` `role="status"` region (implicitly polite, `aria-atomic`) announces "n of total: name" after prev, next or pip, never on load.
+
 ### Team
 
 `.team-card`: 4:5 photo with `border --rule-2` and 3D tilt following the pointer (±6°). To see the "fun" photo, the user scratches off the "serious" photo, painted on a canvas. Round reset button. Below: 22 px name, `01 / 03` index, role in mono `--orange`, 14 px bio and skill tags.
@@ -334,7 +336,7 @@ Instrument Serif quote mark at 200 px in `--orange`, large quote, meta with 48 p
 
 ## 8. Observed accessibility
 
-- **Focus:** `:focus-visible` rings (`2px solid --orange`, offset 2 px) exist only for `.ws-feat`, `.faq-item summary`, `.billing-toggle button`, the project card pills, the project detail page links and the 404 links (`.nf .links a` in `not-found.css`). Everything else (nav links, `.btn-primary` and the rest) shows the browser's default ring (verified earlier: `outline: rgb(0, 95, 204) auto 1px` on nav links and on `.btn-primary`), which is barely visible on `--orange` or dark `--bg`. Inputs cancel the `outline` (`form input:focus` in `landing.css`) and only change the bottom border color.
+- **Focus:** `:focus-visible` rings (`2px solid --orange`, offset 2 px) exist only for `.ws-feat`, `.faq-item summary`, `.billing-toggle button`, `.t-side .pip` and `.t-nav button` (testimonials carousel), the project card pills, the project detail page links and the 404 links (`.nf .links a` in `not-found.css`). Everything else (nav links, `.btn-primary` and the rest) shows the browser's default ring (verified earlier: `outline: rgb(0, 95, 204) auto 1px` on nav links and on `.btn-primary`), which is barely visible on `--orange` or dark `--bg`. Inputs cancel the `outline` (`form input:focus` in `landing.css`) and only change the bottom border color.
 - **Reduced motion:** respected in the hero parallax (JS, listens for live changes; `kx/templates/masthead/component.tsx`), the marquee (stops and shows one wrapped copy of the items), `scroll-behavior: smooth` (only under `no-preference`), the project card image zoom, the project pill `hover` shift, the `.shot` fades and the story image entrance of the project detail page (images stay visible). **Still active:** the inertial cursor, the 3D photo tilt and the other `hover` shifts.
 - **Theme:** respects `prefers-color-scheme` the first time; after that the saved choice wins.
 - **Mobile menu:** when open, the rest of the page is `inert`, scroll is locked, and focus and Escape are handled (`components/Nav.jsx`).

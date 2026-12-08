@@ -885,6 +885,8 @@
       display: grid; grid-template-columns: 1fr 0.65fr; gap: 80px;
       align-items: start;
     }
+    .testimonials .quote-wrap.single { grid-template-columns: 1fr; }
+    .testimonials .quote-wrap.single .t-quote { max-width: 32em; }
     .testimonials .quote-mark {
       font-family: "Instrument Serif", serif;
       font-size: 200px; font-weight: 400; font-style: italic;
@@ -926,14 +928,17 @@
       gap: 14px; align-items: center;
       padding: 16px 18px;
       border: 1px solid var(--rule);
+      width: 100%; text-align: left;
       transition: border-color .2s, background .2s;
     }
+    .t-side .pip:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
     .t-side .pip.active { border-color: var(--orange); background: var(--bg-2); }
     .t-side .pip:hover:not(.active) { border-color: var(--rule-2); }
     .t-side .pip .idx {
       font-family: "IBM Plex Mono", monospace;
       font-size: 11px; color: var(--orange); letter-spacing: .1em; font-weight: 600;
     }
+    .t-side .pip .nm, .t-side .pip .rl { display: block; }
     .t-side .pip .nm { font-weight: 600; font-size: 14px; color: var(--ink); }
     .t-side .pip .rl { font-family: "IBM Plex Mono", monospace; font-size: 10px; color: var(--ink-3); margin-top: 2px; letter-spacing: .04em; }
     .t-nav { display: flex; gap: 8px; margin-top: 28px; align-items: center; }
@@ -943,6 +948,7 @@
       border: 1px solid var(--rule); color: var(--ink);
       transition: background .2s, border-color .2s, color .2s;
     }
+    .t-nav button:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
     .t-nav button:hover { background: var(--orange); color: var(--bg); border-color: var(--orange); }
     .t-nav .count { font-family: "IBM Plex Mono", monospace; font-size: 11px; color: var(--ink-3); margin-left: 12px; letter-spacing: .04em; }
 
