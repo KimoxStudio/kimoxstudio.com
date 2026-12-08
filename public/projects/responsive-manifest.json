@@ -17,16 +17,37 @@
     ],
     "views": [
       {
+        "device": "desktop",
+        "index": 0,
         "url": "https://cafeteriabonitavida.com/",
-        "why": "Hero de la home: marca, ambiente marroquí del local y las dos llamadas principales (ver la carta, cómo llegar)."
+        "target": "scroll 0",
+        "hidden": [],
+        "why": "Home hero: brand, the Moroccan feel of the place and the two main calls to action (\"Ver la carta\", \"Cómo llegar\"). Unchanged.",
+        "recaptured": false
       },
       {
+        "device": "desktop",
+        "index": 1,
         "url": "https://cafeteriabonitavida.com/menu",
-        "why": "Carta online: categorías navegables y el especial de desayuno marroquí con precio y alérgenos."
+        "target": "viewport 840 wide, DSF 1600/840; clip x 0, y 327, 840x525 CSS px: the category chips plus the Moroccan breakfast special card",
+        "hidden": [],
+        "why": "Section 1: the menu categories (including the \"Alérgenos\" chip) and the Moroccan breakfast special, clipped so the text stays readable when shown at ~650 px wide."
       },
       {
-        "url": "https://cafeteriabonitavida.com/gallery",
-        "why": "Galería del local y de los platos, la prueba visual de lo que se sirve."
+        "device": "tablet",
+        "index": 0,
+        "url": "https://cafeteriabonitavida.com/",
+        "target": "scroll to h2 \"Lo que dicen en Google\", offset -80px (scrollY 1581)",
+        "hidden": [],
+        "why": "Section 2: Google reviews on the home page, refreshed automatically every day."
+      },
+      {
+        "device": "mobile",
+        "index": 0,
+        "url": "https://cafeteriabonitavida.com/en/contact",
+        "target": "scrollY 200, locale en-GB",
+        "hidden": [],
+        "why": "Section 3: the English version with its own address, and the contact page with the Google map not loaded until \"Show map\" is pressed (consent)."
       }
     ]
   },
@@ -48,16 +69,52 @@
     ],
     "views": [
       {
+        "device": "desktop",
+        "index": 0,
         "url": "https://mymedesp.com/",
-        "why": "Hero: importar recetas desde TikTok, Instagram, Facebook o cualquier web."
+        "target": "scroll 0",
+        "hidden": [
+          "footer.fixed (floating pill with social links, privacy and year)"
+        ],
+        "why": "Hero: import recipes from TikTok, Instagram, Facebook or any website."
       },
       {
-        "url": "https://mymedesp.com/#features",
-        "why": "Características: menú semanal, lista de la compra, importación con IA y la maqueta de la app con recetas."
+        "device": "desktop",
+        "index": 1,
+        "url": "https://mymedesp.com/",
+        "target": "viewport 1100 wide, DSF 2 (resized to 1600x1000); clip x 24, y = top of the \"UNA APLICACIÓN PARA TODAS TUS RECETAS\" eyebrow - 18, 960x600 CSS px",
+        "hidden": [
+          "footer.fixed",
+          "header.fixed",
+          "#site-header"
+        ],
+        "why": "Section 1: \"Características\" with the feature list and the app mockup showing the recipe list. A 1100 px viewport keeps the two-column layout compact so the text stays readable at ~650 px."
       },
       {
-        "url": "https://mymedesp.com/#pricing",
-        "why": "Precios: los planes Gratuito, Cocinillas y Profesional muestran que es un producto SaaS real."
+        "device": "tablet",
+        "index": 0,
+        "url": "https://mymedesp.com/customers/#import",
+        "target": "scroll to #import, offset +80px (scrollY 1180); 768x1100",
+        "hidden": [
+          "header.fixed",
+          "footer.fixed",
+          "#site-header"
+        ],
+        "why": "Section 2: \"Importación inteligente\" with the import bullets (automatic import from TikTok, Instagram, Facebook or web; full information; sharing; access from any device) and the app's recipe list. No pricing section in frame.",
+        "recaptured": true
+      },
+      {
+        "device": "mobile",
+        "index": 0,
+        "url": "https://mymedesp.com/customers/#planning",
+        "target": "scroll to #planning, offset +60px (scrollY 2469); 390x844",
+        "hidden": [
+          "header.fixed",
+          "footer.fixed",
+          "#site-header"
+        ],
+        "why": "Section 3: \"Planifica menús que realmente vas a cocinar\" with weekly planning, automatic shopping list, recipe improvements and flexibility. The logged-in app is not public, so the public marketing page is used.",
+        "recaptured": true
       }
     ]
   },
@@ -110,16 +167,47 @@
     ],
     "views": [
       {
+        "device": "desktop",
+        "index": 0,
         "url": "https://www.patrisantanaestetica.com/",
-        "why": "Hero: marca, servicios, CTA de reserva y la barra fija de reserva por Booksy y WhatsApp."
+        "target": "scroll 0",
+        "hidden": [
+          "div.stick (fixed \"Reservar en Booksy / WhatsApp\" bar that covered the Barbería chip)"
+        ],
+        "why": "Hero: brand, services and booking calls to action."
       },
       {
+        "device": "desktop",
+        "index": 1,
         "url": "https://www.patrisantanaestetica.com/",
-        "why": "Galería de trabajos (uñas, barbería, pestañas) y el arranque de la tabla de tarifas."
+        "target": "viewport 1100 wide, DSF 1600/700; clip x 40, y = h2 \"Galería\" - 38, 700x437.5 CSS px (ends above \"Tarifas\")",
+        "hidden": [
+          "div.stick"
+        ],
+        "why": "Section 1: the photo gallery only (nails, barbering, lashes) and the Instagram link; no price list in frame, so it no longer repeats the tablet image."
       },
       {
+        "device": "tablet",
+        "index": 0,
         "url": "https://www.patrisantanaestetica.com/",
-        "why": "La casa: el equipo (Patricia y Echedey), horario, dirección y mapa, es decir, la vía directa de contacto y reserva."
+        "target": "viewport 560x1100 (touch, narrow tablet so the price list is a single column), DSF 1100/560; clip x 0, y = h2 \"Tarifas\" - 4, 560x802 CSS px",
+        "hidden": [
+          "div.stick"
+        ],
+        "why": "Section 2: the \"Tarifas\" price list showing two categories, Manicura and Pedicura, with duration and price per service, large enough to read at ~480 px wide.",
+        "recaptured": true
+      },
+      {
+        "device": "mobile",
+        "index": 0,
+        "url": "https://www.patrisantanaestetica.com/",
+        "target": "scrollY = page end - viewport - 40 (5187)",
+        "hidden": [
+          "div.stick (it duplicated the page buttons)",
+          "OpenStreetMap iframe made 330 px tall inside its fixed 242 px wrapper (.mapwrap height 242px, iframe.map height 330px), which pushes the embed's attribution text out of view; that text overlapped the \"Cómo llegar\" button"
+        ],
+        "why": "Section 3: opening hours, address, phone, Instagram, map and the \"Reservar en Booksy\" and \"WhatsApp\" buttons, with the legal footer. The map attribution was cropped for the capture only; the live site is unchanged.",
+        "recaptured": true
       }
     ]
   },
@@ -141,16 +229,44 @@
     ],
     "views": [
       {
+        "device": "desktop",
+        "index": 0,
         "url": "https://rachafit.com/",
-        "why": "Landing: 'No rompas la racha', la carta de rango y las vías de registro."
+        "target": "scroll 0, colorScheme dark",
+        "hidden": [],
+        "why": "Landing: \"No rompas la racha\". Unchanged.",
+        "recaptured": false
       },
       {
+        "device": "desktop",
+        "index": 1,
+        "url": "https://rachafit.com/journal",
+        "target": "enter via /demo (\"Pruébalo sin cuenta\"), open /journal; viewport 1100 wide, DSF 1600/610; clip x 42, y = top of the \"MARTES, 8 DE DICIEMBRE\" card - 14, 610x381.25 CSS px; colorScheme dark",
+        "hidden": [
+          "fixed pill \"MODO DEMO · Salir\""
+        ],
+        "why": "Section 1: one journal card with exercises as sets x kilos x reps, a walk and the note written in plain words. Clipped to the first journal column because the page needs ~1000 px for two columns, which made the text too small.",
+        "recaptured": true
+      },
+      {
+        "device": "tablet",
+        "index": 0,
+        "url": "https://rachafit.com/journal",
+        "target": "enter via /demo, open /journal, tap the + button (720,984 CSS px), press \"O cuéntalo en una frase\" and type the app's own example (\"Banca 75×8, 80×6…\"); not sent; colorScheme dark",
+        "hidden": [
+          "fixed pill \"MODO DEMO · Salir\""
+        ],
+        "why": "Section 2: the workout written in one sentence (with camera, gallery and voice). Not submitted: the demo's interpretation is not reliable."
+      },
+      {
+        "device": "mobile",
+        "index": 0,
         "url": "https://rachafit.com/rangos",
-        "why": "Modo demo público (sin cuenta): ranking de fuerza entre amigos con rangos de bronce a diamante, la competición amistosa."
-      },
-      {
-        "url": "https://rachafit.com/stats",
-        "why": "Modo demo: estadísticas con la racha, el volumen semanal y las gráficas de progresión por ejercicio."
+        "target": "enter via /demo and open /rangos; scroll 0; colorScheme dark",
+        "hidden": [
+          "fixed pill \"MODO DEMO · Salir\""
+        ],
+        "why": "Section 3: strength ranking among friends, relative to bodyweight, with ranks from Gold to Diamond. The bottom tab bar is the app's own. The \"Jese · tú #linkaynn-4821\" row is the seeded demo identity (lib/client/demo.ts in the rachafit repo: DEMO_HANDLE, name \"Jese\"), not a real account."
       }
     ]
   },
@@ -169,12 +285,38 @@
     ],
     "views": [
       {
+        "device": "desktop",
+        "index": 0,
         "url": "https://www.misopos.app/",
-        "why": "Landing: 'Practica con exámenes cuando los necesites', con una pregunta de test de ejemplo y la nota media."
+        "target": "scroll 0",
+        "hidden": [],
+        "why": "Landing: \"Practica con exámenes cuando los necesites\". Unchanged.",
+        "recaptured": false
       },
       {
+        "device": "desktop",
+        "index": 1,
         "url": "https://www.misopos.app/#landing-features-title",
-        "why": "Sección pública 'Qué encontrarás dentro': banco de preguntas por tema, simulacros con tiempo, métricas, racha, modo refuerzo y justificación de cada respuesta."
+        "target": "viewport 720 wide, DSF 1600/720; clip x 0, y = #landing-features-title - 40, 720x450 CSS px",
+        "hidden": [],
+        "why": "Section 1: \"Qué encontrarás dentro\" with the six features, clipped so the text stays readable at ~650 px."
+      },
+      {
+        "device": "tablet",
+        "index": 0,
+        "url": "https://www.misopos.app/examinations/auxiliar-administrativo-age",
+        "target": "scroll to #kuestion-sets-title, offset -100px (scrollY 1335); 768x1100",
+        "hidden": [],
+        "why": "Section 2: a public exam page with the syllabus by topic (padlocked until subscribing) and \"Simulacros disponibles\". Starts below the \"Suscripción\" block, so no price is in frame.",
+        "recaptured": true
+      },
+      {
+        "device": "mobile",
+        "index": 0,
+        "url": "https://www.misopos.app/#landing-how-title",
+        "target": "scroll to #landing-how-title, offset -110px (scrollY 1230)",
+        "hidden": [],
+        "why": "Section 3: the \"Cómo funciona\" steps and the unlockable badges (streak). No prices."
       }
     ]
   },
@@ -193,13 +335,48 @@
     ],
     "views": [
       {
+        "device": "desktop",
+        "index": 0,
         "url": "https://pokexia.com/",
-        "why": "Landing: la promesa (escanear tus cartas Pokémon gratis y ver cuánto valen) junto a una carta real con su precio de Cardmarket, y las funciones de la colección."
+        "target": "scroll 0",
+        "hidden": [],
+        "why": "Landing: scan Pokémon cards for free. Unchanged.",
+        "recaptured": false
       },
       {
+        "device": "desktop",
+        "index": 1,
         "url": "https://pokexia.com/cards/sv03.5-199",
-        "why": "Ficha de carta: precio de Cardmarket con su tendencia, media a 30 días, precio desde y el histórico de precios en gráfica."
+        "target": "viewport 1024x640 (smallest width with the two-column card layout), DSF 1600/1024; scrollY 322: the fixed card, the three Cardmarket price tiles and the history chart",
+        "hidden": [],
+        "why": "Section 1: card page with the three price tiles and the price history chart. Prices are incidental UI content."
+      },
+      {
+        "device": "tablet",
+        "index": 0,
+        "url": "https://pokexia.com/",
+        "target": "scrollY 706 (#landing-features)",
+        "hidden": [],
+        "why": "Section 2: web features: several cards at once, the collection with its value, wishlist and folders."
+      },
+      {
+        "device": "mobile",
+        "index": 0,
+        "url": "https://pokexia.com/sets/sv03.5",
+        "target": "scrollY 895; 390x844",
+        "hidden": [],
+        "why": "Section 3: set page grid (cards MEW 010 to 018, each with its price and trend arrow). Replaces the Charizard card page so the same card is not shown twice; /pricing was rejected because it is dominated by plan prices.",
+        "recaptured": true
       }
     ]
+  },
+  "_capture": {
+    "viewport": {
+      "desktop": "1440x900 @1.111 -> 1600x1000",
+      "tablet": "768x1100 @1.432 -> 1100x1575",
+      "mobile": "390x844 @1.538 -> 600x1298"
+    },
+    "tool": "headless Chromium (Playwright), locale es-ES, screenshot of the stated viewport or clip, resized to the exact export size, WebP quality 82",
+    "note": "Only the images the project page uses are documented in 'views' (desktop[0] card, desktop[1], tablet[0], mobile[0]). Other files in the arrays are not referenced by the page. Where a clip is listed, the screenshot is a clip of the page at the stated viewport (the viewport can be narrower than the nominal 1440/768/390 so text stays readable once shown at ~650 px), rendered at the stated DSF and resized to the export size."
   }
 }
