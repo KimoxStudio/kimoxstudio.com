@@ -22,7 +22,7 @@ No empezamos un proyecto buscando qué plantilla encaja. Primero entendemos el p
 
 ## Proyectos
 
-- [Cafetería Bonita Vida](https://cafeteriabonitavida.com): web de una cafetería con repostería marroquí en el barrio de Schamann, con carta online, galería del local, catering y reseñas de Google.
+- [Cafetería Bonita Vida](https://cafeteriabonitavida.com): web de una cafetería con repostería marroquí en el barrio de Schamann, con carta online, galería del local y catering.
 - [Pokexia](https://pokexia.com): escáner de cartas Pokémon TCG para iOS, Android y web. Reconoce la carta con la cámara en español y en otros idiomas, muestra su valor con los precios de Cardmarket y guarda la colección. Escanear es gratis y sin límite.
 - [Mymedesp](https://mymedesp.com): app de recetas y planificación de menús. Importa recetas desde TikTok, Instagram, Facebook o cualquier web, arma el menú semanal y genera la lista de la compra.
 - [Patri Santana Estética](https://www.patrisantanaestetica.com): web de un centro de estética y barbería en Las Palmas de Gran Canaria, con las tarifas de sus servicios, galería con antes y después, reserva en Booksy y contacto por WhatsApp o teléfono.

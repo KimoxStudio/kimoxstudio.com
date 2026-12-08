@@ -2,18 +2,19 @@
   "bonitavida": {
     "desktop": [
       "/projects/bonitavida/desktop/1.webp",
-      "/projects/bonitavida/desktop/2.webp",
-      "/projects/bonitavida/desktop/3.webp"
+      "/projects/bonitavida/desktop/4.webp",
+      "/projects/bonitavida/desktop/5.webp",
+      "/projects/bonitavida/desktop/6.webp"
     ],
     "tablet": [
-      "/projects/bonitavida/tablet/1.webp",
-      "/projects/bonitavida/tablet/2.webp",
-      "/projects/bonitavida/tablet/3.webp"
+      "/projects/bonitavida/tablet/4.webp",
+      "/projects/bonitavida/tablet/5.webp",
+      "/projects/bonitavida/tablet/6.webp"
     ],
     "mobile": [
-      "/projects/bonitavida/mobile/1.webp",
-      "/projects/bonitavida/mobile/2.webp",
-      "/projects/bonitavida/mobile/3.webp"
+      "/projects/bonitavida/mobile/4.webp",
+      "/projects/bonitavida/mobile/5.webp",
+      "/projects/bonitavida/mobile/6.webp"
     ],
     "views": [
       {
@@ -22,32 +23,86 @@
         "url": "https://cafeteriabonitavida.com/",
         "target": "scroll 0",
         "hidden": [],
-        "why": "Home hero: brand, the Moroccan feel of the place and the two main calls to action (\"Ver la carta\", \"Cómo llegar\"). Unchanged.",
+        "why": "Home hero: card shot on the home page, not used in a story section. Unchanged.",
         "recaptured": false
       },
       {
         "device": "desktop",
         "index": 1,
         "url": "https://cafeteriabonitavida.com/menu",
-        "target": "viewport 840 wide, DSF 1600/840; clip x 0, y 327, 840x525 CSS px: the category chips plus the Moroccan breakfast special card",
-        "hidden": [],
-        "why": "Section 1: the menu categories (including the \"Alérgenos\" chip) and the Moroccan breakfast special, clipped so the text stays readable when shown at ~650 px wide."
+        "target": "viewport 960x600 CSS px at DSF 1600/960, scrollY 313: chip rows through the whole special card, price hidden",
+        "hidden": [
+          "Prices (text matching \"N,NN €\") set to visibility:hidden before the screenshot"
+        ],
+        "why": "Section 1: the menu categories and the Moroccan breakfast special (msemen)."
       },
       {
         "device": "tablet",
         "index": 0,
-        "url": "https://cafeteriabonitavida.com/",
-        "target": "scroll to h2 \"Lo que dicen en Google\", offset -80px (scrollY 1581)",
-        "hidden": [],
-        "why": "Section 2: Google reviews on the home page, refreshed automatically every day."
+        "url": "https://cafeteriabonitavida.com/menu",
+        "target": "viewport 620x888 at DSF 1100/620, scrollY 297: chip rows through the whole special card, price hidden",
+        "hidden": [
+          "Prices (text matching \"N,NN €\") set to visibility:hidden before the screenshot"
+        ],
+        "why": "Section 1: the menu categories and the Moroccan breakfast special (msemen)."
       },
       {
         "device": "mobile",
         "index": 0,
-        "url": "https://cafeteriabonitavida.com/en/contact",
-        "target": "scrollY 200, locale en-GB",
+        "url": "https://cafeteriabonitavida.com/menu",
+        "target": "viewport 390x844 at DSF 600/390, scrollY 320: five chip rows and the top of the special card, cut between two text lines; price below the cut",
+        "hidden": [
+          "Prices (text matching \"N,NN €\") set to visibility:hidden before the screenshot"
+        ],
+        "why": "Section 1: the menu categories and the Moroccan breakfast special (msemen)."
+      },
+      {
+        "device": "desktop",
+        "index": 2,
+        "url": "https://cafeteriabonitavida.com/bakery",
+        "target": "viewport 840x525 CSS px at DSF 1600/840, scrollY 370: photo row and the first two ghoriba cards",
         "hidden": [],
-        "why": "Section 3: the English version with its own address, and the contact page with the Google map not loaded until \"Show map\" is pressed (consent)."
+        "why": "Section 2: the artisan pastry page: a row of photos of Moroccan sweets and the first ghoriba cards, each with its ingredients, allergen icons and the \"Sin gluten\" tag. No prices in view."
+      },
+      {
+        "device": "tablet",
+        "index": 1,
+        "url": "https://cafeteriabonitavida.com/bakery",
+        "target": "viewport 580x830 at DSF 1100/580, scrollY 834: photo row and the first three ghoriba cards",
+        "hidden": [],
+        "why": "Section 2: the artisan pastry page: a row of photos of Moroccan sweets and the first ghoriba cards, each with its ingredients, allergen icons and the \"Sin gluten\" tag. No prices in view."
+      },
+      {
+        "device": "mobile",
+        "index": 1,
+        "url": "https://cafeteriabonitavida.com/bakery",
+        "target": "viewport 420x909 at DSF 600/420, scrollY 893: photo row and the first three ghoriba cards",
+        "hidden": [],
+        "why": "Section 2: the artisan pastry page: a row of photos of Moroccan sweets and the first ghoriba cards, each with its ingredients, allergen icons and the \"Sin gluten\" tag. No prices in view."
+      },
+      {
+        "device": "desktop",
+        "index": 3,
+        "url": "https://cafeteriabonitavida.com/en/contact",
+        "target": "viewport 840x525 CSS px at DSF 1600/840, scrollY 145, locale en-GB",
+        "hidden": [],
+        "why": "Section 3: the English contact page with address, hours, phone, WhatsApp and the Google map not loaded until \"Show map\" is pressed (consent)."
+      },
+      {
+        "device": "tablet",
+        "index": 2,
+        "url": "https://cafeteriabonitavida.com/en/contact",
+        "target": "viewport 620x888 at DSF 1100/620, scrollY 0, locale en-GB",
+        "hidden": [],
+        "why": "Section 3: the English contact page with address, hours, phone, WhatsApp and the Google map not loaded until \"Show map\" is pressed (consent)."
+      },
+      {
+        "device": "mobile",
+        "index": 2,
+        "url": "https://cafeteriabonitavida.com/en/contact",
+        "target": "viewport 390x844 at DSF 600/390, scrollY 200, locale en-GB",
+        "hidden": [],
+        "why": "Section 3: the English contact page with address, hours, phone, WhatsApp and the Google map not loaded until \"Show map\" is pressed (consent)."
       }
     ]
   },
