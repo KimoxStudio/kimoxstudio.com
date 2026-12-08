@@ -7,7 +7,9 @@ export default function robots() {
     return { rules: [{ userAgent: '*', disallow: '/' }] };
   }
   return {
-    rules: [{ userAgent: '*', allow: '/' }],
+    // /design is noindex and stays crawlable so that tag is seen; its files
+    // (PDFs, previews) under /design/ are blocked.
+    rules: [{ userAgent: '*', allow: '/', disallow: '/design/' }],
     sitemap: `${BASE_URL}/sitemap.xml`,
   };
 }

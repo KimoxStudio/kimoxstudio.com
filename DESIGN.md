@@ -2,7 +2,7 @@
 
 Site design rules, taken from the code (`app/globals.css`, `app/landing.css`, `app/[locale]/blog/blog.css`, `components/`, `kx/templates/`) and from real screenshots (home, blog and post; light and dark theme; 1440 px and 390 px; ES/EN/JA). All values are the ones in the code. If you change the code, update this document.
 
-Scope: home (`app/[locale]/page.tsx` → `kx/templates/*`), blog (`components/BlogClient.jsx`), post (`components/BlogPostClient.jsx`) and the project detail page (`app/[locale]/projects/[slug]/`). The generic templates in `kx/templates/` that the home does not import (`hero`, `card`, `entry`, `stack`, `two-column`, `carousel`, `contact-form`, `entry-list`) use their own inline styles and do **not** follow this system.
+Scope: home (`app/[locale]/page.tsx` → `kx/templates/*`), blog (`components/BlogClient.jsx`), post (`components/BlogPostClient.jsx`) and the project detail page (`app/[locale]/projects/[slug]/`). The hidden, Spanish-only, noindex gallery `/design` (`app/[locale]/design/`, data in `lib/designs.ts`) uses the same tokens and fonts, with its own `design.css`. The generic templates in `kx/templates/` that the home does not import (`hero`, `card`, `entry`, `stack`, `two-column`, `carousel`, `contact-form`, `entry-list`) use their own inline styles and do **not** follow this system.
 
 ---
 

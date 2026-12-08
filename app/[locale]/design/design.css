@@ -1,0 +1,102 @@
+/* Hidden /design gallery (app/[locale]/design/page.tsx). Site tokens and fonts only. */
+
+.dg {
+  padding: clamp(56px, 9vw, 96px) 0 clamp(64px, 9vw, 128px);
+  background: var(--bg);
+  color: var(--ink-2);
+}
+.dg a:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
+
+.dg-sr {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+.dg h1 {
+  margin: 0 0 24px;
+  font-family: "Familjen Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: clamp(40px, 6.4vw, 96px);
+  line-height: .92;
+  letter-spacing: -.045em;
+  text-transform: uppercase;
+  color: var(--ink);
+  overflow-wrap: break-word;
+}
+.dg-intro {
+  margin: 0 0 clamp(40px, 6vw, 64px);
+  max-width: 36em;
+  font-size: 18px; line-height: 1.5;
+}
+
+.dg-card {
+  padding: clamp(16px, 4vw, 40px);
+  border: 1px solid var(--rule-2);
+}
+.dg-card + .dg-card { margin-top: 32px; }
+.dg-card h2 {
+  margin: 0 0 24px;
+  font-family: "Familjen Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: clamp(22px, 3vw, 32px);
+  line-height: 1;
+  letter-spacing: -.025em;
+  text-transform: uppercase;
+  color: var(--ink);
+  overflow-wrap: break-word;
+}
+
+.dg-meta {
+  display: flex; flex-wrap: wrap; gap: 16px 40px;
+  margin: 0 0 32px;
+}
+.dg-meta div { min-width: 0; }
+.dg-meta dt {
+  margin: 0 0 4px;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--ink-3);
+}
+.dg-meta dd { margin: 0; font-size: 16px; line-height: 1.5; color: var(--ink-2); }
+
+.dg-versions {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; gap: 40px 32px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+}
+.dg-versions li { min-width: 0; max-width: 480px; }
+.dg-preview { display: block; margin-bottom: 16px; }
+.dg-versions img {
+  display: block; width: 100%; height: auto;
+  border: 1px solid var(--rule-2);
+}
+.dg-versions h3 {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px;
+  margin: 0 0 8px;
+  font-family: "Familjen Grotesk", sans-serif;
+  font-weight: 700;
+  font-size: 24px; line-height: 1; letter-spacing: -.025em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.dg-badge {
+  padding: 4px 8px;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px; font-weight: 600; letter-spacing: .12em; line-height: 1.2;
+  text-transform: uppercase;
+  color: var(--bg); background: var(--orange);
+}
+.dg-versions p { margin: 0 0 16px; font-size: 16px; line-height: 1.5; }
+
+.dg-link {
+  position: relative;
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 14px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
+  color: var(--ink); border: 1px solid var(--ink-2);
+  transition: background .2s, color .2s;
+}
+.dg-link:hover { background: var(--ink); color: var(--bg); }
+@media (prefers-reduced-motion: reduce) {
+  .dg-link { transition: none; }
+}
