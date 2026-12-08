@@ -43,7 +43,6 @@ const KIND_NAME = { instagram: 'Instagram', tiktok: 'TikTok', appstore: 'App Sto
 // Intrinsic size of the WebP exports (public/projects/<slug>/<device>/*.webp).
 const SIZE = {
   desktop: { width: 1600, height: 1000 },
-  tablet: { width: 1100, height: 1575 },
   mobile: { width: 600, height: 1298 },
 };
 
@@ -121,10 +120,9 @@ export default async function Page({ params }) {
                 <h2 className="pj-h2" id={`pj-sec-${i}`}>{pick(sec.title, locale)}</h2>
                 <p className="pj-body">{pick(sec.body, locale)}</p>
               </div>
-              {/* The visitor's device decides the shot: desktop from 1024px (or landscape from 600px), tablet in portrait from 600px, mobile below. The <img> is the mobile fallback and carries the alt. */}
+              {/* The desktop shot from 600px (tablets too), the mobile shot below. The <img> is the mobile fallback and carries the alt. */}
               <picture className="pj-sec__fig">
-                <source media="(min-width: 1024px), (min-width: 600px) and (orientation: landscape)" srcSet={sec.shots.desktop} width={SIZE.desktop.width} height={SIZE.desktop.height} />
-                <source media="(min-width: 600px) and (orientation: portrait)" srcSet={sec.shots.tablet} width={SIZE.tablet.width} height={SIZE.tablet.height} />
+                <source media="(min-width: 600px)" srcSet={sec.shots.desktop} width={SIZE.desktop.width} height={SIZE.desktop.height} />
                 <img
                   className="pj-sec__img"
                   src={sec.shots.mobile}

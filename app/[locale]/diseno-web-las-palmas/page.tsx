@@ -67,7 +67,7 @@ const CONTENT: ServiceContent = {
   local: {
     title: "Un estudio de Las Palmas",
     paragraphs: [
-      "Kimox Studio tiene su base en Las Palmas de Gran Canaria. Hemos hecho webs para negocios de la ciudad como la Cafetería Bonita Vida, en Schamann, o el centro Patri Santana Estética.",
+      "Kimox Studio tiene su base en Las Palmas de Gran Canaria. Hemos hecho webs para negocios de la ciudad como la Cafetería Bonita Vida, en el barrio de Schamann, o el centro Patri Santana Estética.",
       "Trabajamos con negocios de toda Gran Canaria, y de fuera de la isla, en remoto, así que no tienes que desplazarte. Hablas directamente con quien diseña y programa tu web: no subcontratamos ni tenemos vendedores.",
     ],
     links: [
