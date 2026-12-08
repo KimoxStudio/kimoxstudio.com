@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import { getAllProjects, getProject } from '@/lib/projects';
 import { DEFAULT_LOCALE, localePath, localeUrl } from '@/lib/urls';
 import { resolveLocalized } from '@/kx/localized';
-import { BREADCRUMB_LABELS, breadcrumbJsonLd } from '@/lib/jsonld';
+import { BREADCRUMB_LABELS, breadcrumbJsonLd, projectJsonLd } from '@/lib/jsonld';
 import { SITE_NAME, buildMetadata } from '@/lib/metadata';
 import Nav from '@/components/Nav';
 import ProjectCursor from '@/components/ProjectCursor';
@@ -34,8 +34,11 @@ const STR = {
   visitSite: { es: 'Visitar sitio', en: 'Visit site', ja: 'サイトを訪問' },
   newTab: { es: 'se abre en una pestaña nueva', en: 'opens in a new tab', ja: '新しいタブで開きます' },
   back: { es: 'Volver a proyectos', en: 'Back to projects', ja: 'プロジェクト一覧へ' },
+  find: { es: 'Dónde encontrarlo', en: 'Find it on', ja: '関連リンク' },
   next: { es: 'Siguiente proyecto', en: 'Next project', ja: '次のプロジェクト' },
 };
+// Brand names of the `links` kinds in lib/projects.js; the same in every locale.
+const KIND_NAME = { instagram: 'Instagram', tiktok: 'TikTok', appstore: 'App Store', googleplay: 'Google Play' };
 // Intrinsic size of the WebP exports (public/projects/<slug>/<device>/*.webp).
 const SIZE = {
   desktop: { width: 1600, height: 1000 },
@@ -79,11 +82,16 @@ export default async function Page({ params }) {
   const images = storyImages(responsive);
   const siteHref = `https://${project.url}`;
   const newTab = `(${pick(STR.newTab, locale)})`;
+  const links = project.links ?? [];
   const pad2 = (n) => String(n).padStart(2, '0');
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: breadcrumbs }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: projectJsonLd({ name: project.name, url: siteHref, links }) }}
+      />
       <ProjectCursor />
       <Nav lang={locale} mode="post" activeWork />
       <main className="pj">
@@ -143,6 +151,24 @@ export default async function Page({ params }) {
             </ProjectSection>
           ))}
         </div>
+
+        {links.length > 0 && (
+          <section className="pj-find wrap" aria-labelledby="pj-find">
+            <h2 className="pj-eyebrow" id="pj-find">{pick(STR.find, locale)}</h2>
+            <ul className="pj-find__list">
+              {links.map((l) => (
+                <li key={l.kind}>
+                  <a className="pj-find__link" href={l.url} target="_blank" rel="noopener noreferrer">
+                    <span className="pj-find__name">{KIND_NAME[l.kind]}</span>
+                    {l.handle && <span className="pj-find__handle">{l.handle}</span>}
+                    <span className="pj-find__out" aria-hidden="true">↗</span>
+                    <span className="pj-sr"> · {project.name} {newTab}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         <footer className="pj-end wrap">
           <a className="pj-big" href={siteHref} target="_blank" rel="noopener noreferrer">

@@ -186,8 +186,8 @@ export default function ServiceLanding({ content: c }: { content: ServiceContent
             items: c.projects.map((slug, i) => {
               const project = getProject(slug);
               if (!project) throw new Error(`ServiceLanding: unknown project slug "${slug}"`);
-              // Cards never read `sections`; keep them out of the client payload.
-              const { sections, ...card } = project;
+              // Cards never read `sections` or `links`; keep them out of the client payload.
+              const { sections, links, ...card } = project;
               return { ...card, n: String(i + 1).padStart(2, "0") };
             }),
           }}
