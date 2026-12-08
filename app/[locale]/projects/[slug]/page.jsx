@@ -37,6 +37,12 @@ const STR = {
   back: { es: 'Volver a proyectos', en: 'Back to projects', ja: 'プロジェクト一覧へ' },
   find: { es: 'Dónde encontrarlo', en: 'Find it on', ja: '関連リンク' },
   next: { es: 'Siguiente proyecto', en: 'Next project', ja: '次のプロジェクト' },
+  noteMark: { es: '*', en: '*', ja: '※' },
+  pricesNote: {
+    es: 'Capturas de la web real. Los precios son los del día de la captura y pueden haber cambiado.',
+    en: 'Screenshots of the live site. Prices are as they were when captured and may have changed.',
+    ja: '実際のサイトのスクリーンショットです。表示されている価格は撮影時点のもので、変更されている場合があります。',
+  },
 };
 // Brand names of the `links` kinds in lib/projects.js; the same in every locale.
 const KIND_NAME = { instagram: 'Instagram', tiktok: 'TikTok', appstore: 'App Store', googleplay: 'Google Play' };
@@ -135,6 +141,7 @@ export default async function Page({ params }) {
               </picture>
             </ProjectSection>
           ))}
+          {project.pricesInShots && <p className="pj-note"><span aria-hidden="true">{pick(STR.noteMark, locale)}</span>{pick(STR.pricesNote, locale)}</p>}
         </div>
 
         {links.length > 0 && (

@@ -106,6 +106,9 @@
   .pj-sec:nth-child(even) .pj-sec__fig { order: 0; }
 }
 
+/* Footnote for screenshots that show prices; --ink-3 clears 4.5:1 on --bg in both themes. */
+.pj-note { margin: 0; padding: 0 0 48px; max-width: 36em; font-size: 14px; line-height: 1.5; color: var(--ink-3); overflow-wrap: anywhere; }
+
 /* ── Find it on (social profiles and store listings) ─────────────── */
 /* An editorial index, not a row of buttons: hairline-separated rows, no boxes. */
 .pj-find { padding-top: 48px; padding-bottom: 48px; border-top: 1px solid var(--rule); }
