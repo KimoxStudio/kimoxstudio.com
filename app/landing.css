@@ -111,13 +111,12 @@
       flex: 1 1 auto;
       min-width: 0;
       justify-content: center;
-      gap: 9px;
       padding: 14px 18px;
       font-size: 13px;
       white-space: nowrap;
     }
     .btn-primary {
-      display: inline-flex; align-items: center; justify-content: space-between; gap: 16px;
+      display: inline-flex; align-items: center; justify-content: center;
       background: var(--orange); color: var(--bg);
       padding: 16px 22px;
       font-size: 14px; font-weight: 600;
@@ -126,9 +125,8 @@
       transition: background .2s, color .2s;
     }
     .btn-primary:hover { background: var(--ink); color: var(--bg); }
-    .btn-primary .arr { font-size: 16px; }
     .btn-secondary {
-      display: inline-flex; align-items: center; justify-content: space-between; gap: 16px;
+      display: inline-flex; align-items: center; justify-content: center;
       padding: 16px 22px;
       border: 1px solid var(--ink-2);
       color: var(--ink);
@@ -223,7 +221,7 @@
     }
     .manifesto .bullets { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--rule); }
     .manifesto .bullets li {
-      display: grid; grid-template-columns: 44px 1fr 24px;
+      display: grid; grid-template-columns: 44px 1fr;
       gap: 16px; align-items: center;
       padding: 22px 0;
       border-bottom: 1px solid var(--rule);
@@ -240,12 +238,6 @@
       font-size: 11px; letter-spacing: .1em; color: var(--orange);
       font-weight: 600;
     }
-    .manifesto .bullets li .arr {
-      font-family: "IBM Plex Mono", monospace;
-      opacity: 0; transition: opacity .25s;
-      text-align: right;
-    }
-    .manifesto .bullets li:hover .arr { opacity: 1; }
 
     /* ── Web as a service (single monthly plan) ── */
     .web-service .ws-panel {
@@ -577,11 +569,11 @@
       font-family: "IBM Plex Mono", monospace;
       font-size: 12px; color: var(--ink);
       letter-spacing: .06em; text-transform: uppercase;
-      display: inline-flex; align-items: center; gap: 8px;
+      display: inline-flex; align-items: center;
       justify-content: flex-end;
-      transition: color .2s, gap .25s;
+      transition: color .2s;
     }
-    .svc-row:hover .cta-cell { color: var(--orange); gap: 14px; }
+    .svc-row:hover .cta-cell { color: var(--orange); }
     .svc-extras { margin-top: 40px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
     .svc-extras .label {
       font-family: "IBM Plex Mono", monospace;
@@ -784,7 +776,6 @@
     .proj-row .name-block .proj-cta {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
       padding: 8px 14px;
       font-family: "IBM Plex Mono", monospace;
       font-size: 11px; letter-spacing: .12em; text-transform: uppercase;
@@ -947,6 +938,7 @@
     .t-side .pip .rl { font-family: "IBM Plex Mono", monospace; font-size: 10px; color: var(--ink-3); margin-top: 2px; letter-spacing: .04em; }
     .t-nav { display: flex; gap: 8px; margin-top: 28px; align-items: center; }
     .t-nav button {
+      font-size: 24px; line-height: 1;
       width: 44px; height: 44px;
       border: 1px solid var(--rule); color: var(--ink);
       transition: background .2s, border-color .2s, color .2s;
@@ -1364,6 +1356,7 @@
       min-height: 44px; padding: 0; border: 0; background: transparent; color: var(--ink-2);
       font-family: "IBM Plex Mono", monospace;
       font-size: 12px; letter-spacing: .04em;
+      text-decoration: underline; text-underline-offset: 4px;
       transition: color .2s;
     }
     .step-link:hover { color: var(--orange); }

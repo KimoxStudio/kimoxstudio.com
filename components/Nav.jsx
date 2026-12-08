@@ -280,7 +280,7 @@ export default function Nav({
           tabIndex={menuOpen ? undefined : -1}
           onClick={closeAndReturnFocus}
         >
-          {t(I.nav.contact, lang)} →
+          {t(I.nav.contact, lang)}
         </HomeOrAnchor>
         <HomeOrAnchor
           href={sectionLink('work')}
@@ -377,7 +377,7 @@ export default function Nav({
               </div>
             )}
             <HomeOrAnchor href={sectionLink('contact')} className="cta-pill">
-              {t(I.nav.contact, lang)} →
+              {t(I.nav.contact, lang)}
             </HomeOrAnchor>
             <button
               type="button"

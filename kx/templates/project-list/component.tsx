@@ -114,12 +114,10 @@ export function ProjectListComponent({ props }: TemplateRenderProps<Props>) {
                   <div className="proj-ctas">
                     <a className="proj-cta proj-cta--primary" href={detailHref}>
                       <span {...kxField(`viewMore.${lang}`)}>{resolveLocalized(props.viewMore, lang, "es") ?? ""}</span>
-                      <span aria-hidden="true">→</span>
                       <span className="visually-hidden"> · {name}</span>
                     </a>
                     <a className="proj-cta" href={href} target="_blank" rel="noopener noreferrer">
                       <span {...kxField(`viewSite.${lang}`)}>{resolveLocalized(props.viewSite, lang, "es") ?? ""}</span>
-                      <span aria-hidden="true">→</span>
                       <span className="visually-hidden"> · {name} ({NEW_TAB_NOTE[lang] ?? NEW_TAB_NOTE.es})</span>
                     </a>
                   </div>

@@ -43,15 +43,9 @@ export default function BlogPostClient({ post, hideLangSwitch }) {
           <Link
             href={localePath(lang, '/blog')}
             data-hover
-            style={{
-              fontFamily: 'IBM Plex Mono, monospace',
-              fontSize: 11,
-              letterSpacing: '.14em',
-              textTransform: 'uppercase',
-              color: 'var(--ink-3)',
-            }}
+            className="post-back"
           >
-            ← {lang === 'ja' ? 'ブログ' : lang === 'en' ? 'Back to blog' : 'Volver al blog'}
+            {lang === 'ja' ? 'ブログ' : lang === 'en' ? 'Back to blog' : 'Volver al blog'}
           </Link>
         </div>
         <header
@@ -129,7 +123,7 @@ export default function BlogPostClient({ post, hideLangSwitch }) {
               <ul>
                 {SERVICE_PAGES.map(({ path, label }) => (
                   <li key={path}>
-                    <Link href={path}>{label} →</Link>
+                    <Link href={path}>{label}</Link>
                   </li>
                 ))}
               </ul>
@@ -144,7 +138,7 @@ export default function BlogPostClient({ post, hideLangSwitch }) {
             <div>{t(I.footer.rights, lang)}</div>
             <div style={{ display: 'flex', gap: 24 }}>
               <a href={`mailto:${I.meta.email}`}>{I.meta.email}</a>
-              <Link href={localePath(lang, '/')}>← Home</Link>
+              <Link href={localePath(lang, '/')}>Home</Link>
             </div>
           </div>
         </div>

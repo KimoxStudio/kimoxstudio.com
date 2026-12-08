@@ -305,7 +305,7 @@ export default function HomePage() {
             en: "Since we build it from scratch, we start with a minimum commitment. Just enough to do it right and make it worth it. After that, you carry on month to month.",
             ja: "ゼロから構築するため、開始時に最低契約期間を設けています。きちんと作り、費用に見合う形にするための期間です。その後は月単位でご継続いただけます。",
           },
-          ctaLabel: { es: "Quiero la mía así →", en: "I want mine this way →", ja: "月額プランについて相談する →" },
+          ctaLabel: { es: "Quiero la mía así", en: "I want mine this way", ja: "月額プランについて相談する" },
         }}
         node={stubNode("web-service", "web-service")}
       />

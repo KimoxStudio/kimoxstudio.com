@@ -6,6 +6,7 @@ import { resolveLocalized } from '@/kx/localized';
 import { BREADCRUMB_LABELS, breadcrumbJsonLd, projectJsonLd } from '@/lib/jsonld';
 import { SITE_NAME, buildMetadata } from '@/lib/metadata';
 import Nav from '@/components/Nav';
+import BrandIcon from '@/components/BrandIcon';
 import ProjectCursor from '@/components/ProjectCursor';
 import ProjectSection from '@/components/ProjectSection';
 
@@ -53,14 +54,6 @@ function storyImages({ desktop, tablet, mobile }) {
     { device: 'tablet', src: tablet[0] },
     { device: 'mobile', src: mobile[0] },
   ];
-}
-
-function ArrowText({ children }) {
-  return (
-    <>
-      {children} <span aria-hidden="true">→</span>
-    </>
-  );
 }
 
 export default async function Page({ params }) {
@@ -123,7 +116,7 @@ export default async function Page({ params }) {
             </ul>
             <p>
               <a className="pj-pill" href={siteHref} target="_blank" rel="noopener noreferrer">
-                <ArrowText>{pick(STR.visit, locale)}</ArrowText>
+                {pick(STR.visit, locale)}
                 <span className="pj-sr"> · {project.name} {newTab}</span>
               </a>
               <span className="pj-url">{project.url}</span>
@@ -159,9 +152,9 @@ export default async function Page({ params }) {
               {links.map((l) => (
                 <li key={l.kind}>
                   <a className="pj-find__link" href={l.url} target="_blank" rel="noopener noreferrer">
+                    <BrandIcon kind={l.kind} className="pj-find__icon" />
                     <span className="pj-find__name">{KIND_NAME[l.kind]}</span>
                     {l.handle && <span className="pj-find__handle">{l.handle}</span>}
-                    <span className="pj-find__out" aria-hidden="true">↗</span>
                     <span className="pj-sr"> · {project.name} {newTab}</span>
                   </a>
                 </li>
@@ -172,16 +165,16 @@ export default async function Page({ params }) {
 
         <footer className="pj-end wrap">
           <a className="pj-big" href={siteHref} target="_blank" rel="noopener noreferrer">
-            <ArrowText>{pick(STR.visitSite, locale)}</ArrowText>
+            {pick(STR.visitSite, locale)}
             <span className="pj-sr"> · {project.name} {newTab}</span>
           </a>
           <p className="pj-url">{project.url}</p>
           <div className="pj-links">
             <a className="pj-link" href={`${localePath(locale, '/')}#work`}>
-              <span className="pj-eyebrow"><span aria-hidden="true">←</span> {pick(STR.back, locale)}</span>
+              <span className="pj-eyebrow">{pick(STR.back, locale)}</span>
             </a>
             <a className="pj-link" href={localePath(locale, `/projects/${next.slug}`)}>
-              <span className="pj-eyebrow">{pick(STR.next, locale)} <span aria-hidden="true">→</span></span>
+              <span className="pj-eyebrow">{pick(STR.next, locale)}</span>
               <span className="pj-link__name">{next.name}</span>
             </a>
           </div>

@@ -86,10 +86,10 @@ export default function ServiceLanding({ content: c }: { content: ServiceContent
             <div className="svc-ctas">
               <a href="#contact" className="btn-primary">
                 <span>{c.ctaLabel ?? "Pedir presupuesto"}</span>
-                <span className="arr">↗</span>
               </a>
               <a href={whatsapp} className="btn-secondary" target="_blank" rel="noopener noreferrer">
                 Escríbenos por WhatsApp
+                <span className="visually-hidden"> (se abre en una pestaña nueva)</span>
               </a>
             </div>
             <p className="svc-price-hint">{c.priceHint}</p>
@@ -137,7 +137,7 @@ export default function ServiceLanding({ content: c }: { content: ServiceContent
             </p>
             {c.priceLink && (
               <p className="svc-price-link">
-                <a href={c.priceLink.href}>{c.priceLink.label} →</a>
+                <a href={c.priceLink.href}>{c.priceLink.label}</a>
               </p>
             )}
           </div>
@@ -171,7 +171,7 @@ export default function ServiceLanding({ content: c }: { content: ServiceContent
               ))}
               {c.local.links?.map((l) => (
                 <p key={l.href} className="svc-price-link">
-                  <a href={l.href}>{l.label} →</a>
+                  <a href={l.href}>{l.label}</a>
                 </p>
               ))}
             </div>

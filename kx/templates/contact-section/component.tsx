@@ -51,10 +51,16 @@ const CONTACT_FEEDBACK = {
   },
 };
 
+const NEW_TAB_NOTE: Record<Lang, string> = {
+  es: "se abre en una pestaña nueva",
+  en: "opens in a new tab",
+  ja: "新しいタブで開きます",
+};
+
 const UI = {
   step: { es: "Paso", en: "Step", ja: "ステップ" },
-  back: { es: "← Atrás", en: "← Back", ja: "← 戻る" },
-  skip: { es: "Saltar →", en: "Skip →", ja: "スキップ →" },
+  back: { es: "Atrás", en: "Back", ja: "戻る" },
+  skip: { es: "Saltar", en: "Skip", ja: "スキップ" },
   optional: { es: "opcional", en: "optional", ja: "任意" },
   placeholder: { es: "Cuéntanos...", en: "Tell us...", ja: "..." },
   sending: { es: "Enviando…", en: "Sending…", ja: "送信中…" },
@@ -247,10 +253,11 @@ export function ContactSectionComponent({ props }: TemplateRenderProps<Props>) {
                   rel="noopener noreferrer"
                   {...kxField(`whatsappLabel.${lang}`)}
                 >
-                  {resolveLocalized(props.whatsappLabel, lang, "es")} ↗
+                  {resolveLocalized(props.whatsappLabel, lang, "es")}
+                  <span className="visually-hidden"> ({NEW_TAB_NOTE[lang]})</span>
                 </a>
                 <a href={`tel:${props.phone}`} {...kxField(`callLabel.${lang}`)}>
-                  {resolveLocalized(props.callLabel, lang, "es")} →
+                  {resolveLocalized(props.callLabel, lang, "es")}
                 </a>
               </div>
             </div>
@@ -348,7 +355,6 @@ export function ContactSectionComponent({ props }: TemplateRenderProps<Props>) {
                     <div className="submit-row">
                       <button type="submit" className="btn-primary" disabled={sending}>
                         <span>{sending ? UI.sending[lang] : resolveLocalized(props.fieldSend, lang, "es")}</span>
-                        <span className="arr">↗</span>
                       </button>
                       <span className="note">{UI.note[lang]}</span>
                     </div>

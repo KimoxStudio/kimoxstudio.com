@@ -29,8 +29,8 @@ export function TestimonialCarouselComponent({ props }: TemplateRenderProps<Prop
               <div><span className="name">{cur.name}</span><span className="role" {...kxField(`items.${idx}.role.${lang}`)}>{resolveLocalized(cur.role, lang, "es") ?? ""}</span></div>
             </div>
             <div className="t-nav">
-              <button onClick={() => setIdx((idx - 1 + items.length) % items.length)}>←</button>
-              <button onClick={() => setIdx((idx + 1) % items.length)}>→</button>
+              <button type="button" aria-label={lang === 'ja' ? '前の声' : lang === 'en' ? 'Previous testimonial' : 'Testimonio anterior'} onClick={() => setIdx((idx - 1 + items.length) % items.length)}>‹</button>
+              <button type="button" aria-label={lang === 'ja' ? '次の声' : lang === 'en' ? 'Next testimonial' : 'Testimonio siguiente'} onClick={() => setIdx((idx + 1) % items.length)}>›</button>
               <span className="count">0{idx + 1} / 0{items.length}</span>
             </div>
           </div>
