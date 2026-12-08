@@ -85,12 +85,12 @@
   border-top: 1px solid var(--rule);
 }
 .pj-sec__fig {
-  display: block; width: 100%; height: auto; justify-self: center;
+  display: block; width: 100%;
   order: -1; /* text comes first in the DOM (heading navigation); stacked, the image sits above it */
   border: 1px solid var(--rule-2); background: var(--bg-2);
 }
-.pj-sec__fig--tablet { max-width: 480px; }
-.pj-sec__fig--mobile { max-width: 280px; }
+/* The shot is chosen per device (<picture>), so the three sections share one box. Tall portrait shots are capped to the viewport and centred inside it. */
+.pj-sec__img { display: block; width: 100%; height: auto; max-height: 80vh; object-fit: contain; }
 .pj-num { margin-bottom: 12px; }
 .pj-h2 {
   margin: 0 0 16px;
@@ -102,12 +102,8 @@
 .pj-body { margin: 0; font-size: 18px; line-height: 1.6; max-width: 36em; color: var(--ink-2); }
 @media (min-width: 900px) {
   .pj-sec { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 64px; padding: 64px 0; }
-  /* Rows alternate: image left (order -1), right (natural order), left. Narrow portrait
-     shots hug the text side so the gap stays near the 64px column gap. */
-  .pj-sec__fig { justify-self: end; }
-  .pj-sec:nth-child(even) .pj-sec__fig { order: 0; justify-self: start; }
-  .pj-sec__fig--tablet { max-width: 520px; }
-  .pj-sec__fig--mobile { max-width: 340px; }
+  /* Rows alternate: image left (order -1), right (natural order), left. */
+  .pj-sec:nth-child(even) .pj-sec__fig { order: 0; }
 }
 
 /* ── Find it on (social profiles and store listings) ─────────────── */

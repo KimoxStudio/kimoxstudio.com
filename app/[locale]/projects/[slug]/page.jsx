@@ -47,15 +47,6 @@ const SIZE = {
   mobile: { width: 600, height: 1298 },
 };
 
-// One screenshot per story section, in section order: desktop, tablet, mobile.
-function storyImages({ desktop, tablet, mobile }) {
-  return [
-    { device: 'desktop', src: desktop[1] },
-    { device: 'tablet', src: tablet[0] },
-    { device: 'mobile', src: mobile[0] },
-  ];
-}
-
 export default async function Page({ params }) {
   const { locale, slug } = await params;
   const project = getProject(slug);
@@ -70,9 +61,7 @@ export default async function Page({ params }) {
 
   const all = getAllProjects();
   const next = all[(all.findIndex((p) => p.slug === project.slug) + 1) % all.length];
-  const { responsive } = project;
   const sections = project.sections.slice(0, 3);
-  const images = storyImages(responsive);
   const siteHref = `https://${project.url}`;
   const newTab = `(${pick(STR.newTab, locale)})`;
   const links = project.links ?? [];
@@ -132,15 +121,20 @@ export default async function Page({ params }) {
                 <h2 className="pj-h2" id={`pj-sec-${i}`}>{pick(sec.title, locale)}</h2>
                 <p className="pj-body">{pick(sec.body, locale)}</p>
               </div>
-              <img
-                className={`pj-sec__fig${images[i].device === 'desktop' ? '' : ` pj-sec__fig--${images[i].device}`}`}
-                src={images[i].src}
-                alt={pick(sec.alt, locale)}
-                width={SIZE[images[i].device].width}
-                height={SIZE[images[i].device].height}
-                loading="lazy"
-                decoding="async"
-              />
+              {/* The visitor's device decides the shot: desktop from 1024px (or landscape from 600px), tablet in portrait from 600px, mobile below. The <img> is the mobile fallback and carries the alt. */}
+              <picture className="pj-sec__fig">
+                <source media="(min-width: 1024px), (min-width: 600px) and (orientation: landscape)" srcSet={sec.shots.desktop} width={SIZE.desktop.width} height={SIZE.desktop.height} />
+                <source media="(min-width: 600px) and (orientation: portrait)" srcSet={sec.shots.tablet} width={SIZE.tablet.width} height={SIZE.tablet.height} />
+                <img
+                  className="pj-sec__img"
+                  src={sec.shots.mobile}
+                  alt={pick(sec.alt, locale)}
+                  width={SIZE.mobile.width}
+                  height={SIZE.mobile.height}
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
             </ProjectSection>
           ))}
         </div>
