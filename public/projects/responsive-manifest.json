@@ -426,22 +426,18 @@
       {
         "device": "desktop",
         "index": 1,
-        "url": "https://www.misopos.app/examinations",
-        "target": "viewport 924x578 CSS px at DSF 1600/924, scrollY 394: filters (comunidad, organismo, grupo), \"14 resultados\" and the first two exam cards",
-        "hidden": [
-          "Prices (text matching \"N,NN €\") and the \"/mes\" suffix set to visibility:hidden before the screenshot"
-        ],
-        "why": "Section 1: the catalog of published oposiciones with its filters and cards (topic and question counts). The \"Todas las oposiciones\" plan block above is hidden under the sticky header."
+        "url": "https://www.misopos.app/examinations/administrativo-age",
+        "target": "viewport 880x550 CSS px at DSF 1600/880, scrollY 56 (page top, sticky header kept): \"Oposición\" pill, title, chips \"Estado\" / \"Administración General del Estado\" / \"Grupo C1\", description and the stats block (Temas 45, Preguntas 1612, Simulacros 1, Tests oficiales 15); bottom edge falls in the gap between the stats block and the subscription card",
+        "hidden": [],
+        "why": "Section 1: the page of one oposición shows its comunidad, organismo and grupo and its temas and preguntas. Replaces the /examinations catalog, whose cards all carry the plan price; this screen has no price above the cut and nothing was removed from the DOM. Back link and Novedades link sit under the sticky header at this scroll."
       },
       {
         "device": "mobile",
         "index": 0,
-        "url": "https://www.misopos.app/examinations",
-        "target": "viewport 404x874 at DSF 600/404, scrollY 226: search box with its filter control, then twelve catalog rows starting at Administrativo (AGE), cut on a row border",
-        "hidden": [
-          "Prices (\"N,NN €\" and \"/mes\") removed from the row text, and the \"Todas las oposiciones\" subscription card (it holds a price) set to display:none, before the screenshot"
-        ],
-        "why": "Opens on the search box and filter control with nothing under the sticky header; the first rows are Administrativo (AGE) and (SCS), and the frame ends on a row border."
+        "url": "https://www.misopos.app/examinations/administrativo-age",
+        "target": "viewport 404x874 at DSF 600/404, scrollY 0: header, back link, \"Oposición\" pill, title, chips \"Estado\" / \"Administración General del Estado\" / \"Grupo C1\", description and the stats block (Temas 45, Preguntas 1612, Simulacros 1, Tests oficiales 15); bottom edge falls in the 24 px gap between the stats block and the subscription card",
+        "hidden": [],
+        "why": "Section 1: same page as the desktop shot, no price in frame and no DOM changes. Also shows the \"Volver al catálogo\" and \"Novedades\" links, which the desktop frame has scrolled under the sticky header."
       },
       {
         "device": "desktop",
