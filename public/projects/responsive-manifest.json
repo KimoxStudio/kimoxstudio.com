@@ -30,30 +30,6 @@
       }
     ]
   },
-  "holovisor": {
-    "desktop": [
-      "/projects/holovisor/desktop/1.webp",
-      "/projects/holovisor/desktop/2.webp"
-    ],
-    "tablet": [
-      "/projects/holovisor/tablet/1.webp",
-      "/projects/holovisor/tablet/2.webp"
-    ],
-    "mobile": [
-      "/projects/holovisor/mobile/1.webp",
-      "/projects/holovisor/mobile/2.webp"
-    ],
-    "views": [
-      {
-        "url": "https://holovisor.app/",
-        "why": "Landing: la promesa (escanear cualquier carta en tu idioma) junto a una carta real con su precio de Cardmarket."
-      },
-      {
-        "url": "https://holovisor.app/",
-        "why": "Sección 'Everything for your collection': varias cartas a la vez, valor total de la colección, wishlist, carpetas y exportación CSV."
-      }
-    ]
-  },
   "mymedesp": {
     "desktop": [
       "/projects/mymedesp/desktop/1.webp",
