@@ -22,12 +22,12 @@ No empezamos un proyecto buscando qué plantilla encaja. Primero entendemos el p
 
 ## Proyectos
 
-- [Cafetería Bonita Vida](https://cafeteriabonitavida.com): web de la cafetería y repostería marroquí del barrio de Schamann, con carta online, galería del local, catering y reseñas de Google integradas.
-- [Pokexia](https://pokexia.com): escáner de cartas Pokémon TCG para iOS, Android y web. Reconoce la carta con la cámara en español, inglés, japonés y otros idiomas, sigue su valor con precios de Cardmarket y guarda la colección.
-- [Mymedesp](https://mymedesp.com): plataforma de recetas y planificación de menús. Importa recetas desde redes sociales o cualquier web, arma el menú semanal y genera la lista de la compra automáticamente.
-- [Patri Santana Estética](https://www.patrisantanaestetica.com): sitio para un centro de belleza y bienestar en Las Palmas de Gran Canaria, con presentación de servicios y contacto directo.
-- [RachaFit](https://rachafit.com): diario de entrenamiento social para gimnastas y corredores. Registro rápido, progreso con gráficos, rachas y competición amistosa.
-- [MisOpos](https://www.misopos.app): preparación de oposiciones (Auxiliar Administrativo del Estado, Auxilio Judicial y varias del Servicio Canario de Salud, entre otras) con banco de preguntas por tema, simulacros con tiempo y métricas. Web y apps para iOS y Android.
+- [Cafetería Bonita Vida](https://cafeteriabonitavida.com): web de una cafetería con repostería marroquí en el barrio de Schamann, con carta online, galería del local, catering y reseñas de Google.
+- [Pokexia](https://pokexia.com): escáner de cartas Pokémon TCG para iOS, Android y web. Reconoce la carta con la cámara en español y en otros idiomas, muestra su valor con los precios de Cardmarket y guarda la colección. Escanear es gratis y sin límite.
+- [Mymedesp](https://mymedesp.com): app de recetas y planificación de menús. Importa recetas desde TikTok, Instagram, Facebook o cualquier web, arma el menú semanal y genera la lista de la compra.
+- [Patri Santana Estética](https://www.patrisantanaestetica.com): web de un centro de estética y barbería en Las Palmas de Gran Canaria, con las tarifas de sus servicios, galería con antes y después, reserva en Booksy y contacto por WhatsApp o teléfono.
+- [RachaFit](https://rachafit.com): diario de entrenamiento para quien va al gimnasio y para quien corre. Escribes el entrenamiento con tus palabras y la app lo convierte en series, kilos y repeticiones. Con gráficos, rachas, rangos y retos entre amigos. En App Store y Google Play.
+- [MisOpos](https://www.misopos.app): preparación de oposiciones con preguntas por tema, simulacros con tiempo y la penalización del examen real, respuestas explicadas y métricas. Web y apps para iOS y Android.
 
 ## Preguntas frecuentes
 
