@@ -17,46 +17,46 @@
         "device": "desktop",
         "index": 0,
         "url": "https://cafeteriabonitavida.com/",
-        "target": "scroll 0",
+        "target": "viewport 1100x688 CSS px at DSF 1600/1100, scrollY 0: header and hero; the bottom edge falls 55 px below the hero, in the empty top padding of the next section",
         "hidden": [],
-        "why": "Home hero: card shot on the home page, not used in a story section. Unchanged.",
-        "recaptured": false
+        "why": "Home card: header and hero only, so nothing is cut at the bottom (the 1440x900 shot cut a photo and a text line).",
+        "recaptured": true
       },
       {
         "device": "desktop",
         "index": 1,
         "url": "https://cafeteriabonitavida.com/menu",
-        "target": "viewport 960x600 CSS px at DSF 1600/960, scrollY 313: chip rows through the whole special card, price hidden",
-        "hidden": [
-          "Prices (text matching \"N,NN €\") set to visibility:hidden before the screenshot"
-        ],
-        "why": "Section 1: the menu categories and the Moroccan breakfast special (msemen)."
+        "target": "viewport 960x600 CSS px at DSF 1600/960, scrollY 281: chip rows through the whole special card, price 5,95 € visible; top and bottom edges fall in gaps (before the chips, before the \"Tostas\" heading)",
+        "hidden": [],
+        "why": "Section 1: the menu categories and the Moroccan breakfast special (msemen) with its price (5,95 €); nothing hidden. Shows a price: the page needs the \"indicative prices\" footnote.",
+        "recaptured": true
       },
       {
         "device": "mobile",
         "index": 0,
         "url": "https://cafeteriabonitavida.com/menu",
-        "target": "viewport 390x844 at DSF 600/390, scrollY 320: five chip rows and the top of the special card, cut between two text lines; price below the cut",
-        "hidden": [
-          "Prices (text matching \"N,NN €\") set to visibility:hidden before the screenshot"
-        ],
-        "why": "Section 1: the menu categories and the Moroccan breakfast special (msemen)."
+        "target": "viewport 480x1038 at DSF 600/480, scrollY 329: five chip rows and the whole special card (photo, text, price 5,95 €, allergen icons); top and bottom edges fall in gaps",
+        "hidden": [],
+        "why": "Section 1: same chips and special card as the desktop shot; 480 px wide so the whole card fits without cutting it. Shows a price (5,95 €).",
+        "recaptured": true
       },
       {
         "device": "desktop",
         "index": 2,
         "url": "https://cafeteriabonitavida.com/bakery",
-        "target": "viewport 840x525 CSS px at DSF 1600/840, scrollY 370: photo row and the first two ghoriba cards",
+        "target": "viewport 800x500 CSS px at DSF 1600/800, scrollY 675: the four ghoribas cards (2x2), whole; top edge in the gap under the photo carousel row, bottom edge in the gap before the Briouats cards",
         "hidden": [],
-        "why": "Section 2: the artisan pastry page: a row of photos of Moroccan sweets and the first ghoriba cards, each with its ingredients, allergen icons and the \"Sin gluten\" tag. No prices in view."
+        "why": "Section 2: the artisan pastry page, only the four ghoribas cards (name, ingredients, allergen icons, \"Sin gluten\" tag). The photo carousel row is no longer in frame. No prices on this page.",
+        "recaptured": true
       },
       {
         "device": "mobile",
         "index": 1,
         "url": "https://cafeteriabonitavida.com/bakery",
-        "target": "viewport 420x909 at DSF 600/420, scrollY 893: photo row and the first three ghoriba cards",
+        "target": "viewport 430x930 at DSF 600/430, scrollY 1119: the same four ghoribas cards stacked, whole; top edge under the photo carousel row, bottom edge before the Briouats card",
         "hidden": [],
-        "why": "Section 2: the artisan pastry page: a row of photos of Moroccan sweets and the first ghoriba cards, each with its ingredients, allergen icons and the \"Sin gluten\" tag. No prices in view."
+        "why": "Section 2: same four ghoribas cards as the desktop shot.",
+        "recaptured": true
       },
       {
         "device": "desktop",
@@ -94,90 +94,63 @@
         "device": "desktop",
         "index": 0,
         "url": "https://mymedesp.com/",
-        "target": "scroll 0",
-        "hidden": [
-          "footer.fixed (floating pill with social links, privacy and year)"
-        ],
-        "why": "Hero: import recipes from TikTok, Instagram, Facebook or any website."
+        "target": "viewport 1440x1000 CSS px at DSF 1600/1440, scroll 0, colorScheme dark, clip 1440x900 from the top: nav pill, \"mymedesp\", headline, intro, \"Empieza gratis\" and the small note",
+        "hidden": [],
+        "why": "Home card: import recipes from TikTok, Instagram, Facebook or any website. The viewport is 100 px taller than the clip, so the fixed bottom pill (social links, privacy, year) sits below the frame and nothing is hidden.",
+        "recaptured": true
       },
       {
         "device": "desktop",
         "index": 1,
         "url": "https://mymedesp.com/",
-        "target": "viewport 700x438 CSS px (touch layout, stacked) at DSF 1600/700, clip from #features top + 400: \"Automatizadas\" list, call-to-action, FAQ line and the top of the \"Mis recetas\" mockup down to the end of the first recipe card",
-        "hidden": [
-          "header.fixed (floating nav pill)",
-          "footer.fixed (floating pill with social links, privacy and year)",
-          "#site-header",
-          "#testimonials (display:none, so the next section's heading does not enter the frame)"
-        ],
-        "why": "Section 1: the automated functions (import recipes, create by voice, ingredient help, suggested menu) and the first recipe card of the app's \"Mis recetas\" list. A ~700 px wide layout so the mockup text is legible once shown at ~630 px.",
+        "target": "viewport 700x438 CSS px (stacked layout) at DSF 1600/700, scroll 0, clip from #features top + 400: \"Automatizadas\" list, call-to-action, FAQ line and the top of the \"Mis recetas\" mockup down to the end of the first recipe card",
+        "hidden": [],
+        "why": "Section 1: the automated functions and the first recipe card of the \"Mis recetas\" list. Captured at scroll 0 with a clip below the fold, so the fixed nav pill and bottom pill are outside the frame; nothing hidden.",
         "recaptured": true
       },
       {
         "device": "mobile",
         "index": 0,
         "url": "https://mymedesp.com/",
-        "target": "viewport 420x909 at DSF 600/420, clip from #features top + 200: eyebrow, feature lists, call-to-action and the whole \"Mis recetas\" mockup",
-        "hidden": [
-          "header.fixed (floating nav pill)",
-          "footer.fixed (floating pill with social links, privacy and year)",
-          "#site-header",
-          "#testimonials"
-        ],
-        "why": "Section 1: the feature lists (including the automated functions) and the app's \"Mis recetas\" list; same screen as the desktop shot.",
+        "target": "viewport 420x909 at DSF 600/420, scroll 0, clip from #features top + 214: eyebrow, feature lists, call-to-action and the whole \"Mis recetas\" mockup (three recipe cards), bottom edge at the end of the mockup",
+        "hidden": [],
+        "why": "Section 1: the feature lists and the app's \"Mis recetas\" list. Captured at scroll 0 with a clip below the fold, so the fixed nav pill and bottom pill are outside the frame; nothing hidden.",
         "recaptured": true
       },
       {
         "device": "desktop",
         "index": 2,
         "url": "https://mymedesp.com/customers/",
-        "target": "viewport 1010x631 CSS px at DSF 1600/1010, clip from #import top + 108: eyebrow through the \"Probar ahora\" button and the whole mockup",
-        "hidden": [
-          "header.fixed (floating nav pill)",
-          "footer.fixed (floating pill with social links, privacy and year)",
-          "#site-header"
-        ],
-        "why": "Section 2: \"Importación inteligente\" with its benefits next to the app's \"Mis recetas\" list (recipe cards with photo, time, servings, difficulty).",
+        "target": "viewport 1010x631 CSS px at DSF 1600/1010, scroll 0, clip from #import top + 108: eyebrow through the \"Probar ahora\" button and the whole mockup (three recipe cards)",
+        "hidden": [],
+        "why": "Section 2: \"Importación inteligente\" with its benefits next to the app's \"Mis recetas\" list. Captured at scroll 0 with a clip below the fold, so the fixed nav pill and bottom pill are outside the frame; nothing hidden. Byte-identical to the previous shot, which had hidden the same bars.",
         "recaptured": true
       },
       {
         "device": "mobile",
         "index": 1,
         "url": "https://mymedesp.com/customers/",
-        "target": "viewport 366x792 at DSF 600/366, clip from #import top + 150: heading \"Guarda recetas de cualquier lugar en segundos\", intro, the four benefits, \"Probar ahora\" and the top of the \"Mis recetas\" mockup (header, search, filter chips), cut in the gap before the first recipe card",
-        "hidden": [
-          "header.fixed (floating nav pill)",
-          "footer.fixed (floating pill with social links, privacy and year)",
-          "#site-header"
-        ],
-        "why": "Section 2: the \"Importación inteligente\" block from its heading down; same block as the desktop shot, which continues with the recipe cards.",
+        "target": "viewport 486x1051 at DSF 600/486, scroll 0, clip from the first benefit (#import li) - 14: the four benefits, \"Probar ahora\" and the whole \"Mis recetas\" mockup (three recipe cards)",
+        "hidden": [],
+        "why": "Section 2: same block as the desktop shot (benefits, button, recipe list); the heading and intro are above the cut. Before, the mobile shot stopped at the search bar and did not show the recipe cards the desktop shot shows. Captured at scroll 0 with a clip below the fold, so the fixed nav pill and bottom pill are outside the frame; nothing hidden.",
         "recaptured": true
       },
       {
         "device": "desktop",
         "index": 3,
         "url": "https://mymedesp.com/customers/",
-        "target": "viewport 700x438 CSS px (stacked layout) at DSF 1600/700, clip from #planning top + 445: \"Empieza a planificar\" button and the top of the day-menu mockup (date, calories, suggest-a-week button, breakfast), cut in the gap before lunch",
-        "hidden": [
-          "header.fixed (floating nav pill)",
-          "footer.fixed (floating pill with social links, privacy and year)",
-          "#site-header"
-        ],
-        "why": "Section 3: the day-menu mockup at a ~700 px wide layout so its text is legible once shown at ~630 px: date, today's calories, the suggest-a-week button and breakfast, with the planning call-to-action.",
+        "target": "viewport 700x438 CSS px (stacked layout) at DSF 1600/700, scroll 0, clip from #planning top + 445: \"Empieza a planificar\" button and the top of the day-menu mockup (date, calories, suggest-a-week button, breakfast)",
+        "hidden": [],
+        "why": "Section 3: the day-menu mockup at a ~700 px wide layout so its text is legible once shown at ~630 px. Captured at scroll 0 with a clip below the fold, so the fixed nav pill and bottom pill are outside the frame; nothing hidden.",
         "recaptured": true
       },
       {
         "device": "mobile",
         "index": 2,
         "url": "https://mymedesp.com/customers/",
-        "target": "viewport 420x909 at DSF 600/420, clip from #planning top + 443: last three benefits, \"Empieza a planificar\" and the whole day-menu mockup",
-        "hidden": [
-          "header.fixed (floating nav pill)",
-          "footer.fixed (floating pill with social links, privacy and year)",
-          "#site-header"
-        ],
-        "why": "Section 3: the day menu mockup and the \"Empieza a planificar\" button; same screen as the desktop shot.",
+        "target": "viewport 420x909 at DSF 600/420, scroll 0, clip from #planning top + 443: last three benefits, \"Empieza a planificar\" and the whole day-menu mockup (Desayuno, Almuerzo, Cena)",
+        "hidden": [],
+        "why": "Section 3: the day menu mockup and the \"Empieza a planificar\" button; same screen as the desktop shot. Captured at scroll 0 with a clip below the fold, so the fixed nav pill and bottom pill are outside the frame; nothing hidden.",
         "recaptured": true
       }
     ]
@@ -231,84 +204,63 @@
         "device": "desktop",
         "index": 0,
         "url": "https://www.patrisantanaestetica.com/",
-        "target": "scroll 0",
-        "hidden": [
-          "div.stick (fixed \"Reservar en Booksy / WhatsApp\" bar that covered the Barbería chip)"
-        ],
-        "why": "Hero: brand, services and booking calls to action."
+        "target": "viewport 1080x675 CSS px at DSF 1600/1080, scroll 0: header, hero, title and the booking buttons; edges fall in gaps",
+        "hidden": [],
+        "why": "Home card: header, brand and the two booking buttons; the 1440x900 shot cut the \"Galería\" heading in half at the bottom. The booking bar is part of the page flow here.",
+        "recaptured": true
       },
       {
         "device": "desktop",
         "index": 1,
         "url": "https://www.patrisantanaestetica.com/",
-        "target": "viewport 854x534 CSS px at DSF 1600/854, document y 747: service chips, \"Galería\" with three whole photos (the fourth starts beyond the carousel edge) and the Instagram link",
-        "hidden": [
-          "div.stick (fixed \"Reservar en Booksy / WhatsApp\" bar)"
-        ],
-        "why": "Section 1: the eight service chips and the photo gallery (nails, haircut, lashes). Width 854 so the carousel edge falls in the gap after the third photo.",
+        "target": "viewport 854x534 CSS px at DSF 1600/854, scroll 0, clip at document y 747: service chips, \"Galería\" with three whole photos (the fourth starts beyond the carousel edge) and the Instagram link",
+        "hidden": [],
+        "why": "Section 1: the eight service chips and the photo gallery (nails, haircut, lashes). Width 854 so the carousel edge falls in the gap after the third photo. The fixed \"Reservar en Booksy / WhatsApp\" bar sits outside the frame (scroll 0 + clip below the fold, or a viewport taller than the clip); nothing hidden.",
         "recaptured": true
       },
       {
         "device": "mobile",
         "index": 0,
         "url": "https://www.patrisantanaestetica.com/",
-        "target": "viewport 500x1082 at DSF 600/500, document y 70: hero, service chips, \"Galería\" with two whole photos and the Instagram link",
-        "hidden": [
-          "div.stick (fixed \"Reservar en Booksy / WhatsApp\" bar)"
-        ],
-        "why": "Section 1: the same chips and gallery as the desktop shot, with the hero above. Width 500 so the carousel edge falls in the gap after the second photo (at 390-420 the second photo is always cut).",
+        "target": "viewport 500x2400 (tall so the fixed bar sits below the frame), clip 500x1082 at DSF 600/500 from document y 70: hero, service chips, \"Galería\" with two whole photos and the Instagram link",
+        "hidden": [],
+        "why": "Section 1: the same chips and gallery as the desktop shot, with the hero above. Width 500 so the carousel edge falls in the gap after the second photo. The fixed \"Reservar en Booksy / WhatsApp\" bar sits outside the frame (scroll 0 + clip below the fold, or a viewport taller than the clip); nothing hidden.",
         "recaptured": true
       },
       {
         "device": "desktop",
         "index": 2,
         "url": "https://www.patrisantanaestetica.com/",
-        "target": "viewport 854x534 CSS px at DSF 1600/854, document y 1272: \"Tarifas\" heading, Manicura and Pedicura lists, cut above the Cejas heading",
-        "hidden": [
-          "div.stick (fixed \"Reservar en Booksy / WhatsApp\" bar)",
-          "Price column (.rp) set to visibility:hidden, so no prices show"
-        ],
-        "why": "Section 2: the price list structure by category: services, duration and the explanation line. Prices hidden.",
+        "target": "viewport 854x534 CSS px at DSF 1600/854, scroll 0, clip at document y 1272: \"Tarifas\" heading, Manicura and Pedicura lists with duration and price, cut above the Cejas heading",
+        "hidden": [],
+        "why": "Section 2: the price list structure by category: services, duration, explanation line and price (service prices, not plans; the price column is not hidden). Shows prices: the page needs the \"indicative prices\" footnote. The fixed \"Reservar en Booksy / WhatsApp\" bar sits outside the frame (scroll 0 + clip below the fold); nothing hidden.",
         "recaptured": true
       },
       {
         "device": "mobile",
         "index": 1,
         "url": "https://www.patrisantanaestetica.com/",
-        "target": "viewport 420x909 at DSF 600/420, document y 1232: \"Tarifas\", Manicura and Pedicura open (accordion toggles visible), cut in the gap before Cejas",
-        "hidden": [
-          "div.stick (fixed \"Reservar en Booksy / WhatsApp\" bar)",
-          "Price column (.rp) set to visibility:hidden"
-        ],
-        "why": "Section 2: same lists as the desktop shot, showing the open/close marks of each category.",
+        "target": "viewport 420x909 at DSF 600/420, scroll 0, clip at document y 1232: \"Tarifas\", Manicura and Pedicura open (accordion marks visible) with prices, cut in the gap before Cejas",
+        "hidden": [],
+        "why": "Section 2: same lists as the desktop shot, showing the open/close marks of each category. Shows prices. The fixed \"Reservar en Booksy / WhatsApp\" bar sits outside the frame (scroll 0 + clip below the fold); nothing hidden.",
         "recaptured": true
       },
       {
         "device": "desktop",
         "index": 3,
         "url": "https://www.patrisantanaestetica.com/",
-        "target": "viewport 854x534 CSS px at DSF 1600/854, document y 3070: \"La casa\" heading and the two profile cards",
-        "hidden": [
-          "div.stick (fixed \"Reservar en Booksy / WhatsApp\" bar)",
-          ".infogrid (hours, address, phone, map) set to visibility:hidden",
-          ".ctas (final booking buttons) set to visibility:hidden",
-          ".ft (legal footer) set to visibility:hidden"
-        ],
-        "why": "Section 3: Patricia (beauty) and Echedey (barbering) with their photos. The contact block, map and footer were hidden because they are utility content, not the business.",
+        "target": "viewport 790x494 CSS px at DSF 1600/790, scroll 0, clip at document y 3123: \"La casa\" heading and the two profile cards; the bottom edge falls in the 8 px gap before the hours/map block",
+        "hidden": [],
+        "why": "Section 3: Patricia (beauty) and Echedey (barbering) with their photos. Width 790 makes the frame end exactly between the cards and the contact block, so the contact block is outside the frame and nothing was hidden.",
         "recaptured": true
       },
       {
         "device": "mobile",
         "index": 2,
         "url": "https://www.patrisantanaestetica.com/",
-        "target": "viewport 420x909 at DSF 600/420, document y 4232: \"La casa\" heading and both profile cards",
-        "hidden": [
-          "div.stick (fixed \"Reservar en Booksy / WhatsApp\" bar)",
-          ".infogrid",
-          ".ctas",
-          ".ft (all visibility:hidden)"
-        ],
-        "why": "Section 3: same cards as the desktop shot, stacked.",
+        "target": "viewport 390x844 at DSF 600/390, scroll 0, clip at document y 4366: \"La casa\" heading and both profile cards, bottom edge in the gap before the hours/map block",
+        "hidden": [],
+        "why": "Section 3: same cards as the desktop shot, stacked. Nothing hidden.",
         "recaptured": true
       }
     ]
@@ -331,72 +283,64 @@
         "device": "desktop",
         "index": 0,
         "url": "https://rachafit.com/",
-        "target": "scroll 0, colorScheme dark",
+        "target": "viewport 1160x725 CSS px at DSF 1600/1160, scroll 0, colorScheme dark",
         "hidden": [],
-        "why": "Landing: \"No rompas la racha\". Unchanged.",
-        "recaptured": false
+        "why": "Landing card: \"No rompas la racha\", the three ways to log, and the start of \"El juego\" is below the cut; the bottom edge falls in the gap under the three \"Registro en segundos\" columns (the 1440x900 shot cut the next block).",
+        "recaptured": true
       },
       {
         "device": "desktop",
         "index": 1,
         "url": "https://rachafit.com/journal",
-        "target": "enter via /demo (\"Pruébalo sin cuenta\"), open /journal; viewport 557x1500 at DSF 1600/557, full-page clip y = top of the \"MARTES, 8 DE DICIEMBRE\" card, 557x348 CSS px; colorScheme dark",
-        "hidden": [
-          "fixed pill \"MODO DEMO · Salir\"",
-          "floating \"Registrar entrenamiento\" button (display:none)"
-        ],
-        "why": "Section 1: the journal card for the day: sets x kilos x reps per exercise, a walk and the written note. The demo content is the app's seeded data. Tab bar is outside the clip."
+        "target": "enter via /demo (\"Pruébalo sin cuenta\"), open /journal; viewport 557x2600 at DSF 1600/557, clip at the top border of the \"MARTES, 8 DE DICIEMBRE\" card, 557x348 CSS px; colorScheme dark",
+        "hidden": [],
+        "why": "Section 1: the journal card for the day: sets x kilos x reps per exercise, a walk and the written note. The demo content is the app's seeded data. The fixed \"MODO DEMO · Salir\" pill, the floating button and the tab bar sit at the bottom of a very tall viewport, outside the clip; nothing hidden.",
+        "recaptured": true
       },
       {
         "device": "mobile",
         "index": 0,
         "url": "https://rachafit.com/journal",
-        "target": "enter via /demo, open /journal; viewport 352x1500 at DSF 600/352, full-page clip from the Tuesday card's top border (y = card top), 352x761",
-        "hidden": [
-          "fixed pill \"MODO DEMO · Salir\"",
-          "floating \"Registrar entrenamiento\" button (display:none)"
-        ],
-        "why": "Section 1: the same journal, two day cards."
+        "target": "enter via /demo, open /journal; viewport 510x2600 at DSF 600/510, clip at the top border of the Tuesday card, 510x1100 CSS px: the Martes, Lunes and Domingo cards whole (the frame is stretched 0.3 % to the exact export height)",
+        "hidden": [],
+        "why": "Section 1: the same journal, three day cards. 510 px wide so no exercise name or pace is cut with an ellipsis (at 350 px \"Press de banca\" became \"Pres...\"). The fixed \"MODO DEMO · Salir\" pill, the floating button and the tab bar sit at the bottom of a very tall viewport, outside the clip; nothing hidden.",
+        "recaptured": true
       },
       {
         "device": "desktop",
         "index": 2,
         "url": "https://rachafit.com/journal",
-        "target": "enter via /demo, open /journal, press \"Registrar entrenamiento\", then \"O cuéntalo en una frase\" and type the app's own example (\"Banca 75×8, 80×6…\"); not sent; viewport 848x530 at DSF 1600/848; colorScheme dark",
-        "hidden": [
-          "fixed pill \"MODO DEMO · Salir\""
-        ],
-        "why": "Section 2: the \"¿Qué entrenaste?\" sheet with a workout written in one sentence, and the camera/gallery/voice options. The dimmed page behind the sheet is the app's own."
+        "target": "enter via /demo, open /journal, press \"Registrar entrenamiento\", then \"O cuéntalo en una frase (texto, foto o voz)\" and type the app's own example (\"Banca 75×8, 80×6…\"); not sent; viewport 848x530 at DSF 1600/848; colorScheme dark",
+        "hidden": [],
+        "why": "Section 2: the \"¿Qué entrenaste?\" sheet with a workout written in one sentence, and the camera/gallery/voice options. The dimmed page behind the sheet is the app's own; the sheet covers the demo pill, nothing hidden.",
+        "recaptured": true
       },
       {
         "device": "mobile",
         "index": 1,
         "url": "https://rachafit.com/journal",
         "target": "same flow; viewport 396x857 at DSF 600/396; colorScheme dark",
-        "hidden": [
-          "fixed pill \"MODO DEMO · Salir\""
-        ],
-        "why": "Section 2: same sheet."
+        "hidden": [],
+        "why": "Section 2: same sheet. The sheet covers the demo pill, nothing hidden.",
+        "recaptured": true
       },
       {
         "device": "desktop",
         "index": 3,
         "url": "https://rachafit.com/rangos",
-        "target": "enter via /demo and open /rangos, collapse \"Cómo funciona el ranking\"; viewport 560x1500 at DSF 1600/560, full-page clip y 280, 560x350: the collapsed info card and ranking rows 1 to 4",
-        "hidden": [
-          "fixed pill \"MODO DEMO · Salir\""
-        ],
-        "why": "Narrow viewport so the app column fills about 80% of the frame and the rank badges are legible; the top and bottom edges fall in gaps between elements."
+        "target": "enter via /demo and open /rangos, collapse \"Cómo funciona el ranking\" (a click on the app's own toggle); viewport 560x2600 at DSF 1600/560, clip y 280, 560x350: the collapsed info card and ranking rows 1 to 4",
+        "hidden": [],
+        "why": "Narrow viewport so the app column fills about 80% of the frame and the rank badges are legible. The fixed \"MODO DEMO · Salir\" pill, the floating button and the tab bar sit at the bottom of a very tall viewport, outside the clip; nothing hidden. Byte-identical to the previous shot, which had hidden the pill.",
+        "recaptured": true
       },
       {
         "device": "mobile",
         "index": 2,
         "url": "https://rachafit.com/rangos",
-        "target": "same flow; viewport 384x1500 at DSF 600/384, full-page clip y 0, 384x831 CSS px: ends at the bottom of row 7; colorScheme dark",
-        "hidden": [
-          "fixed pill \"MODO DEMO · Salir\""
-        ],
-        "why": "Section 3: same ranking."
+        "target": "same flow; viewport 384x2600 at DSF 600/384, clip y 0, 384x831 CSS px: ends at the bottom of row 7; colorScheme dark",
+        "hidden": [],
+        "why": "Section 3: same ranking. The fixed \"MODO DEMO · Salir\" pill, the floating button and the tab bar sit at the bottom of a very tall viewport, outside the clip; nothing hidden. Byte-identical to the previous shot.",
+        "recaptured": true
       }
     ]
   },
@@ -418,10 +362,10 @@
         "device": "desktop",
         "index": 0,
         "url": "https://www.misopos.app/",
-        "target": "scroll 0",
+        "target": "viewport 1300x813 CSS px at DSF 1600/1300, scroll 0: header and hero; bottom edge falls in the gap before the next section's eyebrow",
         "hidden": [],
-        "why": "Landing: \"Practica con exámenes cuando los necesites\". Unchanged.",
-        "recaptured": false
+        "why": "Landing card: \"Practica con exámenes cuando los necesites\" with the exam preview, the new-badge and the average-score card (the 1440x900 shot cut the next heading).",
+        "recaptured": true
       },
       {
         "device": "desktop",
@@ -442,18 +386,20 @@
       {
         "device": "desktop",
         "index": 2,
-        "url": "https://www.misopos.app/examinations/auxiliar-administrativo-age",
-        "target": "viewport 974x609 CSS px at DSF 1600/974, scrollY 1686: \"Temario\" eyebrow, \"28 temas incluidos.\" and the first five topics, cut between rows",
+        "url": "https://www.misopos.app/examinations/administrativo-age",
+        "target": "viewport 850x531 CSS px at DSF 1600/850 (compact header), scrollY 1340: \"Temario\" eyebrow, \"45 temas incluidos.\" with its \"Todos los temas accesibles tras suscripción\" pill and topics 1 to 7 (\"Tema 1. La Constitución Española de 1978\" to \"Tema 7. La Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno\"); bottom edge falls 3 px below the divider after topic 7, so no row is cut. The \"+ 33 temas más, disponibles tras suscribirte\" row and the plan block are outside the frame; the bottom of the rules card above sits under the sticky header",
         "hidden": [],
-        "why": "Section 2: the syllabus of Auxiliar Administrativo (AGE), topic by topic. The subscription block with the price is above the window."
+        "why": "Section 2: the syllabus of Administrativo (AGE), the same oposición as section 1, topic by topic. The subscription block with the price is above the window and nothing was removed from the DOM.",
+        "recaptured": true
       },
       {
         "device": "mobile",
         "index": 1,
-        "url": "https://www.misopos.app/examinations/auxiliar-administrativo-age",
-        "target": "viewport 396x857 at DSF 600/396, scrollY 1737: same syllabus, cut between rows",
+        "url": "https://www.misopos.app/examinations/administrativo-age",
+        "target": "viewport 390x844 at DSF 600/390, scrollY 1720: same syllabus stretch, \"Temario\" eyebrow, \"45 temas incluidos.\", the pill and topics 1 to 10 (\"Tema 1.\" to \"Tema 10. La Administración local\"); bottom edge falls 3 px below the divider after topic 10, so no row is cut; the bottom of the rules card above sits under the sticky header",
         "hidden": [],
-        "why": "Section 2: same syllabus list."
+        "why": "Section 2: same syllabus list as the desktop shot (topics 1 to 7 are common to both; the taller frame fits three more). No DOM changes.",
+        "recaptured": true
       },
       {
         "device": "desktop",
@@ -491,10 +437,10 @@
         "device": "desktop",
         "index": 0,
         "url": "https://pokexia.com/",
-        "target": "scroll 0",
+        "target": "viewport 1190x744 CSS px at DSF 1600/1190, scroll 0, colorScheme dark: header and the Charizard ex hero card; bottom edge falls inside the hero panel's padding",
         "hidden": [],
-        "why": "Landing: scan Pokémon cards for free. Unchanged.",
-        "recaptured": false
+        "why": "Home card: scan Pokémon cards for free, Charizard ex with its Cardmarket price (309,18 €). Shows a price (card market value). The 1440x900 shot cut two feature cards in half at the bottom.",
+        "recaptured": true
       },
       {
         "device": "desktop",
@@ -552,6 +498,6 @@
       "mobile": "390x844 @1.538 -> 600x1298"
     },
     "tool": "headless Chromium (Playwright), locale es-ES, screenshot of the stated viewport or clip, resized to the exact export size, WebP quality 82",
-    "note": "Only the images the project page uses are documented in 'views' (desktop[0] card, desktop[1..3] and mobile[0..2], one per section). Other files in the arrays are not referenced by the page. Where a clip is listed, the screenshot is a clip of the page at the stated viewport (the viewport can be narrower than the nominal 1440/390 so text stays readable once shown at ~650 px), rendered at the stated DSF and resized to the export size."
+    "note": "Only the images the project page uses are documented in 'views' (desktop[0] card, desktop[1..3] and mobile[0..2], one per section). Other files in the arrays are not referenced by the page. Where a clip is listed, the screenshot is a clip of the page at the stated viewport (the viewport can be narrower than the nominal 1440/390 so text stays readable once shown at ~650 px), rendered at the stated DSF and resized to the export size. Nothing in the page is hidden or removed: fixed bars are kept out of the frame by shooting at scroll 0 and clipping below the fold (page.screenshot fullPage with clip), or with a viewport much taller than the clip. Chromium is launched with --enable-features=OverlayScrollbar so a reserved scrollbar gutter (scrollbar-gutter: stable) does not leave a blank strip on the right of full-width sections."
   }
 }
