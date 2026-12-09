@@ -49,6 +49,7 @@ function jsonLd(c: ServiceContent) {
         "@type": "Service",
         "@id": `${url}#service`,
         name: c.h1,
+        description: c.lede,
         serviceType: c.serviceType,
         url,
         provider: { "@id": ORG_ID },
