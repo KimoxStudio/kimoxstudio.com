@@ -26,53 +26,67 @@
         "device": "desktop",
         "index": 1,
         "url": "https://cafeteriabonitavida.com/menu",
-        "target": "viewport 960x600 CSS px at DSF 1600/960, scrollY 281: chip rows through the whole special card, price 5,95 € visible; top and bottom edges fall in gaps (before the chips, before the \"Tostas\" heading)",
-        "hidden": [],
-        "why": "Section 1: the menu categories and the Moroccan breakfast special (msemen) with its price (5,95 €); nothing hidden. Shows a price: the page needs the \"indicative prices\" footnote.",
+        "target": "viewport 820x513 CSS px at DSF 1600/820 (1.9512195), scrollY 480, UI language es: the whole teal special card (title, text, price 5,95 €, tea note, allergen icons, photo); top edge in the gap under the category chips (chips end at 457), bottom edge in the gap above the \"Tostas\" heading (starts at 1000); export crops 1 px from the bottom (1001 -> 1000)",
+        "hidden": [
+          "html scrollbar and carousel scrollbar (scrollbar-width:none), floating back-to-top button (.fixed, visibility:hidden; it appears after scrolling) - all only for the capture"
+        ],
+        "why": "Section 1: the signature item of the menu, the Moroccan breakfast special (msemen) with its price. The card is the only teal block in the three sections, so it does not look like the white cards of section 2. The category chips are no longer in frame (previous shot kept them at ~10 px on screen). Shows a price: the page needs the \"indicative prices\" footnote.",
         "recaptured": true
       },
       {
         "device": "mobile",
         "index": 0,
         "url": "https://cafeteriabonitavida.com/menu",
-        "target": "viewport 480x1038 at DSF 600/480, scrollY 329: five chip rows and the whole special card (photo, text, price 5,95 €, allergen icons); top and bottom edges fall in gaps",
-        "hidden": [],
-        "why": "Section 1: same chips and special card as the desktop shot; 480 px wide so the whole card fits without cutting it. Shows a price (5,95 €).",
+        "target": "viewport 400x865 at DSF 1.5, scrollY 585, UI language es: the same special card, whole; top edge in the gap under the chips (end 559), bottom edge before the \"Tostas\" heading (1473)",
+        "hidden": [
+          "same as desktop"
+        ],
+        "why": "Section 1: same card as the desktop shot. Shows a price (5,95 €).",
         "recaptured": true
       },
       {
         "device": "desktop",
         "index": 2,
         "url": "https://cafeteriabonitavida.com/bakery",
-        "target": "viewport 800x500 CSS px at DSF 1600/800, scrollY 675: the four ghoribas cards (2x2), whole; top edge in the gap under the photo carousel row, bottom edge in the gap before the Briouats cards",
-        "hidden": [],
-        "why": "Section 2: the artisan pastry page, only the four ghoribas cards (name, ingredients, allergen icons, \"Sin gluten\" tag). The photo carousel row is no longer in frame. No prices on this page.",
+        "target": "viewport 820x513 at DSF 1600/820, scrollY 652: the four ghoribas cards (2x2), whole; top edge 12 px under the photo carousel row, bottom edge 6 px above the next card row (Briouats / Chebakia); export crops 1 px (1001 -> 1000)",
+        "hidden": [
+          "same as section 1 (the carousel scrollbar sits just above the top edge)"
+        ],
+        "why": "Section 2 (owner decision: only the ghoribas cards): name, ingredients, allergen icons and \"Sin gluten\" tag of each. Same crop as before with balanced margins (previous one left 12 px at the bottom). No prices.",
         "recaptured": true
       },
       {
         "device": "mobile",
         "index": 1,
         "url": "https://cafeteriabonitavida.com/bakery",
-        "target": "viewport 430x930 at DSF 600/430, scrollY 1119: the same four ghoribas cards stacked, whole; top edge under the photo carousel row, bottom edge before the Briouats card",
-        "hidden": [],
-        "why": "Section 2: same four ghoribas cards as the desktop shot.",
+        "target": "viewport 440x952 at DSF 600/440, scrollY 1088 (carousel scrollbar hidden): the four ghoribas cards stacked, whole; top edge 7 px under the carousel photos, bottom edge in the gap before the Briouats card",
+        "hidden": [
+          "same as section 1"
+        ],
+        "why": "Section 2: same four ghoribas cards as the desktop shot. The width 440 was chosen so the 4th card ends inside the 12 px gap before the 5th.",
         "recaptured": true
       },
       {
         "device": "desktop",
         "index": 3,
         "url": "https://cafeteriabonitavida.com/gallery",
-        "target": "viewport 800x500 CSS px at DSF 1600/800, scrollY 0: header, heading, intro and the first photo row, cut in the gap before the second row",
-        "hidden": [],
-        "why": "Section 3: the gallery page: heading and intro, then the photo grid (storefront, breakfast plates and drinks; the mobile shot also shows the interior). No prices, no text on the photos beyond the shop sign."
+        "target": "viewport 800x500 at DSF 2, scrollY 199: the intro line and the first two rows of the photo grid (4x2 = 8 photos); top edge just under the \"Galería\" heading box (glyphs have no descenders), bottom edge 2 px before the third row",
+        "hidden": [
+          "same as section 1 (no header, no heading in frame)"
+        ],
+        "why": "Section 3: eight photos (storefront, breakfast plate, toast, glass of coffee with milk, interior, bowl, crepe, pastry trays) instead of one row of four plus header and menu button. No prices; the only text on the photos is the shop sign.",
+        "recaptured": true
       },
       {
         "device": "mobile",
         "index": 2,
         "url": "https://cafeteriabonitavida.com/gallery",
-        "target": "viewport 414x896 at DSF 600/414, scrollY 0: header, heading, intro and the first three photo rows",
-        "hidden": [],
-        "why": "Section 3: the gallery page: heading and intro, then the photo grid (storefront, breakfast plates and drinks; the mobile shot also shows the interior). No prices, no text on the photos beyond the shop sign."
+        "target": "viewport 414x896 at DSF 600/414, scrollY 193: the intro text and the first four rows of the 2-column grid (the same eight photos, same order, as the desktop shot); export crops 1 px (1299 -> 1298)",
+        "hidden": [
+          "same as section 1"
+        ],
+        "why": "Section 3: same eight photos as the desktop shot.",
+        "recaptured": true
       }
     ]
   },
