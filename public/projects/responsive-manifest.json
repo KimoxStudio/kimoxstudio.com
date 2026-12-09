@@ -25,23 +25,24 @@
       {
         "device": "desktop",
         "index": 1,
-        "url": "https://cafeteriabonitavida.com/menu",
-        "target": "viewport 820x513 CSS px at DSF 1600/820 (1.9512195), scrollY 480, UI language es: the whole teal special card (title, text, price 5,95 €, tea note, allergen icons, photo); top edge in the gap under the category chips (chips end at 457), bottom edge in the gap above the \"Tostas\" heading (starts at 1000); export crops 1 px from the bottom (1001 -> 1000)",
+        "url": "https://cafeteriabonitavida.com/",
+        "target": "viewport 880x550 CSS px at DSF 1600/880 (1.8181818), scrollY 640, UI language es, scrollbar hidden: the home section under the hero (the section starts at 604, the hero ends there): the printed menu photo (alt \"La carta de Bonita Vida junto a un girasol, sobre la mesa de madera del local\", the site's own object-cover crop, 372x320 CSS) next to the divider and the intro paragraph, plus the first row of teaser cards (\"Nuestra historia\", \"Carta\"); top edge in the empty padding above the photo (photo starts at 668), bottom edge in the gap under the cards (cards end 1171, next row starts 1195; frame ends 1190); the header and hero are out of frame",
         "hidden": [
-          "html scrollbar and carousel scrollbar (scrollbar-width:none), floating back-to-top button (.fixed, visibility:hidden; it appears after scrolling) - all only for the capture"
+          "html scrollbar (scrollbar-width:none), floating buttons (.fixed, visibility:hidden) - only for the capture",
+          "the photo img got sizes=\"100vw\" so Next.js serves its own larger srcset variant (w=1920, same photo, same crop) instead of the 640 px one; nothing else was changed"
         ],
-        "why": "Section 1: the signature item of the menu, the Moroccan breakfast special (msemen) with its price. The card is the only teal block in the three sections, so it does not look like the white cards of section 2. The category chips are no longer in frame (previous shot kept them at ~10 px on screen). Shows a price: the page needs the \"indicative prices\" footnote.",
+        "why": "Section 1 (Reto): the printed Bonita Vida menu, which is what the text says was on paper, shown as it sits on the client's home page, next to its intro and the Carta teaser (msemen). No prices, no reviews (the reviews block lies below the frame), no repetition of the ghoribas cards (section 2) or the gallery (section 3). Replaces the previous capture of the menu special card with price.",
         "recaptured": true
       },
       {
         "device": "mobile",
         "index": 0,
-        "url": "https://cafeteriabonitavida.com/menu",
-        "target": "viewport 400x865 at DSF 1.5, scrollY 585, UI language es: the same special card, whole; top edge in the gap under the chips (end 559), bottom edge before the \"Tostas\" heading (1473)",
+        "url": "https://cafeteriabonitavida.com/",
+        "target": "viewport 400x866 CSS px at DSF 1.5, scrollY 540, UI language es: same content, single column: the menu photo (352x288 CSS, the site's own crop), the intro paragraph and the cards \"Nuestra historia\" and \"Carta\"; top edge in the empty padding above the photo (photo starts at 551), bottom edge in the gap under the \"Carta\" card (ends 1396, the next card starts at 1420; frame ends 1406); export crops 1 px from the bottom (1299 -> 1298)",
         "hidden": [
           "same as desktop"
         ],
-        "why": "Section 1: same card as the desktop shot. Shows a price (5,95 €).",
+        "why": "Section 1 (Reto): same content as the desktop shot. No price.",
         "recaptured": true
       },
       {
