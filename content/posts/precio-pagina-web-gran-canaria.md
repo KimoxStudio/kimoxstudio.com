@@ -35,7 +35,7 @@ body:
 
     El precio de una web con base de datos y panel depende de sus funcionalidades finales. Estas son las preguntas que más mueven el presupuesto:
 
-    - **¿Cuántas cosas tiene que hacer?** Una página que presenta tus servicios con un botón de WhatsApp es una landing. La web de la [Cafetería Bonita Vida](https://cafeteriabonitavida.com), en el barrio de Schamann, tiene carta online, galería del local, catering y las reseñas de Google integradas. Cada pieza de ese tipo lleva su propio diseño y su propia programación.
+    - **¿Cuántas cosas tiene que hacer?** Una página que presenta tus servicios con un botón de WhatsApp es una landing. La web de la [Cafetería Bonita Vida](https://cafeteriabonitavida.com), en Schamann, tiene carta online, galería del local, catering y las reseñas de Google integradas. Cada pieza de ese tipo lleva su propio diseño y su propia programación.
     - **¿Entra gente con usuario y contraseña?** En cuanto hay usuarios, datos guardados o un panel para que tú cambies el contenido, pasas de una landing a una web con base de datos y panel.
     - **¿En cuántos idiomas?** Si vendes al turismo, puede que necesites la web en español, en inglés o en otros idiomas, cada uno bien indexado en Google. Cada idioma es otra versión de cada página que hay que preparar y mantener.
     - **¿Con qué se conecta?** Reservas, pagos, una API externa o un modelo de lenguaje. Cada integración se diseña, se programa y se prueba por separado.
@@ -161,7 +161,7 @@ body:
 
     データベースと管理画面付きのウェブサイトの料金は、最終的な機能で決まります。見積もりを大きく動かすのは、次のような質問です。
 
-    - **サイトにいくつのことをさせるか。** サービス紹介とWhatsAppボタンだけのページなら、ランディングページです。ラス・パルマスのシャマン地区にある[Cafetería Bonita Vida](https://cafeteriabonitavida.com)のサイトには、オンラインメニュー、店内ギャラリー、ケータリング、Googleレビューの埋め込みがあります。こうした要素の一つひとつに、それぞれのデザインとプログラミングが必要です。
+    - **サイトにいくつのことをさせるか。** サービス紹介とWhatsAppボタンだけのページなら、ランディングページです。ラス・パルマスのスチャマン地区にある[Cafetería Bonita Vida](https://cafeteriabonitavida.com)のサイトには、オンラインメニュー、店内ギャラリー、ケータリング、Googleレビューの埋め込みがあります。こうした要素の一つひとつに、それぞれのデザインとプログラミングが必要です。
     - **ログインする人がいるか。** ユーザーアカウント、保存されるデータ、あるいはご自身で内容を変更するための管理画面が必要になった時点で、ランディングページからデータベースと管理画面付きのサイトに変わります。
     - **何か国語で作るか。** 観光客向けに販売しているなら、スペイン語、英語、その他の言語のサイトが必要かもしれません。それぞれの言語をGoogleに正しくインデックスさせる必要があり、言語が増えるごとに全ページの別バージョンを用意し、管理することになります。
     - **何と連携するか。** 予約、決済、外部API、大規模言語モデルなど。連携はひとつずつ設計し、開発し、テストします。

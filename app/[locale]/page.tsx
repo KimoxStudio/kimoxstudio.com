@@ -1,7 +1,6 @@
 import "../landing.css";
 import { languageAlternates, localeUrl } from "@/lib/urls";
-import { getAllProjects } from "@/lib/projects";
-import { CONTACT_PROPS, FOOTER_PROPS } from "./_shared/content";
+import { CONTACT_PROPS, FOOTER_PROPS, projectItems } from "./_shared/content";
 import type { PageNode } from "@/kx/template-types";
 import { PageComponent } from "@/kx/templates/page/component";
 import { SiteNavComponent } from "@/kx/templates/site-nav/component";
@@ -182,9 +181,9 @@ export default function HomePage() {
               },
               title: { es: "Aplicaciones web", en: "Web applications", ja: "ウェブアプリケーション" },
               body: {
-                es: "Apps web completas con base de datos, autenticación y panel propio, como Mymedesp o Pokexia. También tiendas online.",
-                en: "Full web apps with database, auth and admin panel, like Mymedesp or Pokexia. Online stores too.",
-                ja: "データベース、認証、管理画面を備えた本格的なウェブアプリ。Mymedesp や Pokexia のような。オンラインストアも承ります。",
+                es: "Apps web completas con base de datos, autenticación y panel propio, como Mymedesp o Holovisor. También tiendas online.",
+                en: "Full web apps with database, auth and admin panel, like Mymedesp or Holovisor. Online stores too.",
+                ja: "データベース、認証、管理画面を備えた本格的なウェブアプリ。Mymedesp や Holovisor のような。オンラインストアも承ります。",
               },
               bullets: {
                 es: ["Stack moderno", "Escalable", "Hosting incluido el primer año"],
@@ -305,7 +304,7 @@ export default function HomePage() {
             en: "Since we build it from scratch, we start with a minimum commitment. Just enough to do it right and make it worth it. After that, you carry on month to month.",
             ja: "ゼロから構築するため、開始時に最低契約期間を設けています。きちんと作り、費用に見合う形にするための期間です。その後は月単位でご継続いただけます。",
           },
-          ctaLabel: { es: "Quiero la mía así", en: "I want mine this way", ja: "月額プランについて相談する" },
+          ctaLabel: { es: "Quiero la mía así →", en: "I want mine this way →", ja: "月額プランについて相談する →" },
         }}
         node={stubNode("web-service", "web-service")}
       />
@@ -373,10 +372,8 @@ export default function HomePage() {
             en: "Projects we've delivered.",
             ja: "私たちが手がけたプロジェクト。",
           },
-          viewSite: { es: "Visitar", en: "Visit", ja: "訪問" },
-          viewMore: { es: "Ver más", en: "View more", ja: "詳しく見る" },
-          // Cards never read `sections` or `links`; keep them out of the client payload.
-          items: getAllProjects().map(({ sections, links, ...card }) => card),
+          viewSite: { es: "Visitar →", en: "Visit →", ja: "訪問 →" },
+          items: projectItems(["bonitaVida", "holovisor", "mymedesp", "patriSantana", "rachafit"]),
         }}
         node={stubNode("work", "project-list")}
       />

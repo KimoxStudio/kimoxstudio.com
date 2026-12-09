@@ -41,14 +41,14 @@ export function PricingTableComponent({ props }: TemplateRenderProps<Props>) {
                 <span className="iva">{lang === 'ja' ? '税抜' : lang === 'en' ? 'ex. tax (IGIC)' : 'sin IGIC'}</span>
                 {alt ? <span className="alt">{alt}</span> : null}
               </div>
-              <span className="cta-cell"><span>{lang === 'ja' ? '依頼する' : lang === 'en' ? 'Inquire' : 'Pedir info'}</span></span>
+              <span className="cta-cell"><span>{lang === 'ja' ? '依頼する' : lang === 'en' ? 'Inquire' : 'Pedir info'}</span><span>→</span></span>
             </a>
             );
           })}
         </div>
         {note && <p className="svc-note" id="svc-note">{note}</p>}
         <div className="svc-extras">
-          <span className="label">{resolveLocalized(props.extrasLabel, lang, "es") ?? ""}</span>
+          <span className="label">{resolveLocalized(props.extrasLabel, lang, "es") ?? ""} →</span>
           {(resolveLocalized(props.extras, lang, "es") ?? []).map((it, i) => (<span className="tag" key={i} {...kxField(`extras.${lang}.${i}`)}>{it}</span>))}
         </div>
       </div>

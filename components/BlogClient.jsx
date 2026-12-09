@@ -28,7 +28,7 @@ const BLOG = {
     ja: ['すべて', '開発', 'SEO', 'デザイン', '移行', 'キャリア'],
   },
   featuredBadge: { es: 'Destacado', en: 'Featured', ja: '注目' },
-  loadMore: { es: 'Ver más entradas', en: 'Load more posts', ja: 'もっと見る' },
+  loadMore: { es: 'Ver más entradas →', en: 'Load more posts →', ja: 'もっと見る →' },
   postCount: { es: 'entradas', en: 'posts', ja: '記事' },
   sortBy: { es: 'Más recientes', en: 'Most recent', ja: '最新順' },
   subscribe: {
@@ -45,7 +45,7 @@ const BLOG = {
     placeholder: { es: 'tu@email.com', en: 'you@email.com', ja: 'you@email.com' },
     cta: { es: 'Apuntarme', en: 'Subscribe', ja: '登録する' },
   },
-  readArticle: { es: 'Leer el artículo', en: 'Read the article', ja: '記事を読む' },
+  readArticle: { es: 'Leer el artículo →', en: 'Read the article →', ja: '記事を読む →' },
 };
 
 export default function BlogClient({ featured, others }) {
@@ -144,7 +144,7 @@ export default function BlogClient({ featured, others }) {
               <h3>{t(p.title, lang)}</h3>
               <p className="excerpt">{t(p.excerpt, lang)}</p>
               <span className="read-more">
-                {lang === 'ja' ? '続きを読む' : lang === 'en' ? 'Read it' : 'Leer'}
+                {lang === 'ja' ? '続きを読む →' : lang === 'en' ? 'Read it →' : 'Leer →'}
               </span>
             </Link>
           ))}
@@ -177,7 +177,7 @@ export default function BlogClient({ featured, others }) {
                 {I.meta.email}
               </a>
               <Link href={localePath(lang, '/')} data-hover>
-                {lang === 'ja' ? 'ホームへ' : lang === 'en' ? 'Back home' : 'Volver al home'}
+                ← {lang === 'ja' ? 'ホームへ' : lang === 'en' ? 'Back home' : 'Volver al home'}
               </Link>
             </div>
           </div>

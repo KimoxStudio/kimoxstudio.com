@@ -30,7 +30,7 @@ body:
     - **¿Cargan rápido?** Pega la dirección en [PageSpeed Insights](https://pagespeed.web.dev/), la herramienta gratuita de Google. Google da una página por buena cuando el contenido principal aparece en 2,5 segundos o menos, responde a toques y clics en 200 milisegundos o menos y no se mueve mientras carga (un CLS de 0,1 o menos), según [web.dev](https://web.dev/articles/defining-core-web-vitals-thresholds).
     - **¿Se parecen a lo que necesitas?** Una tienda online, la web de un restaurante y una landing para una clínica piden cosas distintas. Busca algún proyecto cercano al tuyo.
 
-    Las nuestras están en la página de [diseño web en Las Palmas](/diseno-web-las-palmas): la web de la Cafetería Bonita Vida, en el barrio de Schamann, con carta online, galería del local, catering y reseñas de Google integradas, y la del centro Patri Santana Estética. Puedes abrirlas y pasarlas por PageSpeed sin preguntarnos.
+    Las nuestras están en la página de [diseño web en Las Palmas](/diseno-web-las-palmas): la web de la Cafetería Bonita Vida, en Schamann, con carta online, galería del local, catering y reseñas de Google integradas, y la del centro Patri Santana Estética. Puedes abrirlas y pasarlas por PageSpeed sin preguntarnos.
 
     ## 2. Lee las reseñas con lupa
 
@@ -174,7 +174,7 @@ body:
     - **表示は速いか。** Googleの無料ツール[PageSpeed Insights](https://pagespeed.web.dev/)にURLを貼り付けてください。[web.dev](https://web.dev/articles/defining-core-web-vitals-thresholds)によると、Googleが「良好」とするのは、メインのコンテンツが2.5秒以内に表示され、タップやクリックに200ミリ秒以内で反応し、読み込み中にレイアウトがずれない（CLSが0.1以下）ページです。
     - **あなたが必要とするものに近いか。** ネットショップ、レストランのサイト、クリニックのランディングページでは、必要なものが違います。あなたの業種に近い実績を探してください。
 
-    私たちの実績は[Kimox Studioのサイト](/ja)でご覧いただけます。シャマン地区のCafetería Bonita Vidaのサイト（オンラインメニュー、店内ギャラリー、ケータリング、Googleレビューの埋め込み付き）と、美容サロンPatri Santana Estéticaのサイトです。私たちに断らずに開いて、PageSpeedで測ってみてください。
+    私たちの実績は[Kimox Studioのサイト](/ja)でご覧いただけます。スチャマン地区のCafetería Bonita Vidaのサイト（オンラインメニュー、店内ギャラリー、ケータリング、Googleレビューの埋め込み付き）と、美容サロンPatri Santana Estéticaのサイトです。私たちに断らずに開いて、PageSpeedで測ってみてください。
 
     ## 2. レビューをよく読む
 

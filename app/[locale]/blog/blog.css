@@ -438,13 +438,3 @@ footer.bot a:hover { color: var(--orange); }
   .post-body h2 { font-size: clamp(24px, 6vw, 32px); }
   .post-body h3 { font-size: clamp(18px, 4.5vw, 22px); }
 }
-
-.post-back {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 11px; letter-spacing: .14em; text-transform: uppercase;
-  color: var(--ink-3);
-  border-bottom: 1px solid var(--rule-2);
-  padding-bottom: 4px;
-  transition: color .2s, border-color .2s;
-}
-.post-back:hover { color: var(--orange); border-color: var(--orange); }

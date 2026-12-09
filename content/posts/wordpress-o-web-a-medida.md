@@ -44,7 +44,7 @@ body:
     - **No quieres ocuparte de actualizaciones.** Si prefieres que alguien cuide la web y tú solo pidas cambios, una web a medida con mantenimiento incluido te quita esa tarea.
     - **Vendes al turismo en varios idiomas.** Cada idioma se prepara para que Google lo indexe bien, sin depender de un plugin de traducción.
 
-    Un ejemplo: la web que hicimos para la [Cafetería Bonita Vida](https://cafeteriabonitavida.com), en el barrio de Schamann, tiene carta online, galería del local, catering y las reseñas de Google integradas.
+    Un ejemplo: la web que hicimos para la [Cafetería Bonita Vida](https://cafeteriabonitavida.com), en Schamann, tiene carta online, galería del local, catering y las reseñas de Google integradas.
 
     ## Cuánto cuesta una web a medida con nosotros
 
