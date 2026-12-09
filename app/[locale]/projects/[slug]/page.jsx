@@ -39,9 +39,9 @@ const STR = {
   next: { es: 'Siguiente proyecto', en: 'Next project', ja: '次のプロジェクト' },
   noteMark: { es: '*', en: '*', ja: '※' },
   pricesNote: {
-    es: 'Capturas de la web real. Los precios son los del día de la captura y pueden haber cambiado.',
-    en: 'Screenshots of the live site. Prices are as they were when captured and may have changed.',
-    ja: '実際のサイトのスクリーンショットです。表示されている価格は撮影時点のもので、変更されている場合があります。',
+    es: 'Imágenes de muestra, precios no reales',
+    en: 'Sample images; prices are not real',
+    ja: 'サンプル画像です。価格は実際のものではありません。',
   },
 };
 // Brand names of the `links` kinds in lib/projects.js; the same in every locale.
@@ -127,21 +127,28 @@ export default async function Page({ params }) {
                 <p className="pj-body">{pick(sec.body, locale)}</p>
               </div>
               {/* The desktop shot from 600px (tablets too), the mobile shot below. The <img> is the mobile fallback and carries the alt. */}
-              <picture className="pj-sec__fig">
-                <source media="(min-width: 600px)" srcSet={sec.shots.desktop} width={SIZE.desktop.width} height={SIZE.desktop.height} />
-                <img
-                  className="pj-sec__img"
-                  src={sec.shots.mobile}
-                  alt={pick(sec.alt, locale)}
-                  width={SIZE.mobile.width}
-                  height={SIZE.mobile.height}
-                  loading="lazy"
-                  decoding="async"
-                />
-              </picture>
+              <figure className="pj-sec__fig">
+                <picture>
+                  <source media="(min-width: 600px)" srcSet={sec.shots.desktop} width={SIZE.desktop.width} height={SIZE.desktop.height} />
+                  <img
+                    className="pj-sec__img"
+                    src={sec.shots.mobile}
+                    alt={pick(sec.alt, locale)}
+                    width={SIZE.mobile.width}
+                    height={SIZE.mobile.height}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+                {sec.pricesInShot && (
+                  <figcaption className="pj-note">
+                    <span aria-hidden="true">{pick(STR.noteMark, locale)}</span>
+                    {pick(STR.pricesNote, locale)}
+                  </figcaption>
+                )}
+              </figure>
             </ProjectSection>
           ))}
-          {project.pricesInShots && <p className="pj-note"><span aria-hidden="true">{pick(STR.noteMark, locale)}</span>{pick(STR.pricesNote, locale)}</p>}
         </div>
 
         {links.length > 0 && (

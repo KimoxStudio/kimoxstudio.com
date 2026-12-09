@@ -85,10 +85,10 @@
   border-top: 1px solid var(--rule);
 }
 .pj-sec__fig {
-  display: block; width: 100%;
+  display: block; width: 100%; margin: 0;
   order: -1; /* text comes first in the DOM (heading navigation); stacked, the image sits above it */
-  border: 1px solid var(--rule-2); background: var(--bg-2);
 }
+.pj-sec__fig picture { display: block; border: 1px solid var(--rule-2); background: var(--bg-2); }
 /* The shot is chosen per device (<picture>), so the three sections share one box. Tall portrait shots are capped to the viewport and centred inside it. */
 .pj-sec__img { display: block; width: 100%; height: auto; max-height: 80vh; object-fit: contain; }
 .pj-num { margin-bottom: 12px; }
@@ -106,8 +106,8 @@
   .pj-sec:nth-child(even) .pj-sec__fig { order: 0; }
 }
 
-/* Footnote for screenshots that show prices; --ink-3 clears 4.5:1 on --bg in both themes. */
-.pj-note { margin: 0; padding: 0 0 48px; max-width: 36em; font-size: 14px; line-height: 1.5; color: var(--ink-3); overflow-wrap: anywhere; }
+/* Caption under a shot that shows prices; --ink-3 clears 4.5:1 on --bg in both themes. */
+.pj-note { margin: 8px 0 0; max-width: 36em; font-size: 14px; line-height: 1.5; color: var(--ink-3); overflow-wrap: anywhere; }
 
 /* ── Find it on (social profiles and store listings) ─────────────── */
 /* An editorial index, not a row of buttons: hairline-separated rows, no boxes. */
