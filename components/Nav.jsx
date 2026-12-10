@@ -226,8 +226,11 @@ export default function Nav({
   // A real link per language, pointing at this same page in that locale, so
   // crawlers can follow it and the browser handles middle-click/new-tab. The
   // language is the URL (see useLang), so navigating is all "switching" does.
+  // No prefetch: few visitors switch language, and prefetching it made every
+  // home visit download /en and /ja too (~35 KB, Lighthouse 10/12/2026).
   const LangLink = ({ code, label, ...rest }) => (
     <Link
+      prefetch={false}
       href={switchLocalePath(pathname, code)}
       hrefLang={code}
       lang={code}
