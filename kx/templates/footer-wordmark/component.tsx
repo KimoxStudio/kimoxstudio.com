@@ -2,7 +2,8 @@
 import type { TemplateRenderProps } from "@/kx/template-types";
 import { kxField, resolveLocalized } from "@/kx/localized";
 import { useLang } from "@/lib/lang";
-import { localePath } from "@/lib/urls";
+import { localePath, stripLocale } from "@/lib/urls";
+import { usePathname } from "next/navigation";
 import type { Lang } from "@/kx/langs";
 import Link from "next/link";
 import type { z } from "zod";
@@ -22,6 +23,8 @@ function BreakOnDots({ text }: { text: string }) {
 
 export function FooterWordmarkComponent({ props }: TemplateRenderProps<Props>) {
   const [lang] = useLang() as [Lang];
+  // A link to the page you are already on does nothing visible, so show it as plain text.
+  const current = stripLocale(usePathname() ?? "");
   return (
     <>
       <div className="wrap"><div className="footer-big" aria-hidden="true"><BreakOnDots text="KIMOX·STUDIO." /></div></div>
@@ -29,9 +32,13 @@ export function FooterWordmarkComponent({ props }: TemplateRenderProps<Props>) {
         <div className="wrap"><div className="row">
           <div {...kxField(`rights.${lang}`)}>{resolveLocalized(props.rights, lang, "es") ?? ""}</div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 24px' }}>
-            {props.serviceLinks.map((l) => (
-              <Link key={l.href} href={l.href} hrefLang="es">{l.label}</Link>
-            ))}
+            {props.serviceLinks.map((l) =>
+              l.href === current ? (
+                <span key={l.href} aria-current="page">{l.label}</span>
+              ) : (
+                <Link key={l.href} href={l.href} hrefLang="es">{l.label}</Link>
+              )
+            )}
             <a href={`mailto:${props.email}`}>{props.email}</a>
             <a href={`tel:${props.phone}`}>{props.phoneDisplay}</a>
             <Link href={localePath(lang, "/blog")} {...kxField(`blogLabel.${lang}`)}>{resolveLocalized(props.blogLabel, lang, "es") ?? ""}</Link>

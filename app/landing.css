@@ -1613,7 +1613,8 @@
       flex-wrap: wrap;
     }
     footer.bot a { transition: color .2s; }
-    footer.bot a:hover { color: var(--orange); }
+    @media (hover: hover) { footer.bot a:hover { color: var(--orange); } }
+    footer.bot [aria-current="page"] { color: var(--ink); }
     .footer-big {
       font-family: "Familjen Grotesk", sans-serif;
       /* Size scales with viewport but caps lower so the type doesn't
