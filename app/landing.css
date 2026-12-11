@@ -196,6 +196,36 @@
     .poster-section .head h2 .accent { color: var(--orange); }
     .poster-section .head h2 .olive { color: var(--olive); }
 
+    /* ── Kit Digital band (slim promo, es only) ───── */
+    .kit-digital-band {
+      padding: 48px 0;
+      border-bottom: 1px solid var(--rule);
+      background: var(--bg-2);
+    }
+    .kit-digital-band .kdb-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 32px;
+    }
+    .kit-digital-band .kdb-text { max-width: 720px; }
+    .kit-digital-band .kdb-eyebrow {
+      display: block; margin-bottom: 8px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 11px; letter-spacing: .14em; text-transform: uppercase;
+      color: var(--orange); font-weight: 600;
+    }
+    .kit-digital-band h2 {
+      font-family: "Familjen Grotesk", sans-serif;
+      font-weight: 700; font-size: clamp(24px, 3vw, 36px);
+      line-height: 1.1; letter-spacing: -0.03em;
+      color: var(--ink); margin: 0 0 12px;
+    }
+    .kit-digital-band p {
+      font-family: "Familjen Grotesk", sans-serif;
+      font-size: 18px; line-height: 1.45; color: var(--ink-2); margin: 0;
+    }
+    .kit-digital-band .btn-primary { flex: none; white-space: nowrap; }
+    .kit-digital-band .btn-primary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
     /* ── Manifesto poster ───── */
     .manifesto .grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 80px; align-items: start; }
     .manifesto .body p {
@@ -1640,6 +1670,9 @@
       .form-row { grid-template-columns: 1fr; }
     }
     @media (max-width: 640px) {
+      .kit-digital-band { padding: 32px 0; }
+      .kit-digital-band .kdb-inner { flex-direction: column; align-items: stretch; gap: 24px; }
+      .kit-digital-band .btn-primary { justify-content: center; min-height: 44px; }
       .web-service .ws-price .pnote { font-size: 16px; }
       .web-service .ws-stage { aspect-ratio: 4 / 3; }
       .web-service .ws-illu .wsi-draw { stroke-width: 2px; }

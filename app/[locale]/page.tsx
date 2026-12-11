@@ -11,6 +11,7 @@ import { PricingTableComponent } from "@/kx/templates/pricing-table/component";
 import { WebServiceComponent } from "@/kx/templates/web-service/component";
 import { ProjectListComponent } from "@/kx/templates/project-list/component";
 import { TestimonialCarouselComponent } from "@/kx/templates/testimonial-carousel/component";
+import { KitDigitalBandComponent } from "@/kx/templates/kit-digital-band/component";
 import { ProcessStepsComponent } from "@/kx/templates/process-steps/component";
 import { TeamGridComponent } from "@/kx/templates/team-grid/component";
 import { FaqComponent } from "@/kx/templates/faq/component";
@@ -307,6 +308,29 @@ export default function HomePage() {
           ctaLabel: { es: "Quiero la mía así →", en: "I want mine this way →", ja: "月額プランについて相談する →" },
         }}
         node={stubNode("web-service", "web-service")}
+      />
+
+      <KitDigitalBandComponent
+        props={{
+          eyebrow: {
+            es: "Kit Digital · convocatoria cerrada",
+            en: "Kit Digital · applications closed",
+            ja: "Kit Digital · 申請受付は終了",
+          },
+          title: {
+            es: "¿Esperando el Kit Digital?",
+            en: "Waiting for the Kit Digital grant?",
+            ja: "Kit Digital補助金を待っていますか？",
+          },
+          body: {
+            es: "La convocatoria está cerrada: apúntate y te avisamos cuando abra. O haz tu web ya, desde 500 € o 80 €/mes, sin IGIC.",
+            en: "The current call is closed: join the list and we'll tell you when it reopens. Or get your website now, from €500 or €80/month, before IGIC tax. (Page in Spanish.)",
+            ja: "現在の公募は終了しています。登録しておけば、再開時にお知らせします。ウェブサイトを今すぐ作るなら、500€から、または月額80€から（IGIC別）。（スペイン語のページ）",
+          },
+          ctaLabel: { es: "Ver Kit Digital", en: "See Kit Digital", ja: "Kit Digitalを見る（スペイン語）" },
+          href: "/kit-digital-las-palmas",
+        }}
+        node={stubNode("kit-digital", "kit-digital-band")}
       />
 
       <ProcessStepsComponent

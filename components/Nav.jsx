@@ -6,7 +6,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { I18N as I } from '../lib/i18n';
 import { LANGS, t } from '../lib/lang';
-import { localePath, switchLocalePath } from '../lib/urls';
+import { localePath, stripLocale, switchLocalePath } from '../lib/urls';
 import ThemeToggle from './ThemeToggle';
 
 // Landing section ids the nav links point at, in document order. Used to mark
@@ -209,6 +209,11 @@ export default function Nav({
   // own language tree.
   const homeHref = localePath(lang, '/');
   const blogHref = localePath(lang, '/blog');
+  // The Kit Digital page exists only in Spanish (requireSpanish in
+  // app/[locale]/_shared/service-page.ts 404s /en and /ja), so every locale
+  // links to the unprefixed Spanish URL, not through localePath.
+  const kitDigitalHref = '/kit-digital-las-palmas';
+  const kitDigitalActive = stripLocale(pathname) === kitDigitalHref;
   const sectionLink = (section) =>
     mode === 'landing' ? `#${section}` : `${homeHref}#${section}`;
   const sectionClass = (section) => (activeSection === section ? 'active' : undefined);
@@ -317,10 +322,21 @@ export default function Nav({
         <HomeOrAnchor
           href={blogHref}
           className={activeBlog ? 'active' : undefined}
+          aria-current={activeBlog ? 'page' : undefined}
           tabIndex={menuOpen ? undefined : -1}
           onClick={closeAndReturnFocus}
         >
           {t(I.nav.blog, lang)}
+        </HomeOrAnchor>
+        <HomeOrAnchor
+          href={kitDigitalHref}
+          hrefLang="es"
+          className={kitDigitalActive ? 'active' : undefined}
+          aria-current={kitDigitalActive ? 'page' : undefined}
+          tabIndex={menuOpen ? undefined : -1}
+          onClick={closeAndReturnFocus}
+        >
+          {t(I.nav.kitDigital, lang)}
         </HomeOrAnchor>
         {!hideLangSwitch && (
           <div className="lang-switch">
@@ -363,8 +379,20 @@ export default function Nav({
             <HomeOrAnchor href={sectionLink('about')} className={sectionClass('about')}>
               {t(I.nav.about, lang)}
             </HomeOrAnchor>
-            <HomeOrAnchor href={blogHref} className={activeBlog ? 'active' : undefined}>
+            <HomeOrAnchor
+              href={blogHref}
+              className={activeBlog ? 'active' : undefined}
+              aria-current={activeBlog ? 'page' : undefined}
+            >
               {t(I.nav.blog, lang)}
+            </HomeOrAnchor>
+            <HomeOrAnchor
+              href={kitDigitalHref}
+              hrefLang="es"
+              className={kitDigitalActive ? 'active' : undefined}
+              aria-current={kitDigitalActive ? 'page' : undefined}
+            >
+              {t(I.nav.kitDigital, lang)}
             </HomeOrAnchor>
           </div>
           <div className="right">
