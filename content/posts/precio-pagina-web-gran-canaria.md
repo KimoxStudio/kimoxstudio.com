@@ -29,6 +29,8 @@ body:
     - **Landing page: desde 500 € o 80 €/mes.** Una página hecha a mano para presentar tu negocio o una campaña, con diseño a medida y el SEO técnico incluido. Se entrega en 2-3 semanas.
     - **Web con base de datos y panel: desde 1.500 € o 120 €/mes.** Una web completa con base de datos, usuarios y un panel propio para gestionar tu contenido o tu negocio. Con pago único, el hosting del primer año va incluido.
 
+    Una tienda online parte del mismo precio que la web con base de datos y panel: desde 1.500 € o 120 €/mes, sin IGIC. Lleva catálogo, carrito, pago y un panel propio para gestionar productos y pedidos, y el precio final depende de sus funcionalidades.
+
     Si lo que necesitas es una app para iOS y Android, un SaaS o una plataforma con integraciones, el precio se calcula a medida según sus funcionalidades. Lo explicamos en la página de [desarrollo de apps en Las Palmas](/desarrollo-apps-las-palmas).
 
     ## Qué cambia el precio
