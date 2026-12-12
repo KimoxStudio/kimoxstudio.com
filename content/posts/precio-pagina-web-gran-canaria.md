@@ -73,6 +73,8 @@ body:
     6. ¿El SEO técnico va incluido o se cobra aparte?
     7. Si un día cambio de proveedor, ¿podrá otro equipo seguir trabajando en la web?
 
+    Si estás comparando estudios y no solo presupuestos, en [cómo elegir estudio de diseño web en Las Palmas](/blog/elegir-estudio-diseno-web-las-palmas) contamos qué más conviene mirar: las webs que ha hecho, sus reseñas y quién va a hacer la tuya.
+
     Nosotros te damos el precio final antes de empezar. El plazo de una landing es de 2-3 semanas; el de una web más grande depende de sus funcionalidades, y te lo damos junto con la propuesta.
 
     ## ¿Landing o web con panel?
