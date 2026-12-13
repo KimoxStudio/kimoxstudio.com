@@ -1,6 +1,7 @@
 ---
 slug: "precio-pagina-web-gran-canaria"
 date: "2026-11-22"
+updated: "2026-12-12"
 read_time: "5 min"
 glyph: "EUR"
 featured: false

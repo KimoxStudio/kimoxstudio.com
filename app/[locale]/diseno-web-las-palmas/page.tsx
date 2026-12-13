@@ -57,7 +57,7 @@ const CONTENT: ServiceContent = {
     },
   ],
   priceNote: "El precio de una web con base de datos y panel depende de sus funcionalidades finales.",
-  priceLink: { href: "/blog/precio-pagina-web-gran-canaria", label: "Cuánto cuesta una página web en Gran Canaria: precios reales y qué cambia el precio" },
+  priceLink: { href: "/blog/precio-pagina-web-gran-canaria", label: "Cuánto cuesta una página web en Gran Canaria: precios reales" },
   steps: [
     { title: "Entendemos el problema", body: "Nos cuentas tu negocio y a quién quieres llegar. Respondemos en menos de 24 h." },
     { title: "Decidimos cómo funciona", body: "Qué páginas hacen falta, qué tiene que encontrar tu cliente y qué tiene que hacer después." },
@@ -71,8 +71,8 @@ const CONTENT: ServiceContent = {
       "Trabajamos con negocios de toda Gran Canaria, y de fuera de la isla, en remoto, así que no tienes que desplazarte. Hablas directamente con quien diseña y programa tu web: no subcontratamos ni tenemos vendedores.",
     ],
     links: [
-      { href: "/blog/elegir-estudio-diseno-web-las-palmas", label: "Cómo elegir estudio de diseño web en Las Palmas: criterios, reseñas y precios" },
-      { href: "/blog/wordpress-o-web-a-medida", label: "WordPress o web a medida para un pequeño negocio en Las Palmas: cuál te conviene" },
+      { href: "/blog/elegir-estudio-diseno-web-las-palmas", label: "Cómo elegir estudio de diseño web en Las Palmas: 4 criterios" },
+      { href: "/blog/wordpress-o-web-a-medida", label: "WordPress o web a medida en Las Palmas: cuál te conviene" },
     ],
   },
   projectsTitle: "Webs que hemos hecho.",

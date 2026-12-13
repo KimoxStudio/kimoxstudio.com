@@ -63,7 +63,7 @@ const CONTENT: ServiceContent = {
   ],
   priceNote:
     "Son nuestros precios sin ayuda, para que tengas una referencia. Con el Kit Digital, el importe y lo que cubre dependen de cada convocatoria.",
-  priceLink: { href: "/blog/precio-pagina-web-gran-canaria", label: "Cuánto cuesta una página web en Gran Canaria: precios reales y qué cambia el precio" },
+  priceLink: { href: "/blog/precio-pagina-web-gran-canaria", label: "Cuánto cuesta una página web en Gran Canaria: precios reales" },
   steps: [
     { title: "Nos cuentas qué necesitas", body: "Rellenas el formulario o nos escribes por WhatsApp. Respondemos en menos de 24 h." },
     { title: "Lo dejamos preparado", body: "Definimos contigo la web o la tienda, y el agente digitalizador te dice qué documentos tener a mano." },
