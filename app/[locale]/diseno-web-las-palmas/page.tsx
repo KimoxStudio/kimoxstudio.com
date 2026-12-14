@@ -18,7 +18,7 @@ const CONTENT: ServiceContent = {
   priceHint: "Desde 500 € o 80 €/mes · sin IGIC · respuesta en menos de 24 h",
   includes: [
     {
-      title: "Diseño a medida",
+      title: "Diseño de páginas web a medida",
       body: "Partimos de tu negocio, no de un tema de WordPress. Cada página se diseña para lo que tiene que conseguir.",
     },
     {

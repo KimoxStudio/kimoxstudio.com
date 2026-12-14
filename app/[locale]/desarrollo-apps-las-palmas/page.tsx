@@ -18,7 +18,7 @@ const CONTENT: ServiceContent = {
   priceHint: "Apps web desde 1.500 € o 120 €/mes · sin IGIC · respuesta en menos de 24 h",
   includes: [
     {
-      title: "Apps para iOS y Android",
+      title: "Aplicaciones móviles para iOS y Android",
       body: "Desarrollo multiplataforma nativo para iOS, Android y escritorio cuando tiene sentido.",
     },
     {
@@ -69,6 +69,7 @@ const CONTENT: ServiceContent = {
       "Kimox Studio tiene su base en Las Palmas de Gran Canaria. Somos un equipo pequeño que diseña y programa, y trabaja con pocos clientes a la vez para meterse a fondo en cada proyecto.",
       "Hablas directamente con quien construye tu app: no subcontratamos ni tenemos vendedores. Trabajamos con empresas de toda Gran Canaria y de fuera, en remoto, y te entregamos código que tu equipo puede leer.",
     ],
+    links: [{ href: "/diseno-web-las-palmas", label: "¿Buscas una página web? Diseño y desarrollo web en Las Palmas" }],
   },
   projectsTitle: "Apps que hemos hecho.",
   projects: ["holovisor", "mymedesp", "rachafit"],
@@ -78,7 +79,7 @@ const CONTENT: ServiceContent = {
       a: "Una aplicación web empieza en 1.500 € en pago único o 120 €/mes, sin IGIC. Las apps móviles, los SaaS y las plataformas más complejas se presupuestan a medida según sus funcionalidades.",
     },
     {
-      q: "¿Hacéis apps para iOS y Android?",
+      q: "¿Hacéis aplicaciones móviles para iOS y Android?",
       a: "Sí. Hacemos desarrollo multiplataforma nativo para iOS, Android y escritorio, y aplicaciones web instalables (PWA) cuando encajan mejor.",
     },
     {

@@ -28,7 +28,7 @@ export type ServiceContent = {
   priceNote?: string;
   priceLink?: { href: string; label: string };
   steps: { title: string; body: string }[];
-  /** `links` point to related blog posts, shown under the paragraphs. */
+  /** `links` point to related blog posts or service pages, shown under the paragraphs. */
   local: { title: string; paragraphs: string[]; links?: { href: string; label: string }[] };
   projectsTitle: string;
   projects: ProjectKey[];
