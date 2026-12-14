@@ -12,7 +12,18 @@ const PATHS = {
     'M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z',
 };
 
+// The globe is not a brand mark: drawn as a 2px outline (circle, meridian, equator) so it weighs
+// about the same as the Instagram ring beside it.
+const GLOBE = 'M12 2a10 10 0 1 0 0 20a10 10 0 1 0 0-20M2 12h20M12 2c2.8 2.7 4.2 6.2 4.2 10S14.8 19.3 12 22c-2.8-2.7-4.2-6.2-4.2-10S9.2 4.7 12 2';
+
 export default function BrandIcon({ kind, ...rest }) {
+  if (kind === 'web') {
+    return (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false" {...rest}>
+        <path d={GLOBE} />
+      </svg>
+    );
+  }
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" {...rest}>
       <path d={PATHS[kind]} />

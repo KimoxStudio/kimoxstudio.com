@@ -28,17 +28,6 @@
   font-size: 12px; letter-spacing: .08em; color: var(--ink-3);
 }
 
-/* CTA pill (pills are reserved for CTAs, as on the home cards) */
-.pj-pill {
-  display: inline-flex; align-items: center;
-  min-height: 44px; padding: 0 24px;
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
-  color: var(--bg); background: var(--orange);
-  border: 1px solid var(--orange); border-radius: 999px;
-  transition: background .2s, border-color .2s;
-}
-.pj-pill:hover { background: var(--ink); border-color: var(--ink); }
 
 /* ── Hero ────────────────────────────────────────────────────────── */
 /* One box for every project: full width, aspect ratio 2000 / 610 (the Bonita Vida
@@ -72,7 +61,6 @@
   font-family: "IBM Plex Mono", monospace; font-size: 11px; letter-spacing: .04em;
   color: var(--ink-2); border: 1px solid var(--rule-2);
 }
-.pj-url { margin-left: 16px; }
 @media (min-width: 900px) {
   .pj-intro { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 64px; padding-top: 96px; padding-bottom: 96px; }
   .pj-intro__meta { display: grid; align-content: start; gap: 8px; }

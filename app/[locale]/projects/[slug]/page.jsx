@@ -31,7 +31,6 @@ export async function generateMetadata({ params }) {
 
 // Page chrome copy. The project's own text lives in lib/projects.js.
 const STR = {
-  visit: { es: 'Visitar', en: 'Visit', ja: '訪問' },
   visitSite: { es: 'Visitar sitio', en: 'Visit site', ja: 'サイトを訪問' },
   newTab: { es: 'se abre en una pestaña nueva', en: 'opens in a new tab', ja: '新しいタブで開きます' },
   back: { es: 'Volver a proyectos', en: 'Back to projects', ja: 'プロジェクト一覧へ' },
@@ -44,8 +43,8 @@ const STR = {
     ja: 'サンプル画像です。価格は実際のものではありません。',
   },
 };
-// Brand names of the `links` kinds in lib/projects.js; the same in every locale.
-const KIND_NAME = { instagram: 'Instagram', tiktok: 'TikTok', appstore: 'App Store', googleplay: 'Google Play' };
+// Names of the `links` kinds in lib/projects.js, plus the project's own site; the same in every locale.
+const KIND_NAME = { web: 'WEB', instagram: 'Instagram', tiktok: 'TikTok', appstore: 'App Store', googleplay: 'Google Play' };
 // Intrinsic size of the WebP exports (public/projects/<slug>/<device>/*.webp).
 const SIZE = {
   desktop: { width: 1600, height: 1000 },
@@ -70,6 +69,8 @@ export default async function Page({ params }) {
   const siteHref = `https://${project.url}`;
   const newTab = `(${pick(STR.newTab, locale)})`;
   const links = project.links ?? [];
+  // The site comes first in "Find it on"; it is not part of `links`, which feeds the JSON-LD as before.
+  const findLinks = [{ kind: 'web', url: siteHref, handle: project.url.replace(/^www\./, '') }, ...links];
   const pad2 = (n) => String(n).padStart(2, '0');
 
   return (
@@ -108,13 +109,6 @@ export default async function Page({ params }) {
                 <li key={tag}>{tag}</li>
               ))}
             </ul>
-            <p>
-              <a className="pj-pill" href={siteHref} target="_blank" rel="noopener noreferrer">
-                {pick(STR.visit, locale)}
-                <span className="pj-sr"> · {project.name} {newTab}</span>
-              </a>
-              <span className="pj-url">{project.url}</span>
-            </p>
           </div>
         </section>
 
@@ -151,23 +145,21 @@ export default async function Page({ params }) {
           ))}
         </div>
 
-        {links.length > 0 && (
-          <section className="pj-find wrap" aria-labelledby="pj-find">
-            <h2 className="pj-eyebrow" id="pj-find">{pick(STR.find, locale)}</h2>
-            <ul className="pj-find__list">
-              {links.map((l) => (
-                <li key={l.kind}>
-                  <a className="pj-find__link" href={l.url} target="_blank" rel="noopener noreferrer">
-                    <BrandIcon kind={l.kind} className="pj-find__icon" />
-                    <span className="pj-find__name">{KIND_NAME[l.kind]}</span>
-                    {l.handle && <span className="pj-find__handle">{l.handle}</span>}
-                    <span className="pj-sr"> · {project.name} {newTab}</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
+        <section className="pj-find wrap" aria-labelledby="pj-find">
+          <h2 className="pj-eyebrow" id="pj-find">{pick(STR.find, locale)}</h2>
+          <ul className="pj-find__list">
+            {findLinks.map((l) => (
+              <li key={l.kind}>
+                <a className="pj-find__link" href={l.url} target="_blank" rel="noopener noreferrer">
+                  <BrandIcon kind={l.kind} className="pj-find__icon" />
+                  <span className="pj-find__name">{KIND_NAME[l.kind]}</span>
+                  {l.handle && <span className="pj-find__handle">{l.handle}</span>}
+                  <span className="pj-sr"> · {project.name} {newTab}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
 
         <footer className="pj-end wrap">
           <a className="pj-big" href={siteHref} target="_blank" rel="noopener noreferrer">
