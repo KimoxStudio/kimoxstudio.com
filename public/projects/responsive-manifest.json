@@ -228,19 +228,23 @@
         "device": "desktop",
         "index": 1,
         "url": "https://www.patrisantanaestetica.com/",
-        "target": "viewport 854x534 CSS px at DSF 1600/854, scroll 0, clip at document y 747: service chips, \"Galería\" with three whole photos (the fourth starts beyond the carousel edge) and the Instagram link",
-        "hidden": [],
-        "why": "Section 1: the eight service chips and the photo gallery (nails, haircut, lashes). Width 854 so the carousel edge falls in the gap after the third photo. The fixed \"Reservar en Booksy / WhatsApp\" bar sits outside the frame (scroll 0 + clip below the fold, or a viewport taller than the clip); nothing hidden.",
-        "recaptured": true
+        "target": "viewport 896x1100 CSS px at DSF 1600/896 (1.7857), scroll 0, clip 896x560 CSS px at document y 290 (crop 1600x1000 from px y 518): title \"Patri Santana Estética\", tagline, intro text, \"Reservar cita\" / \"WhatsApp\" buttons and the eight service chips (Manicura ... Barbería); bottom edge at y 850 falls in the gap before \"Galería\" (chips end at 842, heading at 878), top edge at 290 between the location line and the title",
+        "hidden": [
+          "Page scrollbar (scrollbar-width:none, visual only; layout width unchanged)"
+        ],
+        "why": "Section 1 (Reto): hero title plus the service chips, with no photo. Replaces the gallery shot (it showed a haircut photo of a minor). Chips are 11px CSS, about 7.5-8px at the 622px slot at 1440 (about 9px at 768-1023). The fixed \"Reservar en Booksy / WhatsApp\" bar sits outside the frame (viewport taller than the clip). Shows no prices. Reuses the home hero of desktop/1 but frames the chips instead of the booking bar.",
+        "recaptured": true,
+        "capturedAt": "2026-12-14"
       },
       {
         "device": "mobile",
         "index": 0,
         "url": "https://www.patrisantanaestetica.com/",
-        "target": "viewport 500x2400 (tall so the fixed bar sits below the frame), clip 500x1082 at DSF 600/500 from document y 70: hero, service chips, \"Galería\" with two whole photos and the Instagram link",
+        "target": "viewport 400x1100 at DSF 1.5 (600 px wide), scroll 0, clip 400x865 CSS px at document y 0 (crop 600x1298): header, location line, title \"Patri Santana Estética\", intro text, \"Reservar cita\" / \"WhatsApp\" buttons and the eight service chips; bottom edge at y 865 falls in the gap between the last chip (ends 847) and \"Galería\" (883)",
         "hidden": [],
-        "why": "Section 1: the same chips and gallery as the desktop shot, with the hero above. Width 500 so the carousel edge falls in the gap after the second photo. The fixed \"Reservar en Booksy / WhatsApp\" bar sits outside the frame (scroll 0 + clip below the fold, or a viewport taller than the clip); nothing hidden.",
-        "recaptured": true
+        "why": "Section 1 (Reto): same hero and service chips as the desktop shot, no photo. Replaces the gallery shot (it showed a haircut photo of a minor). The fixed \"Reservar en Booksy / WhatsApp\" bar sits outside the frame (viewport taller than the clip). Shows no prices.",
+        "recaptured": true,
+        "capturedAt": "2026-12-14"
       },
       {
         "device": "desktop",
