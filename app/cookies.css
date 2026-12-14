@@ -1,0 +1,68 @@
+/* Cookie consent card (components/CookieBanner.tsx) and the footer button
+   that reopens it. Uses the site tokens, so both themes come for free. */
+
+.cookie-banner {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 48; /* under .nav-mobile (49) and nav.top (50) */
+  display: flex; flex-direction: column; gap: 12px;
+  padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+  background: var(--bg-2); color: var(--ink-2);
+  border-top: 1px solid var(--rule-2);
+  font-size: 14px; line-height: 1.5;
+}
+.cookie-banner:focus { outline: none; }
+.cookie-banner p { margin: 0; }
+.cookie-banner p a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.cookie-banner p a:hover { color: var(--orange); }
+.cookie-actions { display: flex; gap: 8px; }
+.cookie-actions button {
+  flex: 1 1 0; min-height: 44px; padding: 8px 16px;
+  border: 1px solid var(--ink-3); background: transparent; color: var(--ink);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 12px; letter-spacing: .04em; text-transform: uppercase;
+  transition: border-color .2s, color .2s;
+}
+.cookie-actions button:hover { border-color: var(--orange); color: var(--orange); }
+.cookie-banner a:focus-visible,
+.cookie-actions button:focus-visible,
+.cookie-settings:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
+
+/* While the banner is up, keep focused and scrolled-to content clear of it.
+   --cookie-h is set from the banner's real height (components/CookieBanner.tsx). */
+html:has(.cookie-banner) { scroll-padding-bottom: calc(var(--cookie-h, 140px) + 16px); }
+@media (max-width: 639px) {
+  body:has(.cookie-banner) { padding-bottom: var(--cookie-h, 140px); }
+}
+
+@media (min-width: 640px) {
+  .cookie-banner {
+    left: auto; right: 24px; bottom: 24px; width: 360px;
+    padding: 16px;
+    border: 1px solid var(--rule-2);
+    box-shadow: 0 10px 24px hsla(0, 0%, 0%, .2);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cookie-banner { animation: cookie-in .3s ease both; }
+  @keyframes cookie-in { from { opacity: 0; transform: translateY(8px); } }
+}
+
+/* Footer: looks like the links around it. */
+.cookie-settings {
+  padding: 0; font: inherit; letter-spacing: inherit; color: inherit;
+  transition: color .2s;
+}
+@media (hover: hover) { .cookie-settings:hover { color: var(--orange); } }
+
+/* Cookie policy page (app/[locale]/politica-cookies). */
+.cookie-policy-body { max-width: 640px; font-size: 16px; line-height: 1.5; color: var(--ink-2); }
+.cookie-policy-body p, .cookie-policy-body ul { margin: 0 0 16px; }
+.cookie-policy-body h2 {
+  font-family: "Familjen Grotesk", sans-serif;
+  font-size: 24px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.2;
+  color: var(--ink); margin: 48px 0 12px;
+}
+.cookie-policy-body ul { padding-left: 24px; }
+.cookie-policy-body li { margin-bottom: 8px; }
+.cookie-policy-body strong { color: var(--ink); }
+.cookie-policy-body a { color: var(--orange); text-decoration: underline; text-underline-offset: 3px; }

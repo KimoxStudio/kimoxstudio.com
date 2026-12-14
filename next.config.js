@@ -34,6 +34,7 @@ const nextConfig = {
       { source: '/diseno-web-las-palmas', destination: '/es/diseno-web-las-palmas' },
       { source: '/desarrollo-apps-las-palmas', destination: '/es/desarrollo-apps-las-palmas' },
       { source: '/kit-digital-las-palmas', destination: '/es/kit-digital-las-palmas' },
+      { source: '/politica-cookies', destination: '/es/politica-cookies' },
       { source: '/design', destination: '/es/design' },
     ];
   },

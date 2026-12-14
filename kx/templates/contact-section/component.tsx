@@ -7,6 +7,7 @@ import type { Lang } from "@/kx/langs";
 import { submitContact } from "@/app/actions/contact";
 import { normalizePhone } from "@/lib/phone";
 import { track } from "@vercel/analytics";
+import { trackAdsConversion } from "@/lib/cookie-consent";
 import { useEffect, useId, useMemo, useRef, useState, useTransition } from "react";
 import type { z } from "zod";
 import type { contactSectionSchema } from "./schema";
@@ -150,6 +151,7 @@ export function ContactSectionComponent({ props }: TemplateRenderProps<Props>) {
         const result = await submitContact(null, formData);
         if (result?.ok) {
           track("contact_sent", { channel });
+          if (result.mode === "sent") trackAdsConversion();
           moved.current = true;
           setStatus({ state: "sent", error: null });
         } else {

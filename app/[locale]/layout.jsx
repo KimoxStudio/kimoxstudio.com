@@ -2,6 +2,7 @@ import '../fonts.css';
 import '../globals.css';
 import { Analytics } from '@vercel/analytics/next';
 import LangProvider from '@/components/LangProvider';
+import { CookieBanner } from '@/components/CookieBanner';
 import { BASE_URL, LOCALES, localeUrl } from '@/lib/urls';
 import { serializeJsonLd, siteGraph } from '@/lib/jsonld';
 import { themeInit } from '@/lib/theme-init';
@@ -118,7 +119,10 @@ export default async function RootLayout({ children, params }) {
         <div id="cursor-ring" />
         <div id="cursor" />
         <div id="cursor-trail" />
-        <LangProvider lang={locale}>{children}</LangProvider>
+        <LangProvider lang={locale}>
+          <CookieBanner />
+          {children}
+        </LangProvider>
         <Analytics />
       </body>
     </html>
