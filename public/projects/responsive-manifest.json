@@ -323,11 +323,12 @@
         "device": "mobile",
         "index": 0,
         "url": "https://rachafit.com/journal",
-        "target": "enter via /demo, open /journal; viewport 460x2900 CSS px at DSF 600/460 (1.30435), scroll 0, clip x 0 y 798.8, 460x995 CSS px (crop 600x1298): the day cards \"DOMINGO, 13\", \"SÁBADO, 12\" and \"VIERNES, 11 DE DICIEMBRE\" whole; edges at the middle of the 14 px gaps; colorScheme dark, reduced-motion",
+        "target": "enter via /demo, open /journal; viewport 450x2400 CSS px at DSF 1.3477 (clip 445.2 px wide -> 600 px), scroll 0, clip x 2.4 y 799.3, 445.2x963.2 CSS px (crop 600x1298): the day cards \"DOMINGO, 13\", \"SÁBADO, 12\" and \"VIERNES, 11 DE DICIEMBRE\" whole; edges 9 px from the cards, inside the 14 px gaps; colorScheme dark, reduced-motion",
         "hidden": [
-          "Page scrollbar (scrollbar-width:none, visual only; layout width unchanged)"
+          "Page scrollbar (scrollbar-width:none, visual only; layout width unchanged)",
+          "The note of the Viernes card (\"Zumba con Marta, buen sudor.\", display:none on that one text line): the app's own demo note quotes a first name. A day card without note is a normal state of the product; the card just loses that line (Zumba 45 min, ~399 kcal). Nothing else hidden or edited."
         ],
-        "why": "Section 1 (Reto): the same journal, three consecutive days: leg day with a CrossFit class, the Sábado card of the desktop shot (back + 5 km run) and a Zumba class. 460 px wide because below ~440 px the exercise names (\"Remo con barra\", \"Curl de bíceps con barra\") are cut with an ellipsis. Banners, MODO DEMO pill, FAB and tab bar are outside the clip. The Viernes note quotes a first name (\"Zumba con Marta\"): it is the app's own demo data. Nothing hidden.",
+        "why": "Section 1 (Reto): the journal, three consecutive days: leg day with a CrossFit class, the Sábado card of the desktop shot (back + 5 km run, same card in both devices) and a Zumba class. 450 px wide because below ~450 px the exercise names (\"Remo con barra\", \"Curl de bíceps con barra\", \"Prensa de piernas\") are cut with an ellipsis; two cards cannot fill the 600x1298 portrait frame at that width, so three cards it is (scale 1.35, about the same as before). Dates are relative to the capture day (the demo seeds its journal relative to today). Banners, MODO DEMO pill, FAB and tab bar are outside the clip. No names of people visible. No prices.",
         "recaptured": true,
         "capturedAt": "2026-12-14"
       },
@@ -335,11 +336,11 @@
         "device": "desktop",
         "index": 2,
         "url": "https://rachafit.com/journal",
-        "target": "enter via /demo, open /journal, press \"Registrar entrenamiento\" (FAB), then \"O cuéntalo en una frase (texto, foto o voz)\", type \"Banca 80×8 y 82,5×6. Militar 2 series de 8 con 50.\" and press \"Registrar\"; wait 6 s for the app's own reading of the text; viewport 760x600 CSS px at DSF 1600/760 (2.10526), clip x 0 y 125, 760x475 CSS px: the \"Esto es lo que entendí / Tu entreno\" sheet; colorScheme dark, reduced-motion. State reset before: IndexedDB \"gym-diario\" deleted and /demo reloaded so no earlier pending drafts show",
+        "target": "enter via /demo, open /journal, dismiss the two prompts (\"No fui\", \"Ahora no\"), press \"Registrar entrenamiento\" (FAB), then \"O cuéntalo en una frase (texto, foto o voz)\", type \"Banca 80×8 y 82,5×6. Militar 2 series de 8 con 50.\" (do NOT press \"Registrar\"); viewport 842x700 CSS px at DSF 1600/842 (1.9002), clip x 0 y 173.75, 842x526.25 CSS px: the whole \"¿Qué entrenaste?\" sheet (below 1024 px it is a full-width bottom sheet; 842 px is the width at which the sheet is exactly 1.6:1); colorScheme dark, reduced-motion. State reset before: IndexedDB \"gym-diario\" deleted and /demo reloaded",
         "hidden": [
           "Page scrollbar (scrollbar-width:none, visual only; layout width unchanged)"
         ],
-        "why": "Section 2 (Solución): the result of writing a sentence: the app turns it into sets, kilos and reps (Press de banca 80 kg x 8 and 82,5 kg x 6; Press militar 50 kg x 8 twice), with 95 % confidence and the Confirmar button. The demo returns a canned draft (DEMO_DRAFT in lib/client/demo.ts); the typed sentence was written to match it, so the sheet is coherent with the input. The sentence itself, and the camera/gallery/voice buttons, are not on this screen. Sheet fills the frame; the sheet is full-width below 1024 px, which is why it is 760 px wide. The dimmed page above is a 4 px sliver.",
+        "why": "Section 2 (Solución): the way in: the sentence typed in the \"¿Qué entrenaste?\" sheet, with the camera, gallery and voice buttons (\"Cámara / galería / voz\") and the \"Registrar\" button. It backs 'you write it, dictate it or take a photo'. The second half of the text (the app saving it as sets, kilos and reps) is not on this screen: the result sheet (\"Esto es lo que entendí / Tu entreno\") cannot be shown at the same time (it is a later step); the previous capture of it is in git history. The date field shows the browser's own format (12/14/2026, 06:50 PM) because the capture browser is en-US. At >= 1024 px the same sheet is a 460 px centred dialog over a dimmed, blurred page, which was discarded. The dimmed page above the sheet is a 4 px sliver. Nothing hidden except the scrollbar. Demo content is the app's own; no user data, no prices.",
         "recaptured": true,
         "capturedAt": "2026-12-14"
       },
@@ -347,11 +348,12 @@
         "device": "mobile",
         "index": 1,
         "url": "https://rachafit.com/journal",
-        "target": "same flow; viewport 400x865 CSS px at DSF 1.5 (600 px wide), scroll 0, full viewport (crop 600x1298); colorScheme dark, reduced-motion",
+        "target": "same flow; viewport 375x812 CSS px at DSF 1.6 (600 px wide), scroll 0, full viewport (crop 600x1298); colorScheme dark, reduced-motion. Prompts \"No fui\" / \"Ahora no\" dismissed first, so the blurred page behind is just the header and the top of the Lunes card (no \"#lucia\" tag).",
         "hidden": [
-          "Page scrollbar (scrollbar-width:none, visual only; layout width unchanged)"
+          "Page scrollbar (scrollbar-width:none, visual only; layout width unchanged)",
+          "Text caret of the textarea (caret-color:transparent; the blinking caret would be random)"
         ],
-        "why": "Section 2 (Solución): same sheet. The dimmed and blurred journal above it is the app's own backdrop (Tu semana header, 'Listo para revisar' and 'Salida compartida' cards, illegible by design). Nothing hidden.",
+        "why": "Section 2 (Solución): same sheet and same typed sentence as the wide capture. 375 px is the narrowest width where the sheet's date field still fits inside the sheet; the sheet is 550 px tall of 812, so the top 32% shows the app's own dimmed, blurred backdrop (before: 47%, with the \"Listo para revisar\" and \"Salida compartida\" cards, the latter with a #lucia tag, in it). Nothing else hidden.",
         "recaptured": true,
         "capturedAt": "2026-12-14"
       },
@@ -533,18 +535,26 @@
       {
         "device": "desktop",
         "index": 2,
-        "url": "https://pokexia.com/cards/sv03.5-025",
-        "target": "viewport 960x600 CSS px at DSF 1600/960, scrollY 392: title, price with 7-day change, wishlist and price-alert buttons, price tiles",
-        "hidden": [],
-        "why": "Section 2: card page of Pikachu (151 #025). Replaces the Charizard page so no card repeats the home-card shot."
+        "url": "https://pokexia.com/cards/sv08.5-161",
+        "target": "viewport 1024x640 CSS px at DSF 1600/1024 (1.5625), scrollY 0, interface in Spanish (cookie hv_locale=es), signed in with the studio's own account, waited until the collection buttons left their \"Cargando…\" state: header, card image, language selector, name, set and number, price with 7-day change, collection and wishlist buttons, alert bell, price tiles; bottom edge sits 3 px below the \"Precio\" label of the history block, before its buttons",
+        "hidden": [
+          "account avatar button (aria-label \"Cuenta de Kimox Studio\", visibility:hidden): shows the studio account's initials, not part of the story",
+          "page scrollbar (scrollbar-width:none): the headless browser reserves a 15 px gutter that is not part of the product"
+        ],
+        "why": "Section 2 (Solution): card page of Umbreon ex, Illustration Rare from Prismatic Evolutions (Spanish print, #161), the page the scanner opens: the card itself (the previous Pikachu shot was taken at 960 px, below the 1024 px breakpoint where the card image appears, so it showed no card), the language selector (Spanish flag with chevron), the Cardmarket trend price (1085,55 €) with its 7-day change (-5,2 %), the collection and wishlist buttons, the price-alert bell and the trend / 30-day average / from tiles. Different card from section 1 (Mewtwo JP) and the home card (Charizard ex). The alert dialog was opened to check it and cancelled (nothing created); it is not used because it covers the card and the price. Shows prices (card market value). Captured 2026-12-14.",
+        "recaptured": true
       },
       {
         "device": "mobile",
         "index": 1,
-        "url": "https://pokexia.com/cards/sv03.5-025",
-        "target": "viewport 396x857 at DSF 600/396, scrollY 412: price with 7-day change, buttons, price tiles and the start of the price history controls (chart starts below the cut)",
-        "hidden": [],
-        "why": "Section 2: same card page."
+        "url": "https://pokexia.com/cards/sv08.5-161",
+        "target": "viewport 428x926 at DSF 600/428 (1.4019), scrollY 0, interface in Spanish (cookie hv_locale=es), signed in with the studio's own account, waited until the collection buttons left their \"Cargando…\" state: header, card image, language selector, name, set and number, price with 7-day change, collection and wishlist buttons, alert bell, Cardmarket links and the three price tiles (Tendencia, Media 30 d, Desde); the fixed bottom tab bar starts 4.7 px below the tiles and hides the next paragraph; 428 px chosen because at 396-420 px the tab bar cut the tiles",
+        "hidden": [
+          "account avatar button (aria-label \"Cuenta de Kimox Studio\", visibility:hidden)",
+          "page scrollbar (scrollbar-width:none)"
+        ],
+        "why": "Section 2: same card page (Umbreon ex, 1085,55 €, -5,2 % in 7 days) as the desktop shot. Shows prices (card market value). Captured 2026-12-14.",
+        "recaptured": true
       },
       {
         "device": "desktop",
