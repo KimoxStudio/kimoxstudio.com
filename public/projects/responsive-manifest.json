@@ -311,55 +311,73 @@
         "device": "desktop",
         "index": 1,
         "url": "https://rachafit.com/journal",
-        "target": "enter via /demo (\"Pruébalo sin cuenta\"), open /journal; viewport 557x2600 at DSF 1600/557, clip at the top border of the \"MARTES, 8 DE DICIEMBRE\" card, 557x348 CSS px; colorScheme dark",
-        "hidden": [],
-        "why": "Section 1: the journal card for the day: sets x kilos x reps per exercise, a walk and the written note. The demo content is the app's seeded data. The fixed \"MODO DEMO · Salir\" pill, the floating button and the tab bar sit at the bottom of a very tall viewport, outside the clip; nothing hidden.",
-        "recaptured": true
+        "target": "enter via /demo (\"Pruébalo sin cuenta\"), open /journal; viewport 620x1700 CSS px at DSF 1600/605 (2.6446), scroll 0, clip x 7 y 1140.25, 605x378 CSS px: the whole card \"SÁBADO, 12 DE DICIEMBRE\" (edges fall in the 14 px gaps between day cards); colorScheme dark, reduced-motion",
+        "hidden": [
+          "Page scrollbar (scrollbar-width:none, visual only; layout width unchanged)"
+        ],
+        "why": "Section 1 (Reto): one day of the journal with real variety: Remo con barra / Dominadas / Curl de bíceps con barra as sets x kilos x reps, a Carrera (5 km, 27:00, 5:24/km) and the two notes written in plain words. Same card as the middle of the mobile shot. The 'Salida compartida' and 'Pasos diarios' prompts, the 'MODO DEMO' pill and the tab bar are outside the clip (tall viewport); nothing hidden. Cards are not truncated at this width. Demo content is the app's own seeded data (client-side, sessionStorage; no real user). Dates are relative to the capture day. No prices.",
+        "recaptured": true,
+        "capturedAt": "2026-12-14"
       },
       {
         "device": "mobile",
         "index": 0,
         "url": "https://rachafit.com/journal",
-        "target": "enter via /demo, open /journal; viewport 510x2600 at DSF 600/510, clip at the top border of the Tuesday card, 510x1100 CSS px: the Martes, Lunes and Domingo cards whole (the frame is stretched 0.3 % to the exact export height)",
-        "hidden": [],
-        "why": "Section 1: the same journal, three day cards. 510 px wide so no exercise name or pace is cut with an ellipsis (at 350 px \"Press de banca\" became \"Pres...\"). The fixed \"MODO DEMO · Salir\" pill, the floating button and the tab bar sit at the bottom of a very tall viewport, outside the clip; nothing hidden.",
-        "recaptured": true
+        "target": "enter via /demo, open /journal; viewport 460x2900 CSS px at DSF 600/460 (1.30435), scroll 0, clip x 0 y 798.8, 460x995 CSS px (crop 600x1298): the day cards \"DOMINGO, 13\", \"SÁBADO, 12\" and \"VIERNES, 11 DE DICIEMBRE\" whole; edges at the middle of the 14 px gaps; colorScheme dark, reduced-motion",
+        "hidden": [
+          "Page scrollbar (scrollbar-width:none, visual only; layout width unchanged)"
+        ],
+        "why": "Section 1 (Reto): the same journal, three consecutive days: leg day with a CrossFit class, the Sábado card of the desktop shot (back + 5 km run) and a Zumba class. 460 px wide because below ~440 px the exercise names (\"Remo con barra\", \"Curl de bíceps con barra\") are cut with an ellipsis. Banners, MODO DEMO pill, FAB and tab bar are outside the clip. The Viernes note quotes a first name (\"Zumba con Marta\"): it is the app's own demo data. Nothing hidden.",
+        "recaptured": true,
+        "capturedAt": "2026-12-14"
       },
       {
         "device": "desktop",
         "index": 2,
         "url": "https://rachafit.com/journal",
-        "target": "enter via /demo, open /journal, press \"Registrar entrenamiento\", then \"O cuéntalo en una frase (texto, foto o voz)\" and type the app's own example (\"Banca 75×8, 80×6…\"); not sent; viewport 848x530 at DSF 1600/848; colorScheme dark",
-        "hidden": [],
-        "why": "Section 2: the \"¿Qué entrenaste?\" sheet with a workout written in one sentence, and the camera/gallery/voice options. The dimmed page behind the sheet is the app's own; the sheet covers the demo pill, nothing hidden.",
-        "recaptured": true
+        "target": "enter via /demo, open /journal, press \"Registrar entrenamiento\" (FAB), then \"O cuéntalo en una frase (texto, foto o voz)\", type \"Banca 80×8 y 82,5×6. Militar 2 series de 8 con 50.\" and press \"Registrar\"; wait 6 s for the app's own reading of the text; viewport 760x600 CSS px at DSF 1600/760 (2.10526), clip x 0 y 125, 760x475 CSS px: the \"Esto es lo que entendí / Tu entreno\" sheet; colorScheme dark, reduced-motion. State reset before: IndexedDB \"gym-diario\" deleted and /demo reloaded so no earlier pending drafts show",
+        "hidden": [
+          "Page scrollbar (scrollbar-width:none, visual only; layout width unchanged)"
+        ],
+        "why": "Section 2 (Solución): the result of writing a sentence: the app turns it into sets, kilos and reps (Press de banca 80 kg x 8 and 82,5 kg x 6; Press militar 50 kg x 8 twice), with 95 % confidence and the Confirmar button. The demo returns a canned draft (DEMO_DRAFT in lib/client/demo.ts); the typed sentence was written to match it, so the sheet is coherent with the input. The sentence itself, and the camera/gallery/voice buttons, are not on this screen. Sheet fills the frame; the sheet is full-width below 1024 px, which is why it is 760 px wide. The dimmed page above is a 4 px sliver.",
+        "recaptured": true,
+        "capturedAt": "2026-12-14"
       },
       {
         "device": "mobile",
         "index": 1,
         "url": "https://rachafit.com/journal",
-        "target": "same flow; viewport 396x857 at DSF 600/396; colorScheme dark",
-        "hidden": [],
-        "why": "Section 2: same sheet. The sheet covers the demo pill, nothing hidden.",
-        "recaptured": true
+        "target": "same flow; viewport 400x865 CSS px at DSF 1.5 (600 px wide), scroll 0, full viewport (crop 600x1298); colorScheme dark, reduced-motion",
+        "hidden": [
+          "Page scrollbar (scrollbar-width:none, visual only; layout width unchanged)"
+        ],
+        "why": "Section 2 (Solución): same sheet. The dimmed and blurred journal above it is the app's own backdrop (Tu semana header, 'Listo para revisar' and 'Salida compartida' cards, illegible by design). Nothing hidden.",
+        "recaptured": true,
+        "capturedAt": "2026-12-14"
       },
       {
         "device": "desktop",
         "index": 3,
         "url": "https://rachafit.com/rangos",
-        "target": "enter via /demo and open /rangos, collapse \"Cómo funciona el ranking\" (a click on the app's own toggle); viewport 560x2600 at DSF 1600/560, clip y 280, 560x350: the collapsed info card and ranking rows 1 to 4",
-        "hidden": [],
-        "why": "Narrow viewport so the app column fills about 80% of the frame and the rank badges are legible. The fixed \"MODO DEMO · Salir\" pill, the floating button and the tab bar sit at the bottom of a very tall viewport, outside the clip; nothing hidden. Byte-identical to the previous shot, which had hidden the pill.",
-        "recaptured": true
+        "target": "enter via /demo and open /rangos; pick \"Tríceps polea\" (chip strip), keep \"Cómo funciona el ranking\" collapsed (default on desktop; the app's own toggle); viewport 1200x1000 CSS px at DSF 1600/781 (2.0487), clip x 209.5 y 366, 781x488.1 CSS px: the collapsed info card and ranking rows 1 to 6 (top edge in the gap under the chip strip, bottom edge at the divider after row 6); colorScheme dark, reduced-motion",
+        "hidden": [
+          "Page scrollbar (scrollbar-width:none, visual only; layout width unchanged)"
+        ],
+        "why": "Section 3 (Lo entregado): the friends ranking with Diamante, Diamante, Platino, Oro, Plata and Plata badges and strength relative to bodyweight (1,72x peso ...). Tríceps polea is the lift where the demo user's own row comes last (row 8, outside the crop), so the demo user's name and #tag do not appear; friends are the app's fictitious demo crew (initial surnames). The 'MODO DEMO' pill, the header and tab bar are outside the clip. The exercise name is not in the crop; the mobile shot shows it.",
+        "recaptured": true,
+        "capturedAt": "2026-12-14"
       },
       {
         "device": "mobile",
         "index": 2,
         "url": "https://rachafit.com/rangos",
-        "target": "same flow; viewport 384x2600 at DSF 600/384, clip y 0, 384x831 CSS px: ends at the bottom of row 7; colorScheme dark",
-        "hidden": [],
-        "why": "Section 3: same ranking. The fixed \"MODO DEMO · Salir\" pill, the floating button and the tab bar sit at the bottom of a very tall viewport, outside the clip; nothing hidden. Byte-identical to the previous shot.",
-        "recaptured": true
+        "target": "same flow; mobile layout (viewport 386x1400 CSS px at DSF 600/386 = 1.5544), pick \"Tríceps polea\" in the exercise sheet (\"Elegir ejercicio\"), collapse \"Cómo funciona el ranking\"; clip x 0 y 0, 386x835.05 CSS px (crop 600x1298): ends at the bottom of row 7, before the demo user's row (starts at 836.8); colorScheme dark, reduced-motion",
+        "hidden": [
+          "Page scrollbar (scrollbar-width:none, visual only; layout width unchanged)"
+        ],
+        "why": "Section 3 (Lo entregado): same ranking with the tab bar (Ranking / Amigos / Perfil), the title \"CLASIFICACIÓN\", the lift selector and seven rows from Diamante to Bronce. The demo user's own row (name and #tag) is below the bottom edge, which falls under row 7 with no sliver of row 8. Nothing hidden. Some #tags are cut with an ellipsis by the app at this width.",
+        "recaptured": true,
+        "capturedAt": "2026-12-14"
       }
     ]
   },
@@ -390,51 +408,78 @@
         "device": "desktop",
         "index": 1,
         "url": "https://www.misopos.app/examinations/administrativo-age",
-        "target": "viewport 880x550 CSS px at DSF 1600/880, scrollY 56 (page top, sticky header kept): \"Oposición\" pill, title, chips \"Estado\" / \"Administración General del Estado\" / \"Grupo C1\", description and the stats block (Temas 45, Preguntas 1612, Simulacros 1, Tests oficiales 15); bottom edge falls in the gap between the stats block and the subscription card",
-        "hidden": [],
-        "why": "Section 1: the page of one oposición shows its comunidad, organismo and grupo and its temas and preguntas. Replaces the /examinations catalog, whose cards all carry the plan price; this screen has no price above the cut and nothing was removed from the DOM. Back link and Novedades link sit under the sticky header at this scroll."
+        "target": "viewport 880x550 CSS px at DSF 1600/880 (1.81818), scrollY 1075, UI language es, scrollbar and sticky header hidden: the \"Convocatoria\" block (\"Datos de la convocatoria.\": \"2300 plazas convocadas\" and \"27 de noviembre de 2026\", each with \"Fuente: BOE\", plus \"Página oficial de seguimiento de la convocatoria\") and the \"Reglas del examen oficial\" block (\"Tal como será el día D.\": \"Penalización: Cada error resta 0,33 de acierto, En blanco no resta\" and \"Tipo de prueba: Test de 4 opciones\"); top edge falls 12 px below the hero divider (hero ends at 1063), bottom edge falls 27 px below the rule cards (end 1598) and 14 px above the next section's eyebrow (1639)",
+        "hidden": [
+          "Sticky site header (visibility:hidden, injected CSS): it would cover the first 52 px of the frame; layout and page height unchanged",
+          "Page scrollbar (scrollbar-width:none, visual only; layout width unchanged)"
+        ],
+        "why": "Section 1 (Reto): the oposición page shows what each exam has of its own: the call (places and application start, each with its BOE source and the official follow-up page) and the scoring rule of the real exam (each error subtracts 0.33 of a correct answer, blanks do not subtract, 4-option test). Replaces the former top-of-page shot (title, chips and a dense paragraph, hard to read at 630 px). The subscription card with the price sits above the frame, so no price is shown; nothing was removed from the DOM. Real call data, not demo data. Captured 2026-12-14.",
+        "capturedAt": "2026-12-14",
+        "recaptured": true
       },
       {
         "device": "mobile",
         "index": 0,
         "url": "https://www.misopos.app/examinations/administrativo-age",
-        "target": "viewport 404x874 at DSF 600/404, scrollY 0: header, back link, \"Oposición\" pill, title, chips \"Estado\" / \"Administración General del Estado\" / \"Grupo C1\", description and the stats block (Temas 45, Preguntas 1612, Simulacros 1, Tests oficiales 15); bottom edge falls in the 24 px gap between the stats block and the subscription card",
-        "hidden": [],
-        "why": "Section 1: same page as the desktop shot, no price in frame and no DOM changes. Also shows the \"Volver al catálogo\" and \"Novedades\" links, which the desktop frame has scrolled under the sticky header."
+        "target": "viewport 360x779 CSS px at DSF 600/360 (1.66667), scrollY 1410, UI language es, scrollbar hidden: same two blocks stacked (call cards \"Plazas\" and \"Inicio del plazo de solicitudes\", the follow-up link, then \"Penalización\" and \"Tipo de prueba\"); top edge 2 px under the hero divider (1408) and clear of the subscription card above (ends 1387), bottom edge 6 px under the last rule card (2183) and 35 px above the next eyebrow (2224)",
+        "hidden": [
+          "Page scrollbar (scrollbar-width:none, visual only; layout width unchanged)"
+        ],
+        "why": "Section 1 (Reto): same blocks as the desktop shot. No price in the frame, no DOM changes. Viewport 360 wide (not 390) so the frame ends in the gap before the next section and starts below the price card. Captured 2026-12-14.",
+        "capturedAt": "2026-12-14",
+        "recaptured": true
       },
       {
         "device": "desktop",
         "index": 2,
-        "url": "https://www.misopos.app/examinations/administrativo-age",
-        "target": "viewport 850x531 CSS px at DSF 1600/850 (compact header), scrollY 1340: \"Temario\" eyebrow, \"45 temas incluidos.\" with its \"Todos los temas accesibles tras suscripción\" pill and topics 1 to 7 (\"Tema 1. La Constitución Española de 1978\" to \"Tema 7. La Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno\"); bottom edge falls 3 px below the divider after topic 7, so no row is cut. The \"+ 33 temas más, disponibles tras suscribirte\" row and the plan block are outside the frame; the bottom of the rules card above sits under the sticky header",
-        "hidden": [],
-        "why": "Section 2: the syllabus of Administrativo (AGE), the same oposición as section 1, topic by topic. The subscription block with the price is above the window and nothing was removed from the DOM.",
+        "url": "https://www.misopos.app/test-results/31?examinationId=11&pregunta=123713",
+        "target": "QA/demo flow: enter via /demo, open Estudiar > Temas, practise \"Tema 2. La Jefatura del Estado\" (18 questions: 15 right, 1 wrong, 2 blank, \"Nota con pen.\" 8.15), open the test from the topic history (\"Ver histórico del tema\"); the page opens on the \"Fallos (1)\" filter with question 16 expanded. Viewport 880x550 CSS px at DSF 1600/880 (1.81818), scrollY 411, sticky header and bottom tab bar hidden, scrollbar hidden: question 16 card from \"Pregunta 16 / Fallo\" down to the \"Justificación\" box and the link \"Ver en el temario: Sucesión y regencia\"; top edge 9 px above the card and 8 px under the filter tabs (end 403), bottom edge in the 16 px gap between that link (end 949) and the \"Guardar / Reportar error\" row (965): the card container continues below the frame, its content is not cut. 880 CSS px is the widest width that keeps the app's compact layout (<=900 px); at 901+ the big \"Nota final\" figure of the results screen is clipped by the product itself (88 px type in a 40 px box)",
+        "hidden": [
+          "Sticky app header and fixed bottom tab bar (visibility:hidden on header.sticky and nav.fixed, injected CSS): they would overlay the first and last 52-69 px of the frame; layout and page height unchanged",
+          "Page scrollbar (scrollbar-width:none, visual only; layout width unchanged)"
+        ],
+        "why": "Section 2 (Solución): a corrected question with the option that was right (\"Correcta\"), the option the user chose (\"Tu respuesta\") and the written \"Justificación\" with the article that explains it, plus the link to the syllabus topic. It is the part of the product that is hard to find in competitors. Signed in through the public /demo entry (shared demo account 'Demo MisOpos', all-access grant, no padlocks). Its progress was seeded by taking six real practices in the UI on 2026-12-14 (Temas 1, 2, 3, 4, 6, 7 of Administrativo (AGE)); answers chosen by hand, some deliberately left blank or wrong so the scores are mixed. The demo resets from time to time. Captured 2026-12-14.",
+        "capturedAt": "2026-12-14",
         "recaptured": true
       },
       {
         "device": "mobile",
         "index": 1,
-        "url": "https://www.misopos.app/examinations/administrativo-age",
-        "target": "viewport 390x844 at DSF 600/390, scrollY 1720: same syllabus stretch, \"Temario\" eyebrow, \"45 temas incluidos.\", the pill and topics 1 to 10 (\"Tema 1.\" to \"Tema 10. La Administración local\"); bottom edge falls 3 px below the divider after topic 10, so no row is cut; the bottom of the rules card above sits under the sticky header",
-        "hidden": [],
-        "why": "Section 2: same syllabus list as the desktop shot (topics 1 to 7 are common to both; the taller frame fits three more). No DOM changes.",
+        "url": "https://www.misopos.app/test-results/31?examinationId=11&pregunta=123713",
+        "target": "same flow and page as the desktop shot. Viewport 440x952 CSS px at DSF 600/440 (1.36364), scrollY 489, sticky header and bottom tab bar hidden, scrollbar hidden: heading \"Revisión pregunta a pregunta\", filter tabs (\"Todas (18)\", \"Fallos (1)\" selected, \"Blanco (2)\", \"Aciertos (15)\"), the whole question 16 card with its Justificación, and the \"Anterior / 1 de 1 / Siguiente\" row; top edge 8 px under the summary cards (end 481), bottom edge 7 px under the pager row (end 1434)",
+        "hidden": [
+          "Sticky app header and fixed bottom tab bar (visibility:hidden on header.sticky and nav.fixed, injected CSS): they would overlay the first and last 52-69 px of the frame; layout and page height unchanged",
+          "Page scrollbar (scrollbar-width:none, visual only; layout width unchanged)"
+        ],
+        "why": "Section 2 (Solución): same question card as the desktop shot; the wider 440 px viewport lets the card fit whole. Signed in through the public /demo entry (shared demo account 'Demo MisOpos', all-access grant, no padlocks). Its progress was seeded by taking six real practices in the UI on 2026-12-14 (Temas 1, 2, 3, 4, 6, 7 of Administrativo (AGE)); answers chosen by hand, some deliberately left blank or wrong so the scores are mixed. The demo resets from time to time. Captured 2026-12-14.",
+        "capturedAt": "2026-12-14",
         "recaptured": true
       },
       {
         "device": "desktop",
         "index": 3,
-        "url": "https://www.misopos.app/news",
-        "target": "viewport 776x485 CSS px at DSF 1600/776, scrollY 174: the first news card (\"Lista de aprobados\", Guardia Civil), whole, between filters and the next card",
-        "hidden": [],
-        "why": "Section 3: \"Novedades de oposiciones\", the news feed with the link to the official BOE resolution. Layout at this width uses the compact header."
+        "url": "https://www.misopos.app/dashboard/administrativo-age",
+        "target": "same demo account (see why). Viewport 800x500 CSS px at DSF 2, scrollY 899, sticky header and bottom tab bar hidden, scrollbar hidden: the \"Rendimiento por tema\" block, \"Ver todos\" link and 7 topic rows (Tema 1 \"1 práctica · 100 %\" Experto, Tema 4 95 % Experto, Tema 3 85 % Experto, Tema 7 85 % Experto, Tema 2 83 % Avanzado, Tema 6 60 % Intermedio, Tema 5 \"0 prácticas · sin aciertos aún\" Sin empezar); top edge 3 px above the block (starts at 902) and 21 px under the ranking card (ends 878), bottom edge 2 px under the block (ends 1397) and 22 px above the \"Insignias\" card (1421)",
+        "hidden": [
+          "Sticky app header and fixed bottom tab bar (visibility:hidden on header.sticky and nav.fixed, injected CSS): they would overlay the first and last 52-69 px of the frame; layout and page height unchanged",
+          "Page scrollbar (scrollbar-width:none, visual only; layout width unchanged)"
+        ],
+        "why": "Section 3 (Lo entregado): the progress dashboard with real data: per-topic performance with level labels. The blocks above it hold \"Nota media 8,39\", the streak card (\"Racha actual 1 día\") and the one-day score chart; they are not in this frame because a streak and a score history cannot be built in one day and they would only show a one-day streak and a single chart dot. Novedades is no longer shown in this section. Signed in through the public /demo entry (shared demo account 'Demo MisOpos', all-access grant, no padlocks). Its progress was seeded by taking six real practices in the UI on 2026-12-14 (Temas 1, 2, 3, 4, 6, 7 of Administrativo (AGE)); answers chosen by hand, some deliberately left blank or wrong so the scores are mixed. The demo resets from time to time. Captured 2026-12-14.",
+        "capturedAt": "2026-12-14",
+        "recaptured": true
       },
       {
         "device": "mobile",
         "index": 2,
-        "url": "https://www.misopos.app/news",
-        "target": "viewport 406x878 at DSF 600/406, scrollY 0: page title, filters and the first news card whole",
-        "hidden": [],
-        "why": "Section 3: same first news card."
+        "url": "https://www.misopos.app/dashboard/administrativo-age",
+        "target": "same page. Viewport 365x790 CSS px at DSF 600/365 (1.64384), scrollY 834, sticky header and bottom tab bar hidden, scrollbar hidden: the \"Ranking anónimo\" card (\"Completa tu primer simulacro para aparecer en el ranking anónimo.\" and the \"Haz tu primer simulacro\" button) and the same \"Rendimiento por tema\" block with the same 7 rows; top edge 10 px under the score-chart card (ends 824), bottom edge 12 px under the block (ends 1611) and 12 px above the \"Insignias\" card (1635); the screenshot is 600x1299 and the last pixel row is cropped",
+        "hidden": [
+          "Sticky app header and fixed bottom tab bar (visibility:hidden on header.sticky and nav.fixed, injected CSS): they would overlay the first and last 52-69 px of the frame; layout and page height unchanged",
+          "Page scrollbar (scrollbar-width:none, visual only; layout width unchanged)"
+        ],
+        "why": "Section 3 (Lo entregado): same block as the desktop shot; the compact layout stacks the ranking card above it and cannot isolate the block at this aspect ratio. Signed in through the public /demo entry (shared demo account 'Demo MisOpos', all-access grant, no padlocks). Its progress was seeded by taking six real practices in the UI on 2026-12-14 (Temas 1, 2, 3, 4, 6, 7 of Administrativo (AGE)); answers chosen by hand, some deliberately left blank or wrong so the scores are mixed. The demo resets from time to time. Captured 2026-12-14.",
+        "capturedAt": "2026-12-14",
+        "recaptured": true
       }
     ]
   },
@@ -464,18 +509,26 @@
       {
         "device": "desktop",
         "index": 1,
-        "url": "https://pokexia.com/cards/sv03.5-001",
-        "target": "viewport 960x600 CSS px at DSF 1600/960, scrollY 392; open the card language menu (\"Idioma de la carta\") after scrolling",
-        "hidden": [],
-        "why": "Section 1: card page of Bulbasaur (151 #001) with the language menu open (10 languages)."
+        "url": "https://pokexia.com/cards/sv03.5-150?lang=ja",
+        "target": "viewport 1024x640 CSS px at DSF 1600/1024 (1.5625), scrollY 0, interface in Spanish (cookie hv_locale=es), signed in with the studio's own account, waited ~20 s until the collection buttons left their \"Cargando…\" state: header, card image, flag, name, set and number, price with 7-day change, collection and wishlist buttons, price tabs and tiles; bottom edge sits between the divider above \"Histórico de precios\" and its heading",
+        "hidden": [
+          "account avatar button (aria-label \"Cuenta de Kimox Studio\", visibility:hidden): shows the studio account's initials, not part of the story",
+          "page scrollbar (scrollbar-width:none): the headless browser reserves a 15 px gutter that is not part of the product"
+        ],
+        "why": "Section 1 (Challenge: which card is in my hand, in which language, how much is it worth on Cardmarket). Japanese print of Mewtwo (151 #150): the card itself with its Japanese text, the Japan flag of the language selector, set and number, and the Cardmarket trend price in euros with its 7-day change, all in one screen. Replaces the Bulbasaur language menu (only a list of languages, no card and no price). 1024 px is the narrowest width with the two-column layout that shows the card image. Shows prices (card market value). Captured 2026-12-14.",
+        "recaptured": true
       },
       {
         "device": "mobile",
         "index": 0,
-        "url": "https://pokexia.com/cards/sv03.5-001",
-        "target": "viewport 396x857 at DSF 600/396, scrollY 340; language menu open",
-        "hidden": [],
-        "why": "Section 1: same card page and language menu."
+        "url": "https://pokexia.com/cards/sv03.5-150?lang=ja",
+        "target": "viewport 396x857 at DSF 600/396 (1.5152), scrollY 0, interface in Spanish (cookie hv_locale=es), signed in with the studio's own account, waited ~20 s for the collection buttons: header, card image, flag, name, set and number, price with 7-day change, collection and wishlist buttons, Cardmarket links, start of the price block above the fixed bottom tab bar",
+        "hidden": [
+          "account avatar button (aria-label \"Cuenta de Kimox Studio\", visibility:hidden)",
+          "page scrollbar (scrollbar-width:none)"
+        ],
+        "why": "Section 1: same card page (Japanese Mewtwo, 0,67 €) as the desktop shot. Shows prices (card market value). Captured 2026-12-14.",
+        "recaptured": true
       },
       {
         "device": "desktop",
