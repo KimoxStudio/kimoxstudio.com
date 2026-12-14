@@ -1,22 +1,19 @@
 // Cookie consent + Google Ads tag, client side only.
 //
-// The whole feature is HIDDEN while REQUIRE_PREVIEW_FLAG is true: nothing
-// renders, no gtag is defined and no request goes to Google unless the URL has
-// ?cookies=preview (remembered for the tab in sessionStorage). Launch = set
-// REQUIRE_PREVIEW_FLAG to false.
+// Live for everyone since 2026-12-14. Setting REQUIRE_PREVIEW_FLAG back to true
+// hides the whole feature again unless the URL has ?cookies=preview
+// (remembered for the tab in sessionStorage).
 //
 // Known limitation (basic consent mode): gtag.js is not loaded until the visitor
 // accepts, so if someone arrives from an ad click and navigates before accepting,
 // the gclid in the URL is lost and that conversion cannot be attributed.
 
-const REQUIRE_PREVIEW_FLAG = true;
+const REQUIRE_PREVIEW_FLAG = false;
 
 const GOOGLE_ADS_ID = 'AW-18634427598';
 
-// Conversion target for the contact form, "AW-18634427598/<label>". The label
-// comes from Google Ads once the conversion action exists; while it is empty
-// no conversion event is sent.
-export const GOOGLE_ADS_CONVERSION_SEND_TO: string = '';
+// Google Ads conversion action "Formulario de contacto" (lead form, counted once).
+export const GOOGLE_ADS_CONVERSION_SEND_TO: string = 'AW-18634427598/gPyOCK__qcwdEM6Zy7VF';
 
 // Dispatched by the footer link to bring the banner back.
 export const REOPEN_EVENT = 'kx:cookie-settings';
