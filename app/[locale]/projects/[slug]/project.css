@@ -28,17 +28,6 @@
   font-size: 12px; letter-spacing: .08em; color: var(--ink-3);
 }
 
-/* CTA pill (pills are reserved for CTAs, as on the home cards) */
-.pj-pill {
-  display: inline-flex; align-items: center;
-  min-height: 44px; padding: 0 24px;
-  font-family: "IBM Plex Mono", monospace;
-  font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
-  color: var(--bg); background: var(--orange);
-  border: 1px solid var(--orange); border-radius: 999px;
-  transition: background .2s, border-color .2s;
-}
-.pj-pill:hover { background: var(--ink); border-color: var(--ink); }
 
 /* ── Hero ────────────────────────────────────────────────────────── */
 /* One box for every project: full width, aspect ratio 2000 / 610 (the Bonita Vida
@@ -72,7 +61,6 @@
   font-family: "IBM Plex Mono", monospace; font-size: 11px; letter-spacing: .04em;
   color: var(--ink-2); border: 1px solid var(--rule-2);
 }
-.pj-url { margin-left: 16px; }
 @media (min-width: 900px) {
   .pj-intro { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 64px; padding-top: 96px; padding-bottom: 96px; }
   .pj-intro__meta { display: grid; align-content: start; gap: 8px; }
@@ -85,10 +73,10 @@
   border-top: 1px solid var(--rule);
 }
 .pj-sec__fig {
-  display: block; width: 100%;
+  display: block; width: 100%; margin: 0;
   order: -1; /* text comes first in the DOM (heading navigation); stacked, the image sits above it */
-  border: 1px solid var(--rule-2); background: var(--bg-2);
 }
+.pj-sec__fig picture { display: block; border: 1px solid var(--rule-2); background: var(--bg-2); }
 /* The shot is chosen per device (<picture>), so the three sections share one box. Tall portrait shots are capped to the viewport and centred inside it. */
 .pj-sec__img { display: block; width: 100%; height: auto; max-height: 80vh; object-fit: contain; }
 .pj-num { margin-bottom: 12px; }
@@ -106,8 +94,8 @@
   .pj-sec:nth-child(even) .pj-sec__fig { order: 0; }
 }
 
-/* Footnote for screenshots that show prices; --ink-3 clears 4.5:1 on --bg in both themes. */
-.pj-note { margin: 0; padding: 0 0 48px; max-width: 36em; font-size: 14px; line-height: 1.5; color: var(--ink-3); overflow-wrap: anywhere; }
+/* Caption under a shot that shows prices; --ink-3 clears 4.5:1 on --bg in both themes. */
+.pj-note { margin: 8px 0 0; max-width: 36em; font-size: 14px; line-height: 1.5; color: var(--ink-3); overflow-wrap: anywhere; }
 
 /* ── Find it on (social profiles and store listings) ─────────────── */
 /* An editorial index, not a row of buttons: hairline-separated rows, no boxes. */

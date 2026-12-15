@@ -31,7 +31,6 @@ export async function generateMetadata({ params }) {
 
 // Page chrome copy. The project's own text lives in lib/projects.js.
 const STR = {
-  visit: { es: 'Visitar', en: 'Visit', ja: '訪問' },
   visitSite: { es: 'Visitar sitio', en: 'Visit site', ja: 'サイトを訪問' },
   newTab: { es: 'se abre en una pestaña nueva', en: 'opens in a new tab', ja: '新しいタブで開きます' },
   back: { es: 'Volver a proyectos', en: 'Back to projects', ja: 'プロジェクト一覧へ' },
@@ -39,13 +38,13 @@ const STR = {
   next: { es: 'Siguiente proyecto', en: 'Next project', ja: '次のプロジェクト' },
   noteMark: { es: '*', en: '*', ja: '※' },
   pricesNote: {
-    es: 'Capturas de la web real. Los precios son los del día de la captura y pueden haber cambiado.',
-    en: 'Screenshots of the live site. Prices are as they were when captured and may have changed.',
-    ja: '実際のサイトのスクリーンショットです。表示されている価格は撮影時点のもので、変更されている場合があります。',
+    es: 'Imágenes de muestra, precios no reales',
+    en: 'Sample images; prices are not real',
+    ja: 'サンプル画像です。価格は実際のものではありません。',
   },
 };
-// Brand names of the `links` kinds in lib/projects.js; the same in every locale.
-const KIND_NAME = { instagram: 'Instagram', tiktok: 'TikTok', appstore: 'App Store', googleplay: 'Google Play' };
+// Names of the `links` kinds in lib/projects.js, plus the project's own site; the same in every locale.
+const KIND_NAME = { web: 'WEB', instagram: 'Instagram', tiktok: 'TikTok', appstore: 'App Store', googleplay: 'Google Play' };
 // Intrinsic size of the WebP exports (public/projects/<slug>/<device>/*.webp).
 const SIZE = {
   desktop: { width: 1600, height: 1000 },
@@ -70,6 +69,8 @@ export default async function Page({ params }) {
   const siteHref = `https://${project.url}`;
   const newTab = `(${pick(STR.newTab, locale)})`;
   const links = project.links ?? [];
+  // The site comes first in "Find it on"; it is not part of `links`, which feeds the JSON-LD as before.
+  const findLinks = [{ kind: 'web', url: siteHref, handle: project.url.replace(/^www\./, '') }, ...links];
   const pad2 = (n) => String(n).padStart(2, '0');
 
   return (
@@ -108,13 +109,6 @@ export default async function Page({ params }) {
                 <li key={tag}>{tag}</li>
               ))}
             </ul>
-            <p>
-              <a className="pj-pill" href={siteHref} target="_blank" rel="noopener noreferrer">
-                {pick(STR.visit, locale)}
-                <span className="pj-sr"> · {project.name} {newTab}</span>
-              </a>
-              <span className="pj-url">{project.url}</span>
-            </p>
           </div>
         </section>
 
@@ -127,40 +121,45 @@ export default async function Page({ params }) {
                 <p className="pj-body">{pick(sec.body, locale)}</p>
               </div>
               {/* The desktop shot from 600px (tablets too), the mobile shot below. The <img> is the mobile fallback and carries the alt. */}
-              <picture className="pj-sec__fig">
-                <source media="(min-width: 600px)" srcSet={sec.shots.desktop} width={SIZE.desktop.width} height={SIZE.desktop.height} />
-                <img
-                  className="pj-sec__img"
-                  src={sec.shots.mobile}
-                  alt={pick(sec.alt, locale)}
-                  width={SIZE.mobile.width}
-                  height={SIZE.mobile.height}
-                  loading="lazy"
-                  decoding="async"
-                />
-              </picture>
+              <figure className="pj-sec__fig">
+                <picture>
+                  <source media="(min-width: 600px)" srcSet={sec.shots.desktop} width={SIZE.desktop.width} height={SIZE.desktop.height} />
+                  <img
+                    className="pj-sec__img"
+                    src={sec.shots.mobile}
+                    alt={pick(sec.alt, locale)}
+                    width={SIZE.mobile.width}
+                    height={SIZE.mobile.height}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+                {sec.pricesInShot && (
+                  <figcaption className="pj-note">
+                    <span aria-hidden="true">{pick(STR.noteMark, locale)}</span>
+                    {pick(STR.pricesNote, locale)}
+                  </figcaption>
+                )}
+              </figure>
             </ProjectSection>
           ))}
-          {project.pricesInShots && <p className="pj-note"><span aria-hidden="true">{pick(STR.noteMark, locale)}</span>{pick(STR.pricesNote, locale)}</p>}
         </div>
 
-        {links.length > 0 && (
-          <section className="pj-find wrap" aria-labelledby="pj-find">
-            <h2 className="pj-eyebrow" id="pj-find">{pick(STR.find, locale)}</h2>
-            <ul className="pj-find__list">
-              {links.map((l) => (
-                <li key={l.kind}>
-                  <a className="pj-find__link" href={l.url} target="_blank" rel="noopener noreferrer">
-                    <BrandIcon kind={l.kind} className="pj-find__icon" />
-                    <span className="pj-find__name">{KIND_NAME[l.kind]}</span>
-                    {l.handle && <span className="pj-find__handle">{l.handle}</span>}
-                    <span className="pj-sr"> · {project.name} {newTab}</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
+        <section className="pj-find wrap" aria-labelledby="pj-find">
+          <h2 className="pj-eyebrow" id="pj-find">{pick(STR.find, locale)}</h2>
+          <ul className="pj-find__list">
+            {findLinks.map((l) => (
+              <li key={l.kind}>
+                <a className="pj-find__link" href={l.url} target="_blank" rel="noopener noreferrer">
+                  <BrandIcon kind={l.kind} className="pj-find__icon" />
+                  <span className="pj-find__name">{KIND_NAME[l.kind]}</span>
+                  {l.handle && <span className="pj-find__handle">{l.handle}</span>}
+                  <span className="pj-sr"> · {project.name} {newTab}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
 
         <footer className="pj-end wrap">
           <a className="pj-big" href={siteHref} target="_blank" rel="noopener noreferrer">
