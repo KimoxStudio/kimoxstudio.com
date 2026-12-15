@@ -87,6 +87,8 @@ export default async function Page({ params }) {
           <img
             className="pj-hero__img"
             src={project.hero.src}
+            srcSet={`${project.hero.src} ${project.hero.width}w, ${project.hero.wide} 3840w`}
+            sizes="100vw"
             alt=""
             width={project.hero.width}
             height={project.hero.height}
