@@ -12,6 +12,16 @@
       --bg-mask: none;
       --hero-col: min(38vw, 600px);
     }
+    /* Ultrawide (3000px+): the wide 21:9 illustration (see kx/templates/masthead/component.tsx)
+       is 2.4:1 while the background layer is ~112vw wide, so the default 820px hero crops it
+       top and bottom. Let the hero grow with the width, up to one screen tall, so the whole
+       scene stays in frame. */
+    @media (min-width: 3000px) {
+      .hero {
+        min-height: min(calc(46.7vw - 150px), calc(100svh - 56px));
+        --img-pos: 100% 45%;
+      }
+    }
     .hero-bg-layer {
       position: absolute;
       top: var(--bg-top);

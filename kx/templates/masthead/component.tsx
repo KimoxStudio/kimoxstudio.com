@@ -17,6 +17,14 @@ const HERO_WIDTHS = [750, 1100, 1495, 2990, 3840] as const;
 const HERO_FULL_WIDTH = 1495;
 const HERO_HEIGHT = 1052;
 
+// Ultrawide-only crop (21:9, 2.4:1) of the same illustration: the whole scene stays in frame
+// on very wide screens, and it is supplied at 5120 px so it is not stretched there. WebP only.
+const HERO_WIDE_WIDTHS = [2560, 3840, 5120] as const;
+const HERO_WIDE_MEDIA = "(min-width: 2200px)";
+
+const wideSrcset = (theme: string) =>
+  HERO_WIDE_WIDTHS.map((w) => `/hero/hero-wide-${theme}-${w}.webp ${w}w`).join(", ");
+
 const srcset = (theme: string, ext: string) =>
   HERO_WIDTHS.map((w) => `/hero/hero-${theme}-${w}.${ext} ${w}w`).join(", ");
 
@@ -35,6 +43,7 @@ const BLANK = "data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAI
 
 const heroPicture = (theme: "light" | "dark") => `
 <picture data-hero-pic="${theme}">
+  <source data-hero-wide type="image/webp" srcset="${wideSrcset(theme)}" sizes="112vw" media="${HERO_WIDE_MEDIA} and (prefers-color-scheme: ${theme})">
   <source type="image/avif" srcset="${srcset(theme, "avif")}" sizes="${HERO_SIZES}" media="(prefers-color-scheme: ${theme})">
   <source type="image/webp" srcset="${srcset(theme, "webp")}" sizes="${HERO_SIZES}" media="(prefers-color-scheme: ${theme})">
   <img data-hero-img src="${BLANK}" width="${HERO_FULL_WIDTH}" height="${HERO_HEIGHT}" alt="" aria-hidden="true" decoding="async" fetchpriority="high">
@@ -48,7 +57,10 @@ function applyHeroTheme(theme) {
   document.querySelectorAll('#hero-bg picture[data-hero-pic]').forEach(function (pic) {
     var active = pic.getAttribute('data-hero-pic') === theme;
     pic.querySelectorAll('source').forEach(function (s) {
-      if (active) s.removeAttribute('media'); else s.setAttribute('media', 'not all');
+      var wide = s.hasAttribute('data-hero-wide');
+      if (!active) s.setAttribute('media', 'not all');
+      else if (wide) s.setAttribute('media', '${HERO_WIDE_MEDIA}');
+      else s.removeAttribute('media');
     });
   });
 }`;
@@ -83,8 +95,9 @@ export function MastheadComponent({ props }: TemplateRenderProps<Props>) {
     sectionRef.current?.querySelectorAll<HTMLElement>("picture[data-hero-pic]").forEach((pic) => {
       const isActive = pic.dataset.heroPic === active;
       pic.querySelectorAll("source").forEach((src) => {
-        if (isActive) src.removeAttribute("media");
-        else src.setAttribute("media", "not all");
+        if (!isActive) src.setAttribute("media", "not all");
+        else if (src.hasAttribute("data-hero-wide")) src.setAttribute("media", HERO_WIDE_MEDIA);
+        else src.removeAttribute("media");
       });
     });
   }, [hookTheme]);
