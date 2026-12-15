@@ -1,6 +1,7 @@
 ---
 slug: "elegir-estudio-diseno-web-las-palmas"
 date: "2026-12-01"
+updated: "2026-12-15"
 read_time: "6 min"
 glyph: "WEB"
 featured: false
@@ -13,7 +14,7 @@ title:
   en: "How to choose a web design studio in Las Palmas: 4 criteria."
   ja: "ラス・パルマスでウェブ制作スタジオを選ぶ4つの基準。"
 excerpt:
-  es: "Para elegir estudio de diseño web en Las Palmas, abre las webs que ha hecho, comprueba sus reseñas, pide un precio por escrito que aclare el IGIC y el hosting, y pregunta quién va a programar tu web."
+  es: "Para elegir estudio de diseño web en Las Palmas, abre sus webs, comprueba las reseñas, pide un precio por escrito con IGIC y hosting y pregunta quién programa."
   en: "To choose a web design studio in Las Palmas, open the sites it has built, check its reviews, ask for a written price that spells out IGIC and hosting, and ask who will actually build your site."
   ja: "ラス・パルマスでウェブ制作スタジオを選ぶなら、制作実績のサイトを実際に開き、レビューを確かめ、IGICとホスティングを明記した見積もりを書面でもらい、誰がサイトを作るのかを確認しましょう。"
 body:

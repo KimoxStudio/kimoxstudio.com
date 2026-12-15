@@ -1,6 +1,7 @@
 ---
 slug: "wordpress-o-web-a-medida"
 date: "2026-12-01"
+updated: "2026-12-15"
 read_time: "6 min"
 glyph: "WP"
 featured: false
@@ -9,7 +10,7 @@ category:
 title:
   es: "WordPress o web a medida en Las Palmas: cuál te conviene."
 excerpt:
-  es: "WordPress te conviene si vas a publicar contenido tú mismo a menudo y tienes quien lo actualice; una web a medida, si quieres una web rápida, con poco mantenimiento y que haga exactamente lo que necesita tu negocio."
+  es: "WordPress te conviene si publicas tú a menudo y alguien lo actualiza; una web a medida, si la quieres rápida, con poco mantenimiento y hecha para tu negocio."
 body:
   es: |
     Si tienes un pequeño negocio en Las Palmas y dudas entre WordPress y una web a medida, la respuesta depende de quién va a cuidar la web después de publicarla. WordPress encaja si vas a publicar contenido tú mismo con frecuencia y alguien se encarga de actualizar sus plugins. Una web a medida encaja si quieres que cargue rápido, que haga justo lo que necesita tu negocio y que no dependa de piezas de terceros que hay que vigilar.
