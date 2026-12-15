@@ -11,7 +11,9 @@ import type { mastheadSchema } from "./schema";
 
 type Props = z.infer<typeof mastheadSchema>;
 
-const HERO_WIDTHS = [750, 1100, 1495] as const;
+// 2990 and 3840 are Lanczos-upscaled from the 1495 master (the only size that exists), so
+// ultrawide screens (3440-5120 px) get smoother pixels instead of a browser stretch.
+const HERO_WIDTHS = [750, 1100, 1495, 2990, 3840] as const;
 const HERO_FULL_WIDTH = 1495;
 const HERO_HEIGHT = 1052;
 
