@@ -27,7 +27,7 @@ export function ManifestoComponent({ props }: TemplateRenderProps<Props>) {
           </div>
           <ul className="bullets">
             {(resolveLocalized(props.bullets, lang, "es") ?? []).map((b, i) => (
-              <li key={i}><span className="n">0{i + 1}</span><span {...kxField(`bullets.${lang}.${i}`)}>{b}</span><span className="arr">↗</span></li>
+              <li key={i}><span className="n">0{i + 1}</span><span {...kxField(`bullets.${lang}.${i}`)}>{b}</span></li>
             ))}
           </ul>
         </div>

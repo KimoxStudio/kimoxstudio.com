@@ -1,4 +1,5 @@
 import { getAllPosts, postLocales } from '../lib/posts';
+import { getAllProjects } from '../lib/projects';
 import { LOCALES, languageAlternates, localeUrl } from '../lib/urls';
 import { SERVICE_PAGES } from '../lib/service-pages';
 
@@ -38,6 +39,12 @@ export default function sitemap() {
         changeFrequency: 'yearly',
         priority: 0.6,
       }, postLocales(post))
+    ),
+    ...getAllProjects().flatMap((project) =>
+      perLocale(`/projects/${project.slug}`, {
+        changeFrequency: 'yearly',
+        priority: 0.6,
+      })
     ),
   ];
 }

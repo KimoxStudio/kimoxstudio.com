@@ -17,12 +17,14 @@ const SECTIONS = ['services', 'ai', 'work', 'about', 'contact'];
  * Shared site nav.
  * `mode` — 'landing' uses in-page anchors (#section); anything else builds links to /#section.
  * `activeBlog` — adds `active` class on the Blog link.
+ * `activeWork` — adds `active` class on the Work link (the project detail page, which has no in-page section to observe).
  * `hideLangSwitch` — hides the ES/EN/JA switcher, for routes with no per-language content (e.g. legal pages).
  */
 export default function Nav({
   lang,
   mode = 'landing',
   activeBlog = false,
+  activeWork = false,
   hideLangSwitch = false,
 }) {
   const pathname = usePathname();
@@ -216,7 +218,8 @@ export default function Nav({
   const kitDigitalActive = stripLocale(pathname) === kitDigitalHref;
   const sectionLink = (section) =>
     mode === 'landing' ? `#${section}` : `${homeHref}#${section}`;
-  const sectionClass = (section) => (activeSection === section ? 'active' : undefined);
+  const sectionClass = (section) =>
+    activeSection === section || (section === 'work' && activeWork) ? 'active' : undefined;
   const HomeOrAnchor = ({ href, children, ...rest }) =>
     mode === 'landing' ? (
       <a href={href} {...rest}>
@@ -285,7 +288,7 @@ export default function Nav({
           tabIndex={menuOpen ? undefined : -1}
           onClick={closeAndReturnFocus}
         >
-          {t(I.nav.contact, lang)} →
+          {t(I.nav.contact, lang)}
         </HomeOrAnchor>
         <HomeOrAnchor
           href={sectionLink('work')}
@@ -405,7 +408,7 @@ export default function Nav({
               </div>
             )}
             <HomeOrAnchor href={sectionLink('contact')} className="cta-pill">
-              {t(I.nav.contact, lang)} →
+              {t(I.nav.contact, lang)}
             </HomeOrAnchor>
             <button
               type="button"

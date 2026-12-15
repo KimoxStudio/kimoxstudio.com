@@ -5,7 +5,8 @@ import { ProjectListComponent } from "@/kx/templates/project-list/component";
 import { FaqComponent } from "@/kx/templates/faq/component";
 import { ContactSectionComponent } from "@/kx/templates/contact-section/component";
 import { FooterWordmarkComponent } from "@/kx/templates/footer-wordmark/component";
-import { CONTACT_PROPS, FOOTER_PROPS, projectItems, type ProjectKey } from "@/app/[locale]/_shared/content";
+import { CONTACT_PROPS, FOOTER_PROPS } from "@/app/[locale]/_shared/content";
+import { getProject } from "@/lib/projects";
 import { BASE_URL, CONTACT_PHONE, ORG_ID, localeUrl } from "@/lib/urls";
 import { serializeJsonLd } from "@/lib/jsonld";
 import ServiceNav from "./ServiceNav";
@@ -31,7 +32,7 @@ export type ServiceContent = {
   /** `links` point to related blog posts or service pages, shown under the paragraphs. */
   local: { title: string; paragraphs: string[]; links?: { href: string; label: string }[] };
   projectsTitle: string;
-  projects: ProjectKey[];
+  projects: string[]; // slugs from lib/projects.js
   /** Replaces the first question's options in the contact form. */
   needs?: string[];
   faq: { q: string; a: string }[];
@@ -86,10 +87,10 @@ export default function ServiceLanding({ content: c }: { content: ServiceContent
             <div className="svc-ctas">
               <a href="#contact" className="btn-primary">
                 <span>{c.ctaLabel ?? "Pedir presupuesto"}</span>
-                <span className="arr">↗</span>
               </a>
               <a href={whatsapp} className="btn-secondary" target="_blank" rel="noopener noreferrer">
                 Escríbenos por WhatsApp
+                <span className="visually-hidden"> (se abre en una pestaña nueva)</span>
               </a>
             </div>
             <p className="svc-price-hint">{c.priceHint}</p>
@@ -137,7 +138,7 @@ export default function ServiceLanding({ content: c }: { content: ServiceContent
             </p>
             {c.priceLink && (
               <p className="svc-price-link">
-                <a href={c.priceLink.href}>{c.priceLink.label} →</a>
+                <a href={c.priceLink.href}>{c.priceLink.label}</a>
               </p>
             )}
           </div>
@@ -171,7 +172,7 @@ export default function ServiceLanding({ content: c }: { content: ServiceContent
               ))}
               {c.local.links?.map((l) => (
                 <p key={l.href} className="svc-price-link">
-                  <a href={l.href}>{l.label} →</a>
+                  <a href={l.href}>{l.label}</a>
                 </p>
               ))}
             </div>
@@ -179,7 +180,18 @@ export default function ServiceLanding({ content: c }: { content: ServiceContent
         </section>
 
         <ProjectListComponent
-          props={{ title: L(c.projectsTitle), viewSite: L("Visitar →"), items: projectItems(c.projects) }}
+          props={{
+            title: L(c.projectsTitle),
+            viewSite: L("Visitar"),
+            viewMore: L("Ver más"),
+            items: c.projects.map((slug, i) => {
+              const project = getProject(slug);
+              if (!project) throw new Error(`ServiceLanding: unknown project slug "${slug}"`);
+              // Cards never read `sections` or `links`; keep them out of the client payload.
+              const { sections, links, ...card } = project;
+              return { ...card, n: String(i + 1).padStart(2, "0") };
+            }),
+          }}
           node={node("work", "project-list")}
         />
 
