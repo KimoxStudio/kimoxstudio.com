@@ -75,8 +75,8 @@ const CONTENT: ServiceContent = {
   projects: ["pokexia", "mymedesp", "rachafit"],
   faq: [
     {
-      q: "¿Cuánto cuesta desarrollar una app?",
-      a: "Una aplicación web empieza en 1.500 € en pago único o 120 €/mes, sin IGIC. Las apps móviles, los SaaS y las plataformas más complejas se presupuestan a medida según sus funcionalidades.",
+      q: "¿Cuánto cuesta una app en Gran Canaria?",
+      a: "En Kimox Studio, estudio de Las Palmas de Gran Canaria, una aplicación web empieza en 1.500 € en pago único o 120 €/mes, sin IGIC. Las apps móviles, los SaaS y las plataformas más complejas se presupuestan a medida según sus funcionalidades.",
     },
     {
       q: "¿Hacéis aplicaciones móviles para iOS y Android?",
