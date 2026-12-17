@@ -57,6 +57,7 @@ const CONTENT: ServiceContent = {
     },
   ],
   priceNote: "El precio de una app depende de sus funcionalidades finales.",
+  priceLink: { href: "/blog/precio-app-gran-canaria", label: "Cuánto cuesta una app en Gran Canaria: web o móvil" },
   steps: [
     { title: "Entendemos el problema", body: "Quién usará la app, para qué y qué tiene que resolver. Respondemos en menos de 24 h." },
     { title: "Decidimos cómo funciona", body: "Web, móvil o las dos; qué datos guarda, quién entra y qué puede hacer cada uno." },

@@ -71,7 +71,7 @@ export function CookieBanner() {
     <div className="cookie-banner" role="region" aria-label={t(I18N.cookies.label, lang)} tabIndex={-1} ref={ref}>
       <p>
         {t(I18N.cookies.text, lang)}{" "}
-        <Link href="/politica-cookies" hrefLang="es">
+        <Link href="/politica-cookies" hrefLang="es" prefetch={false}>
           {t(I18N.cookies.more, lang)}
         </Link>
       </p>
