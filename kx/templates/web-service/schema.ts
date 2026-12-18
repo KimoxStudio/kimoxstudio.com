@@ -16,7 +16,7 @@ export const webServiceSchema = z.object({
   priceNote: localized(LANGS).optional(),
   igic: localized(LANGS),
   includesLabel: localized(LANGS),
-  // Each entry is "HEADING — body"; the component splits on the em dash.
+  // Each entry is "HEADING: body" ("：" in Japanese); the component splits on the first colon.
   // The component has one illustration per feat and renders at most that many (5).
   feats: localizedList(LANGS).describe("At most 5 entries are rendered, one per illustration"),
   featsCloser: localized(LANGS),

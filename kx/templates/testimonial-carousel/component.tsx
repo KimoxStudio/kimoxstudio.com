@@ -49,7 +49,6 @@ export function TestimonialCarouselComponent({ props }: TemplateRenderProps<Prop
             <div className="quote-mark">"</div>
             <p className="t-quote" {...kxField(`items.${idx}.quote.${lang}`)}>{resolveLocalized(cur.quote, lang, "es") ?? ""}</p>
             <div className="t-meta">
-              <span className="avatar">{cur.name[0]}</span>
               <div><span className="name">{cur.name}</span><span className="role" {...kxField(`items.${idx}.role.${lang}`)}>{resolveLocalized(cur.role, lang, "es") ?? ""}</span></div>
               {cur.logo && (
                 <span

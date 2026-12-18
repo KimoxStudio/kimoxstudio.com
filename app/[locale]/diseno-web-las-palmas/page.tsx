@@ -5,7 +5,7 @@ const PATH = "/diseno-web-las-palmas";
 
 export const generateMetadata = serviceMetadata(
   PATH,
-  "Diseño y desarrollo web en Las Palmas de Gran Canaria — Kimox Studio",
+  "Diseño y desarrollo web en Las Palmas de Gran Canaria | Kimox Studio",
   "Diseño y desarrollo web a medida en Las Palmas de Gran Canaria. Webs rápidas, con SEO técnico incluido, desde 500 € o 80 €/mes. Respondemos en menos de 24 h.",
 );
 

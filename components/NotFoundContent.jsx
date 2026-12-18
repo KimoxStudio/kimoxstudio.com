@@ -9,7 +9,7 @@ import '../app/not-found.css';
 // involved, so no mismatch). Without JS the default (es) block shows.
 const COPY = {
   es: {
-    title: 'Página no encontrada — Kimox Studio',
+    title: 'Página no encontrada | Kimox Studio',
     eyebrow: 'Error 404',
     heading: ['Página', 'no encontrada'],
     sub: 'La dirección que buscas no existe o ha cambiado de sitio. Prueba con uno de estos enlaces.',
@@ -22,14 +22,14 @@ const COPY = {
     ],
   },
   en: {
-    title: 'Page not found — Kimox Studio',
+    title: 'Page not found | Kimox Studio',
     eyebrow: 'Error 404',
     heading: ['Page', 'not found'],
     sub: 'The address you are looking for does not exist or has moved. Try one of these links.',
     links: { home: 'Home', services: 'Services', work: 'Work', contact: 'Contact', blog: 'Blog' },
   },
   ja: {
-    title: 'ページが見つかりません — Kimox Studio',
+    title: 'ページが見つかりません | Kimox Studio',
     eyebrow: 'エラー 404',
     heading: ['ページが', '見つかりません'],
     sub: 'お探しのアドレスは存在しないか、移動した可能性があります。以下のリンクをお試しください。',

@@ -14,7 +14,7 @@ title:
   ja: "偽のミニマリズム: 「クリーン」が「凡庸」と同義になるとき。"
 excerpt:
   es: "Quitar cosas no es diseño. Decidir cuáles dejar y cómo, eso sí lo es. Un análisis de tres landing pages reales."
-  en: "Removing things isn't design. Deciding what to keep — and how — is. A teardown of three real landing pages."
+  en: "Removing things isn't design. Deciding what to keep, and how, is. A teardown of three real landing pages."
   ja: "要素を減らすのはデザインではありません。何を残し、どう残すかが設計です。3つの実例分析。"
 body:
   es: |
@@ -28,7 +28,7 @@ body:
 
     Tercer caso: el carrusel de testimonios con avatares de stock. Tres tarjetas que se deslizan solas cada cuatro segundos, comillas tipográficas gigantes en gris claro, un párrafo entusiasta sin contexto y una foto sonriente que cualquiera reconoce de Unsplash. Lo que falta: credibilidad. No hay empresa identificable, no hay rol específico, no hay nada que conecte el testimonio con un problema real. Lo que haría alguien con oficio: menos testimonios y mejores, una sola cita larga con contexto, un caso de uso concreto con números, o directamente quitarlos si no hay material honesto que mostrar.
 
-    El minimalismo es gusto editorial aplicado al layout, no la ausencia de gusto. Es elegir una tipografía con voz, no Inter por defecto. Es decidir qué merece estar y por qué, no borrar hasta que parezca caro. Cuando vemos una página que "se ve limpia" pero no recordamos nada de ella diez segundos después, no estamos viendo minimalismo: estamos viendo el resultado de no haber decidido nada. Y eso, por mucho gradiente sutil que le pongamos, sigue siendo diseño genérico.
+    El minimalismo es gusto editorial aplicado al layout: elegir una tipografía con voz en lugar de Inter por defecto, y decidir qué merece estar y por qué en lugar de borrar hasta que parezca caro. Cuando vemos una página que "se ve limpia" pero no recordamos nada de ella diez segundos después, estamos viendo el resultado de no haber decidido nada. Por mucho gradiente sutil que le pongamos, sigue siendo diseño genérico.
 
   en: |
     We have been staring at the same landing page for five years now. Off-white background, a blue-violet gradient blob behind the hero, a 64px sans-serif headline that reads "Build better products, faster", a black button with 8px rounded corners, and below it the grayscale logos of six companies nobody recognizes. We have started calling it "the Stripe effect", even though Stripe itself stopped looking like this a long time ago. The pattern has become a mental shortcut: we remove things until the result resembles something expensive, and we assume that means minimalism. It doesn't. It's fear of deciding, dressed up as taste.
@@ -39,9 +39,9 @@ body:
 
     Second teardown: the dual-column feature grid with six identical icons. Two columns, three rows, each cell containing a 24px Lucide icon, a three-word title and a two-line paragraph. Every icon weighs the same visually, every title carries the same tone, and once we are done reading we cannot remember a single one. What's missing: hierarchy between features, one that matters more than the others, a visual detail that distinguishes the categories. What a designer with taste would do: break the grid, give the headline feature twice the space, illustrate a single one with care and let the rest breathe around it. Six equal things are six forgettable things.
 
-    Third teardown: the testimonials carousel with stock-photo avatars. Three cards that slide on their own every four seconds, oversized light-gray quotation marks, an enthusiastic paragraph without context, and a smiling face anyone can spot as Unsplash from a mile away. What's missing: credibility. There is no identifiable company, no specific role, nothing tying the quote to a real problem. What someone with craft would do: fewer testimonials and better ones, a single long quote with proper context, a concrete case study with numbers, or simply remove them if there is no honest material to show.
+    Third teardown: the testimonials carousel with stock-photo avatars. Three cards that slide on their own every four seconds, oversized light-gray quotation marks, an enthusiastic paragraph without context, and a smiling face anyone can spot as Unsplash from a mile away. What's missing: credibility. There is no identifiable company, no specific role, nothing tying the quote to a real problem. What someone with craft would do: fewer testimonials and better ones, a single long quote with proper context, a concrete case study with numbers, or remove them if there is no honest material to show.
 
-    Minimalism is editorial taste applied to layout, not the absence of taste. It's choosing a typeface with a voice, not Inter by default. It's deciding what earns its place and why, not erasing until things look expensive. When we look at a page that "feels clean" but cannot recall a single thing about it ten seconds later, we are not looking at minimalism: we are looking at the result of not having decided anything. And that, no matter how subtle the gradient, is still generic design.
+    Minimalism is editorial taste applied to layout: choosing a typeface with a voice instead of Inter by default, and deciding what earns its place and why instead of erasing until things look expensive. When we look at a page that "feels clean" but cannot recall a single thing about it ten seconds later, we are looking at the result of not having decided anything. No matter how subtle the gradient, that is still generic design.
 
   ja: |
     私たちはこの五年間、ずっと同じランディングページを見続けています。オフホワイトの背景、ヒーローセクションの背後にぼかしたブルーバイオレットのグラデーション、64pxのサンセリフで「Build better products, faster」と書かれた見出し、角丸8pxの黒いボタン、その下に並ぶ誰も知らない六社のグレースケールロゴ。私たちはこれを「Stripe効果」と呼んできました。実際のStripeはとっくにこういう見た目をやめているのに、です。このパターンは思考のショートカットになってしまいました。高価そうに見えるまで要素を削ぎ落とせば、それがミニマリズムだと思い込む。違います。それは決断への恐怖を、趣味のよさで覆い隠しているだけです。
@@ -54,5 +54,5 @@ body:
 
     第三の解体。ストック写真アバターのテスティモニアル・カルーセル。四秒ごとに勝手にスライドする三枚のカード、巨大な薄灰色の引用符、文脈のない熱狂的な段落、Unsplashだと一瞬で見抜ける笑顔。欠けているもの。信憑性です。識別可能な企業名はなく、具体的な役職もなく、引用を実際の課題に結びつけるものが何もない。職人気質のある人なら、数を減らして質を上げ、文脈付きの長い引用を一つに絞り、数字のある具体的な事例にするか、誠実な素材がないなら潔く取り除くでしょう。
 
-    ミニマリズムとは、レイアウトに適用されるエディトリアルな趣味であり、趣味の不在ではありません。声を持つ書体を選ぶことであり、デフォルトでInterに逃げることではありません。何がその場所を勝ち取り、なぜそこにあるのかを決めることであり、高価そうに見えるまで消すことではありません。「クリーンに見える」のに十秒後には何も思い出せないページを見たとき、私たちが見ているのはミニマリズムではありません。何も決めなかった結果を見ているのです。どれだけ繊細なグラデーションを添えようと、それは依然として凡庸なデザインなのです。
+    ミニマリズムとは、レイアウトに適用されるエディトリアルな趣味です。デフォルトのInterに逃げずに声を持つ書体を選び、高価そうに見えるまで消すのではなく、何がその場所を勝ち取り、なぜそこにあるのかを決めることです。「クリーンに見える」のに十秒後には何も思い出せないページは、何も決めなかった結果です。どれだけ繊細なグラデーションを添えようと、それは凡庸なデザインです。
 ---

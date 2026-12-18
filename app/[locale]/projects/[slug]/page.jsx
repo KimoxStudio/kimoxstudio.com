@@ -24,7 +24,7 @@ export async function generateMetadata({ params }) {
   return buildMetadata({
     locale,
     path: `/projects/${project.slug}`,
-    title: `${project.name} — ${SITE_NAME}`,
+    title: `${project.name} | ${SITE_NAME}`,
     description: pick(project.body, locale),
   });
 }

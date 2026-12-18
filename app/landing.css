@@ -989,25 +989,18 @@
       color: var(--ink);
     }
     .t-meta {
-      display: grid; grid-template-columns: 48px 1fr;
+      display: grid; grid-template-columns: 1fr;
       gap: 14px; align-items: center;
       font-family: "IBM Plex Mono", monospace; font-size: 12px;
       padding-top: 22px; border-top: 1px solid var(--rule);
     }
-    .t-meta:has(.t-logo) { grid-template-columns: 48px 1fr auto; }
+    .t-meta:has(.t-logo) { grid-template-columns: 1fr auto; }
     .t-meta .t-logo {
       width: 64px; height: 64px;
       background-color: var(--ink-2);
       opacity: .45;
       -webkit-mask: var(--logo) center / contain no-repeat;
       mask: var(--logo) center / contain no-repeat;
-    }
-    .t-meta .avatar {
-      width: 48px; height: 48px;
-      background: var(--orange); color: var(--bg);
-      display: flex; align-items: center; justify-content: center;
-      font-family: "Familjen Grotesk", sans-serif;
-      font-weight: 700; font-size: 18px;
     }
     .t-meta .name { color: var(--ink); font-weight: 600; font-size: 14px; letter-spacing: 0; font-family: "Familjen Grotesk", sans-serif; }
     .t-meta .role { color: var(--ink-3); display: block; margin-top: 2px; }
