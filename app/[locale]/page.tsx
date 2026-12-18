@@ -16,6 +16,8 @@ import { KitDigitalBandComponent } from "@/kx/templates/kit-digital-band/compone
 import { ProcessStepsComponent } from "@/kx/templates/process-steps/component";
 import { TeamGridComponent } from "@/kx/templates/team-grid/component";
 import { FaqComponent } from "@/kx/templates/faq/component";
+import { SponsorBandComponent } from "@/kx/templates/sponsor-band/component";
+import { SPONSOR_NEED_ES } from "@/lib/contact-need";
 import { ContactSectionComponent } from "@/kx/templates/contact-section/component";
 import { FooterWordmarkComponent } from "@/kx/templates/footer-wordmark/component";
 
@@ -529,6 +531,29 @@ export default function HomePage() {
         node={stubNode("about", "team-grid")}
       />
 
+      <SponsorBandComponent
+        props={{
+          eyebrow: { es: "Patrocinios", en: "Sponsorship", ja: "協賛" },
+          title: {
+            es: "¿Organizas un evento en Gran Canaria?",
+            en: "Organising an event in Gran Canaria?",
+            ja: "グラン・カナリアでイベントを開催しますか？",
+          },
+          body: {
+            es: "Apoyamos eventos de la isla: tecnología, emprendimiento, cultura o comunidad. Cuéntanos qué preparas y vemos juntos cómo podemos ayudar.",
+            en: "We support events on the island: tech, entrepreneurship, culture or community. Tell us what you're planning and we'll see how we can help.",
+            ja: "島のイベントを応援しています。テクノロジー、起業、文化、コミュニティなど。企画を教えていただければ、どのように協力できるか一緒に考えます。",
+          },
+          kinds: {
+            es: ["Tecnología", "Emprendimiento", "Cultura", "Comunidad"],
+            en: ["Tech", "Entrepreneurship", "Culture", "Community"],
+            ja: ["テクノロジー", "起業", "文化", "コミュニティ"],
+          },
+          ctaLabel: { es: "Cuéntanos tu evento", en: "Tell us about your event", ja: "イベントについて教える" },
+          need: SPONSOR_NEED_ES,
+        }}
+        node={stubNode("sponsor-band", "sponsor-band")}
+      />
       <FaqComponent
         props={{
           title: {
