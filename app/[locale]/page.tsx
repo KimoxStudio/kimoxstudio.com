@@ -422,6 +422,7 @@ export default function HomePage() {
                 en: "Cofounder · Alea Las Palmas",
                 ja: "共同創業者 · Alea Las Palmas",
               },
+              logo: { src: "/voices/alea.webp", alt: "Alea Las Palmas" },
             },
           ],
         }}

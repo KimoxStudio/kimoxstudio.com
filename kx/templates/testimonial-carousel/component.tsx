@@ -51,6 +51,14 @@ export function TestimonialCarouselComponent({ props }: TemplateRenderProps<Prop
             <div className="t-meta">
               <span className="avatar">{cur.name[0]}</span>
               <div><span className="name">{cur.name}</span><span className="role" {...kxField(`items.${idx}.role.${lang}`)}>{resolveLocalized(cur.role, lang, "es") ?? ""}</span></div>
+              {cur.logo && (
+                <span
+                  className="t-logo"
+                  role="img"
+                  aria-label={cur.logo.alt}
+                  style={{ ["--logo" as string]: `url(${cur.logo.src})` }}
+                />
+              )}
             </div>
             {multi && (
               <div className="t-nav">

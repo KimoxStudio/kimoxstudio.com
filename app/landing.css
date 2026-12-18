@@ -994,6 +994,14 @@
       font-family: "IBM Plex Mono", monospace; font-size: 12px;
       padding-top: 22px; border-top: 1px solid var(--rule);
     }
+    .t-meta:has(.t-logo) { grid-template-columns: 48px 1fr auto; }
+    .t-meta .t-logo {
+      width: 64px; height: 64px;
+      background-color: var(--ink-2);
+      opacity: .45;
+      -webkit-mask: var(--logo) center / contain no-repeat;
+      mask: var(--logo) center / contain no-repeat;
+    }
     .t-meta .avatar {
       width: 48px; height: 48px;
       background: var(--orange); color: var(--bg);
