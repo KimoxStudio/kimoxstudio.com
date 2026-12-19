@@ -1,7 +1,7 @@
 ---
 slug: "elegir-estudio-diseno-web-las-palmas"
 date: "2026-12-01"
-updated: "2026-12-15"
+updated: "2026-12-19"
 read_time: "6 min"
 glyph: "WEB"
 featured: false
@@ -75,7 +75,7 @@ body:
 
     Un buen estudio te pregunta por tu negocio antes de hablar de colores: a quién quieres llegar, qué tiene que hacer el cliente cuando entra (llamar, escribir por WhatsApp, reservar) y si vendes al turismo y necesitas la web en varios idiomas. Si la primera propuesta es una plantilla con tu logo, nadie ha hecho esas preguntas.
 
-    Nuestro orden es ese: primero entendemos el problema, después decidimos cómo debe funcionar la web y, por último, cómo se ve. Si lo que necesitas es una aplicación, el proceso es el mismo; lo contamos en [desarrollo de apps en Las Palmas](/desarrollo-apps-las-palmas).
+    Nuestro orden es ese: primero entendemos el problema, después decidimos cómo debe funcionar la web y, por último, cómo se ve. Si lo que necesitas es una aplicación, el proceso es el mismo; lo contamos en [desarrollo de apps en Las Palmas](/desarrollo-apps-las-palmas), y los precios están en [cuánto cuesta una app en Gran Canaria](/blog/precio-app-gran-canaria).
 
     ## Señales para descartar a alguien
 
