@@ -37,10 +37,28 @@ const STR = {
   find: { es: 'Dónde encontrarlo', en: 'Find it on', ja: '関連リンク' },
   next: { es: 'Siguiente proyecto', en: 'Next project', ja: '次のプロジェクト' },
   noteMark: { es: '*', en: '*', ja: '※' },
-  pricesNote: {
-    es: 'Imágenes de muestra, precios no reales',
-    en: 'Sample images; prices are not real',
-    ja: 'サンプル画像です。価格は実際のものではありません。',
+  // Keyed by a section's `note` in lib/projects.js.
+  notes: {
+    prices: {
+      es: 'Imágenes de muestra, precios no reales',
+      en: 'Sample images; prices are not real',
+      ja: 'サンプル画像です。価格は実際のものではありません。',
+    },
+    pricesDates: {
+      es: 'Imágenes de muestra, precios no reales y fechas que pueden cambiar',
+      en: 'Sample images; prices are not real and dates may change',
+      ja: 'サンプル画像です。価格は実際のものではなく、日付は変わることがあります。',
+    },
+    demo: {
+      es: 'Imágenes de muestra, datos no reales',
+      en: 'Sample images; the data is not real',
+      ja: 'サンプル画像です。データは実際のものではありません。',
+    },
+    exam: {
+      es: 'Imágenes de muestra, las plazas, fechas y reglas pueden cambiar',
+      en: 'Sample images; places, dates and rules may change',
+      ja: 'サンプル画像です。募集人数、日程、ルールは変わることがあります。',
+    },
   },
 };
 // Names of the `links` kinds in lib/projects.js, plus the project's own site; the same in every locale.
@@ -136,10 +154,10 @@ export default async function Page({ params }) {
                     decoding="async"
                   />
                 </picture>
-                {sec.pricesInShot && (
+                {sec.note && (
                   <figcaption className="pj-note">
                     <span aria-hidden="true">{pick(STR.noteMark, locale)}</span>
-                    {pick(STR.pricesNote, locale)}
+                    {pick(STR.notes[sec.note], locale)}
                   </figcaption>
                 )}
               </figure>
