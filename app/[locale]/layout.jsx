@@ -21,28 +21,28 @@ export function generateStaticParams() {
 // (masthead h1/sub in app/[locale]/page.tsx) — nothing invented.
 const META = {
   es: {
-    title: 'Kimox Studio — Webs y apps a medida en Las Palmas',
+    title: 'Kimox Studio | Webs y apps a medida en Las Palmas',
     description:
       'Estudio de software con base en Las Palmas: webs y apps a medida y consultoría de IA, desde 80 €/mes. Trabajamos en remoto con clientes de cualquier país.',
-    ogTitle: 'Kimox Studio — Software con alma que habla tu idioma',
+    ogTitle: 'Kimox Studio | Software con alma que habla tu idioma',
     ogDescription:
       'Estudio independiente con base en Las Palmas de Gran Canaria. Webs y apps a medida y consultoría de IA, desde 80 €/mes. Sin plantillas, sin atajos.',
     ogLocale: 'es_ES',
   },
   en: {
-    title: 'Kimox Studio — Custom Web & App Development in Las Palmas',
+    title: 'Kimox Studio | Custom Web & App Development in Las Palmas',
     description:
       'Software studio based in Las Palmas, Canary Islands: custom websites, web and mobile apps and AI consulting, from €80/month. Remote, with clients worldwide.',
-    ogTitle: 'Kimox Studio — Software with soul that speaks your language',
+    ogTitle: 'Kimox Studio | Software with soul that speaks your language',
     ogDescription:
       'Independent studio based in Las Palmas de Gran Canaria. Custom web and mobile apps and AI consulting, from €80/month. No templates, no shortcuts.',
     ogLocale: 'en_US',
   },
   ja: {
-    title: 'Kimox Studio — ウェブ・アプリのオーダーメイド開発',
+    title: 'Kimox Studio | ウェブ・アプリのオーダーメイド開発',
     description:
       'ラス・パルマス（グラン・カナリア）を拠点とするソフトウェアスタジオ。ウェブサイト・アプリのオーダーメイド開発とAIコンサルティングを月額80€から。世界中のお客様とリモートで対応します。',
-    ogTitle: 'Kimox Studio — 魂のあるソフトウェアをあなたの言葉で',
+    ogTitle: 'Kimox Studio | 魂のあるソフトウェアをあなたの言葉で',
     ogDescription:
       'ラス・パルマス・デ・グラン・カナリアを拠点とする独立スタジオ。ウェブ・モバイルアプリのオーダーメイド開発とAIコンサルティングを月額80€から。テンプレートなし、近道なし。',
     ogLocale: 'ja_JP',

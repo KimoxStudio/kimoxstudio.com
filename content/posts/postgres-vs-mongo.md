@@ -26,7 +26,7 @@ body:
 
     Los arrays nativos son otro recurso infravalorado. Cuando una entidad tiene una lista corta y acotada de etiquetas, roles, o IDs relacionados que casi siempre lees junto con la fila, un `text[]` o `uuid[]` con `unnest` y `ANY` rinde mejor que una tabla de unión y deja el modelo más legible. No siempre, claro: si necesitas atributos sobre la relación, vuelves a la tabla de unión. Pero la regla "todo relación N:M es una tabla nueva" es dogma, no ingeniería.
 
-    El full-text search es donde Postgres se separa de verdad. `tsvector` con diccionarios por idioma, combinado con `pg_trgm` para similitud por trigramas, resuelve búsquedas en español, catalán, francés, alemán o italiano con stemming y tolerancia a errores tipográficos que el índice de texto de Mongo simplemente no alcanza. Para europeos con tildes, eñes y composición germánica, esto no es un detalle: es la diferencia entre una búsqueda usable y una que el cliente abandona.
+    El full-text search es donde Postgres se separa de verdad. `tsvector` con diccionarios por idioma, combinado con `pg_trgm` para similitud por trigramas, resuelve búsquedas en español, catalán, francés, alemán o italiano con stemming y tolerancia a errores tipográficos que el índice de texto de Mongo no alcanza. Para europeos con tildes, eñes y composición germánica, eso marca la diferencia entre una búsqueda usable y una que el cliente abandona.
 
     Encima ponemos generated columns. Una columna `search tsvector GENERATED ALWAYS AS (to_tsvector('spanish', coalesce(title,'') || ' ' || coalesce(body,''))) STORED` con un GIN encima nos da búsqueda instantánea sin triggers, sin lógica en aplicación, sin oportunidad de que se desincronice.
 
@@ -47,7 +47,7 @@ body:
 
     Native arrays are another underrated feature. When an entity has a short, bounded list of tags, roles, or related IDs that you almost always read along with the row, a `text[]` or `uuid[]` with `unnest` and `ANY` performs better than a join table and keeps the model more readable. Not always, of course: if you need attributes on the relationship itself, you go back to the join table. But the rule "every N:M relationship is a new table" is dogma, not engineering.
 
-    Full-text search is where Postgres really pulls away. `tsvector` with per-language dictionaries, combined with `pg_trgm` for trigram similarity, handles searches in Spanish, Catalan, French, German or Italian with stemming and typo tolerance that Mongo's text index simply does not reach. For Europeans with accents, eñes, and Germanic compounding, this is not a detail: it is the difference between a usable search and one the customer abandons.
+    Full-text search is where Postgres pulls away. `tsvector` with per-language dictionaries, combined with `pg_trgm` for trigram similarity, handles searches in Spanish, Catalan, French, German or Italian with stemming and typo tolerance that Mongo's text index does not reach. For Europeans with accents, eñes, and Germanic compounding, that is the difference between a usable search and one the customer abandons.
 
     On top of that we add generated columns. A `search tsvector GENERATED ALWAYS AS (to_tsvector('english', coalesce(title,'') || ' ' || coalesce(body,''))) STORED` column with a GIN index gives us instant search with no triggers, no application logic, and no opportunity for drift between the source fields and the index.
 
@@ -68,7 +68,7 @@ body:
 
     ネイティブ配列も過小評価されている機能です。エンティティが短く範囲の決まったタグ、ロール、関連IDのリストを持ち、それらを行と一緒にほぼ常に読む場合、`unnest` と `ANY` を伴う `text[]` や `uuid[]` は結合テーブルより性能が良く、モデルもより読みやすくなります。もちろん常にではありません。関係そのものに属性が必要なら結合テーブルに戻ります。しかし「すべてのN:M関係は新しいテーブル」というルールは教義であって工学ではありません。
 
-    全文検索はPostgresが本当に差を広げる領域です。言語別辞書を持つ `tsvector` と、トライグラム類似度のための `pg_trgm` を組み合わせると、スペイン語、カタルーニャ語、フランス語、ドイツ語、イタリア語の検索を、ステミングと打ち間違いへの耐性とともに処理できます。Mongoのテキストインデックスでは届かない領域です。アクセントや特殊文字、ドイツ語の複合語を扱うヨーロッパ向けでは、これは細部ではなく、使える検索と顧客が諦める検索の違いです。
+    全文検索はPostgresが差を広げる領域です。言語別辞書を持つ `tsvector` と、トライグラム類似度のための `pg_trgm` を組み合わせると、スペイン語、カタルーニャ語、フランス語、ドイツ語、イタリア語の検索を、ステミングと打ち間違いへの耐性とともに処理できます。Mongoのテキストインデックスでは届かない領域です。アクセントや特殊文字、ドイツ語の複合語を扱うヨーロッパ向けでは、それが、使える検索と顧客が諦める検索の分かれ目になります。
 
     その上にgenerated columnsを重ねます。`search tsvector GENERATED ALWAYS AS (to_tsvector('japanese', coalesce(title,'') || ' ' || coalesce(body,''))) STORED` というカラムにGINインデックスを張れば、トリガーもアプリケーションロジックも不要で、ソースフィールドとインデックスがズレる余地のない即時検索が手に入ります。
 

@@ -220,8 +220,10 @@ export default function Nav({
     mode === 'landing' ? `#${section}` : `${homeHref}#${section}`;
   const sectionClass = (section) =>
     activeSection === section || (section === 'work' && activeWork) ? 'active' : undefined;
+  // The Spanish home is a plain <a>: it is served by a rewrite of `/`, and
+  // next/link's prefetch of it answered 404 (Lighthouse, 17/12/2026).
   const HomeOrAnchor = ({ href, children, ...rest }) =>
-    mode === 'landing' ? (
+    mode === 'landing' || href === '/' || href.startsWith('/#') ? (
       <a href={href} {...rest}>
         {children}
       </a>

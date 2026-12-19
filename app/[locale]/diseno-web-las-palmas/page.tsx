@@ -5,7 +5,7 @@ const PATH = "/diseno-web-las-palmas";
 
 export const generateMetadata = serviceMetadata(
   PATH,
-  "Diseño web en Las Palmas de Gran Canaria — Kimox Studio",
+  "Diseño y desarrollo web en Las Palmas de Gran Canaria | Kimox Studio",
   "Diseño y desarrollo web a medida en Las Palmas de Gran Canaria. Webs rápidas, con SEO técnico incluido, desde 500 € o 80 €/mes. Respondemos en menos de 24 h.",
 );
 
@@ -80,7 +80,7 @@ const CONTENT: ServiceContent = {
   faq: [
     {
       q: "¿Cuánto cuesta una página web en Las Palmas?",
-      a: "Una landing page empieza en 500 € en pago único o 80 €/mes, y una web con base de datos, usuarios y panel propio en 1.500 € o 120 €/mes, siempre sin IGIC. Te decimos el precio final antes de empezar.",
+      a: "En Kimox Studio, estudio de Las Palmas de Gran Canaria, una landing page empieza en 500 € en pago único o 80 €/mes, y una web con base de datos, usuarios y panel propio en 1.500 € o 120 €/mes, siempre sin IGIC. Te decimos el precio final antes de empezar.",
     },
     {
       q: "¿Cuánto se tarda en hacer una web?",

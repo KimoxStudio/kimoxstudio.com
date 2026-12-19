@@ -176,7 +176,7 @@ export default function BlogClient({ featured, others }) {
               <a href={`mailto:${I.meta.email}`} data-hover>
                 {I.meta.email}
               </a>
-              <Link href={localePath(lang, '/')} data-hover>
+              <Link href={localePath(lang, '/')} prefetch={false} data-hover>
                 {lang === 'ja' ? 'ホームへ' : lang === 'en' ? 'Back home' : 'Volver al home'}
               </Link>
             </div>

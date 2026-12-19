@@ -3,6 +3,7 @@
 // so the contact block and the footer are written once.
 import { CONTACT_EMAIL, CONTACT_PHONE, CONTACT_PHONE_DISPLAY } from "@/lib/urls";
 import { SERVICE_PAGES } from "@/lib/service-pages";
+import { SPONSOR_NEED_ES } from "@/lib/contact-need";
 import type { z } from "zod";
 import type { contactSectionSchema } from "@/kx/templates/contact-section/schema";
 import type { footerWordmarkSchema } from "@/kx/templates/footer-wordmark/schema";
@@ -24,9 +25,9 @@ export const CONTACT_PROPS = {
   stepNeed: { es: "¿Qué necesitas?", en: "What do you need?", ja: "何が必要ですか？" },
   stepReply: { es: "¿Cómo te respondemos?", en: "How should we reply?", ja: "どのようにお返事しましょうか？" },
   needs: {
-    es: ["Una página web", "Una tienda online", "Una app o aplicación web", "IA para mi empresa", "Otra cosa"],
-    en: ["A website", "An online store", "An app or web application", "AI for my business", "Something else"],
-    ja: ["ウェブサイト", "オンラインストア", "アプリ・ウェブアプリ", "会社のためのAI", "その他"],
+    es: ["Una página web", "Una tienda online", "Una app o aplicación web", "IA para mi empresa", SPONSOR_NEED_ES, "Otra cosa"],
+    en: ["A website", "An online store", "An app or web application", "AI for my business", "Sponsor my event", "Something else"],
+    ja: ["ウェブサイト", "オンラインストア", "アプリ・ウェブアプリ", "会社のためのAI", "イベントの協賛", "その他"],
   },
   fieldName: { es: "Tu nombre", en: "Your name", ja: "お名前" },
   fieldEmail: { es: "Tu email", en: "Your email", ja: "メールアドレス" },

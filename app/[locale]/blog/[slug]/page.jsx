@@ -9,14 +9,14 @@ export function generateStaticParams({ params }) {
   return getPostsFor(params.locale).map((p) => ({ slug: p.slug }));
 }
 
-const SUFFIX = ' — Kimox Studio';
+const SUFFIX = ' | Kimox Studio';
 const TITLE_MAX = 60;
 const BREADCRUMB = {
   home: { es: 'Inicio', en: 'Home', ja: 'ホーム' },
   blog: { es: 'Blog', en: 'Blog', ja: 'ブログ' },
 };
 
-// <title>: drop the sentence-final period (it would read ". — Kimox Studio")
+// <title>: drop the sentence-final period (it would read ". | Kimox Studio")
 // and only append the brand when the result still fits a search snippet.
 function pageTitle(title) {
   const bare = title.replace(/[.。]+$/, '');

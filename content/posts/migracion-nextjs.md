@@ -13,9 +13,9 @@ title:
   en: "How we migrated an 8-year-old app to Next.js without losing a single user."
   ja: "8年もののアプリをNext.jsにユーザーを失わず移行した方法。"
 excerpt:
-  es: "Un caso real de migración progresiva: rutas espejo, redirecciones 301 inteligentes y por qué el SEO no solo no bajó, sino que subió un 18%."
-  en: "A real progressive migration case: mirror routes, smart 301 redirects, and why SEO didn't just hold — it climbed 18%."
-  ja: "実例による段階的移行: ミラールート、スマートな301リダイレクト、そしてSEOが落ちなかっただけでなく18%上昇した理由。"
+  es: "Un caso real de migración progresiva: rutas espejo, redirecciones 301 inteligentes y por qué el SEO subió un 18%."
+  en: "A real progressive migration case: mirror routes, smart 301 redirects, and why SEO climbed 18%."
+  ja: "実例による段階的移行: ミラールート、スマートな301リダイレクト、そしてSEOが18%上昇した理由。"
 body:
   es: |
     El punto de partida era un monolito de unos 120.000 LOC: backend en PHP sobre CodeIgniter 2, una capa intermedia en Express que se añadió cuatro años después para servir endpoints JSON, y un frontend con jQuery, Handlebars y bundles que nadie se atrevía a tocar. Ocho años de parches, dos refactors abortados y una documentación que terminaba en 2019. El tráfico orgánico seguía siendo decente y eso era, paradójicamente, el mayor problema: cualquier movimiento en falso costaba sesiones reales.

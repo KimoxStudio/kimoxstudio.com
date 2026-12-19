@@ -51,7 +51,7 @@ body:
 
     5) Media. Images can stay in wp-content/uploads behind a redirect, or move to S3 or Cloudflare R2 with rewritten srcsets. If the site exceeds a few hundred megabytes, moving to a CDN is the right call: the LCP improvement is usually immediate.
 
-    6) Parallel period. We bring the new site up at staging.domain.com with robots.txt set to noindex, give editors access, and let them test for two or three weeks. This is the time to hunt bugs without pressure.
+    6) Parallel period. We bring the new site up at staging.domain.com with robots.txt set to noindex, give editors access, and let them test for two or three weeks. Use that time to hunt bugs without pressure.
 
     7) Cutover. We flip DNS during a low-traffic window, validate the new sitemap in Search Console, and request reindexing. For the first 48 hours we watch crawl stats and 404 errors closely.
 

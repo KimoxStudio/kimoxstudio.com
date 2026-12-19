@@ -136,8 +136,11 @@ export function WebServiceComponent({ props }: TemplateRenderProps<Props>) {
             </span>
             <ul className="ws-feats">
               {feats.map((f, j) => {
-                const [head, ...rest] = f.split("—");
-                const body = rest.join("—").trim();
+                // "HEADING: body" (full-width "：" in Japanese); split on the first colon.
+                const sepAt = f.search(/[:：]/);
+                const head = sepAt < 0 ? f : f.slice(0, sepAt);
+                const sep = sepAt < 0 ? "" : f[sepAt] === "：" ? "：" : ": ";
+                const body = sepAt < 0 ? "" : f.slice(sepAt + 1).trim();
                 return (
                   <li key={j}>
                     <button
@@ -152,8 +155,8 @@ export function WebServiceComponent({ props }: TemplateRenderProps<Props>) {
                       }}
                     >
                       <span className="ws-feat-text">
-                        <b>{(head ?? "").trim()}</b>
-                        {body ? <span> — {body}</span> : null}
+                        <b>{head.trim()}</b>
+                        {body ? <span>{sep}{body}</span> : null}
                       </span>
                     </button>
                   </li>

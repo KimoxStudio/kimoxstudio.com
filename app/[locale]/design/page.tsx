@@ -11,23 +11,23 @@ import { requireSpanish } from "../_shared/service-page";
 // direct link only: no nav, footer or sitemap entry, and noindex.
 
 export const metadata: Metadata = {
-  title: "Diseños — Kimox Studio",
+  title: "Diseños | Kimox Studio",
   description: "Diseños gráficos del estudio, como panfletos y carteles, para verlos y descargarlos en PDF.",
   robots: { index: false, follow: false },
   openGraph: {
-    title: "Diseños — Kimox Studio",
+    title: "Diseños | Kimox Studio",
     description: "Diseños gráficos del estudio, como panfletos y carteles, para verlos y descargarlos en PDF.",
     url: localeUrl("es", "/design"),
     siteName: "Kimox Studio",
     locale: "es_ES",
     type: "website",
-    images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: "Diseños — Kimox Studio" }],
+    images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: "Diseños | Kimox Studio" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Diseños — Kimox Studio",
+    title: "Diseños | Kimox Studio",
     description: "Diseños gráficos del estudio, como panfletos y carteles, para verlos y descargarlos en PDF.",
-    images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: "Diseños — Kimox Studio" }],
+    images: [{ url: `${BASE_URL}/opengraph-image`, width: 1200, height: 630, alt: "Diseños | Kimox Studio" }],
   },
 };
 

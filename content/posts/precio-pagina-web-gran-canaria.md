@@ -1,7 +1,7 @@
 ---
 slug: "precio-pagina-web-gran-canaria"
 date: "2026-11-22"
-updated: "2026-12-12"
+updated: "2026-12-19"
 read_time: "5 min"
 glyph: "EUR"
 featured: false
@@ -32,7 +32,7 @@ body:
 
     Una tienda online parte del mismo precio que la web con base de datos y panel: desde 1.500 € o 120 €/mes, sin IGIC. Lleva catálogo, carrito, pago y un panel propio para gestionar productos y pedidos, y el precio final depende de sus funcionalidades.
 
-    Si lo que necesitas es una app para iOS y Android, un SaaS o una plataforma con integraciones, el precio se calcula a medida según sus funcionalidades. Lo explicamos en la página de [desarrollo de apps en Las Palmas](/desarrollo-apps-las-palmas).
+    Si lo que necesitas es una app para iOS y Android, un SaaS o una plataforma con integraciones, el precio se calcula a medida según sus funcionalidades. Lo explicamos en [cuánto cuesta una app en Gran Canaria](/blog/precio-app-gran-canaria) y en la página de [desarrollo de apps en Las Palmas](/desarrollo-apps-las-palmas).
 
     ## Qué cambia el precio
 

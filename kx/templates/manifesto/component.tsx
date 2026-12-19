@@ -22,7 +22,7 @@ export function ManifestoComponent({ props }: TemplateRenderProps<Props>) {
             <p dangerouslySetInnerHTML={{ __html: (resolveLocalized(props.body, lang, "es") ?? "").replace(/(verse|look|外見)/, (m) => `<em>${m}</em>`) }} />
             <div className="sig">
               <span className="dot"></span>
-              <span>— {lang === 'ja' ? '創業者より' : lang === 'en' ? 'the team' : 'el equipo'}</span>
+              <span>{lang === 'ja' ? '創業者より' : lang === 'en' ? 'the team' : 'el equipo'}</span>
             </div>
           </div>
           <ul className="bullets">

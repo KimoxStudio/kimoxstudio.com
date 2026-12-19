@@ -16,6 +16,8 @@ import { KitDigitalBandComponent } from "@/kx/templates/kit-digital-band/compone
 import { ProcessStepsComponent } from "@/kx/templates/process-steps/component";
 import { TeamGridComponent } from "@/kx/templates/team-grid/component";
 import { FaqComponent } from "@/kx/templates/faq/component";
+import { SponsorBandComponent } from "@/kx/templates/sponsor-band/component";
+import { SPONSOR_NEED_ES } from "@/lib/contact-need";
 import { ContactSectionComponent } from "@/kx/templates/contact-section/component";
 import { FooterWordmarkComponent } from "@/kx/templates/footer-wordmark/component";
 
@@ -85,8 +87,8 @@ export default function HomePage() {
             ja: ["魂のある", "ソフトウェアを", "あなたの言葉で。"],
           },
           sub: {
-            es: "Diseñamos y desarrollamos aplicaciones web y móviles que cargan con los valores de tu marca. Sin plantillas. Sin atajos. Sin software de catálogo.",
-            en: "We design and build web and mobile applications that carry your brand's values. No templates. No shortcuts. No off-the-shelf software.",
+            es: "Diseñamos y desarrollamos aplicaciones web y móviles que cargan con los valores de tu marca. Sin plantillas, sin atajos y sin software de catálogo.",
+            en: "We design and build web and mobile applications that carry your brand's values. No templates, no shortcuts and no off-the-shelf software.",
             ja: "ブランドの価値を体現するウェブ・モバイルアプリケーションを設計・開発します。テンプレートなし、近道なし、既製品なし。",
           },
           cta1: { es: "Cuéntanos tu idea", en: "Tell us your idea", ja: "アイデアを聞かせて" },
@@ -275,25 +277,25 @@ export default function HomePage() {
           includesLabel: { es: "Todo dentro", en: "All in", ja: "月額に含まれるもの" },
           feats: {
             es: [
-              "DISEÑO Y DESARROLLO — tu web o tu app desde cero, hecha a mano",
-              "HOSTING — incluido, rápido y seguro",
-              "MANTENIMIENTO — técnico y al día, sin que lo pidas",
-              "SOPORTE — personas reales, no un ticket al vacío",
-              "EVOLUCIÓN — mejoras continuas; no la dejamos quieta",
+              "DISEÑO Y DESARROLLO: tu web o tu app desde cero, hecha a mano",
+              "HOSTING: incluido, rápido y seguro",
+              "MANTENIMIENTO: técnico y al día, sin que lo pidas",
+              "SOPORTE: te atiende una persona real",
+              "EVOLUCIÓN: la seguimos mejorando después de publicarla",
             ],
             en: [
-              "DESIGN & BUILD — your site or app from scratch, by hand",
-              "HOSTING — included, fast and secure",
-              "MAINTENANCE — kept technically current, without you having to ask",
-              "SUPPORT — real people, not a ticket into the void",
-              "EVOLUTION — continuous improvements; we don't leave it sitting still",
+              "DESIGN & BUILD: your site or app from scratch, by hand",
+              "HOSTING: included, fast and secure",
+              "MAINTENANCE: kept technically current, without you having to ask",
+              "SUPPORT: a real person answers you",
+              "EVOLUTION: we keep improving it after launch",
             ],
             ja: [
-              "デザイン・開発 — ゼロから手作りで構築します",
-              "ホスティング — 高速で安全な環境を含みます",
-              "保守 — ご依頼がなくても、技術面を常に最新に保ちます",
-              "サポート — 担当者が直接対応します",
-              "改善 — 公開後も継続的に手を入れていきます",
+              "デザイン・開発：ゼロから手作りで構築します",
+              "ホスティング：高速で安全な環境を含みます",
+              "保守：ご依頼がなくても、技術面を常に最新に保ちます",
+              "サポート：担当者が直接対応します",
+              "改善：公開後も継続的に手を入れていきます",
             ],
           },
           featsCloser: {
@@ -420,6 +422,7 @@ export default function HomePage() {
                 en: "Cofounder · Alea Las Palmas",
                 ja: "共同創業者 · Alea Las Palmas",
               },
+              logo: { src: "/voices/alea.webp", alt: "Alea Las Palmas" },
             },
           ],
         }}
@@ -529,6 +532,29 @@ export default function HomePage() {
         node={stubNode("about", "team-grid")}
       />
 
+      <SponsorBandComponent
+        props={{
+          eyebrow: { es: "Patrocinios", en: "Sponsorship", ja: "協賛" },
+          title: {
+            es: "¿Organizas un evento en Gran Canaria?",
+            en: "Organising an event in Gran Canaria?",
+            ja: "グラン・カナリアでイベントを開催しますか？",
+          },
+          body: {
+            es: "Apoyamos eventos de la isla: tecnología, emprendimiento, cultura o comunidad. Cuéntanos qué preparas y vemos juntos cómo podemos ayudar.",
+            en: "We support events on the island: tech, entrepreneurship, culture or community. Tell us what you're planning and we'll see how we can help.",
+            ja: "島のイベントを応援しています。テクノロジー、起業、文化、コミュニティなど。企画を教えていただければ、どのように協力できるか一緒に考えます。",
+          },
+          kinds: {
+            es: ["Tecnología", "Emprendimiento", "Cultura", "Comunidad"],
+            en: ["Tech", "Entrepreneurship", "Culture", "Community"],
+            ja: ["テクノロジー", "起業", "文化", "コミュニティ"],
+          },
+          ctaLabel: { es: "Cuéntanos tu evento", en: "Tell us about your event", ja: "イベントについて教える" },
+          need: SPONSOR_NEED_ES,
+        }}
+        node={stubNode("sponsor-band", "sponsor-band")}
+      />
       <FaqComponent
         props={{
           title: {

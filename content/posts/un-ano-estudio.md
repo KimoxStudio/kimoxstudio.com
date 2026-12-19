@@ -18,7 +18,7 @@ excerpt:
   ja: "実際の売上、高くついた失敗、受けた案件と断った案件、そしてもうテンプレートに戻らない理由。"
 body:
     es: |
-        Hace doce meses cerramos el primer contrato como estudio independiente. Hoy escribimos este informe anual porque nos lo prometimos: si íbamos a hacer las cosas a nuestra manera, al menos lo contaríamos sin maquillaje. No es un post motivacional. Es un balance, con cifras reales y errores que aún escuecen.
+        Hace doce meses cerramos el primer contrato como estudio independiente. Hoy escribimos este informe anual porque nos lo prometimos: si íbamos a hacer las cosas a nuestra manera, al menos lo contaríamos sin maquillaje. Lo que sigue es un balance, con cifras reales y errores que aún escuecen.
 
         Durante el año hemos aprendido más de lo que esperábamos, sobre todo en lo que no se ve: cómo se redacta un presupuesto, cuándo decir que no, cómo cobrar sin sentirse mal, y cuánto cuesta cada hora que no facturamos. Lo resumimos aquí en tres bloques: las cifras, las cicatrices, y lo que volveríamos a hacer exactamente igual.
 
@@ -36,7 +36,7 @@ body:
 
         Para el año dos, las prioridades están claras: introducir retainers de mantenimiento desde la propuesta inicial, subir tarifas en los proyectos que requieren más investigación, y rechazar antes los encargos que no encajan. Menos proyectos, mejor elegidos, mejor cobrados.
     en: |
-        Twelve months ago we signed our first contract as an independent studio. Today we are writing this yearly report because we promised ourselves we would: if we were going to do things our own way, the least we could do is tell the story without makeup. This is not a motivational post. It is a balance sheet, with real numbers and mistakes that still sting a little.
+        Twelve months ago we signed our first contract as an independent studio. Today we are writing this yearly report because we promised ourselves we would: if we were going to do things our own way, the least we could do is tell the story without makeup. What follows is a balance sheet, with real numbers and mistakes that still sting a little.
 
         Over the year we have learned more than we expected, mostly in the things nobody sees: how to write a proposal, when to say no, how to charge without feeling bad about it, and how much every unbilled hour actually costs. We have organised it in three blocks: the numbers, the scars, and the things we would do exactly the same way again.
 
@@ -54,7 +54,7 @@ body:
 
         For year two the priorities are clear: introduce maintenance retainers from the initial proposal, raise rates on projects that require more research, and turn down sooner the work that does not fit. Fewer projects, better chosen, better priced.
     ja: |
-        12ヶ月前、私たちは独立スタジオとして最初の契約を結びました。今日この年次報告を書いているのは、自分たちに約束したからです。自分たちのやり方で進めると決めたなら、せめてその過程を化粧せずに語ろう、と。これはモチベーションを上げるための記事ではありません。実際の数字と、まだ少し痛む失敗が並んだ、ただの収支報告です。読みやすくはないかもしれませんが、誠実ではあるはずです。
+        12ヶ月前、私たちは独立スタジオとして最初の契約を結びました。今日この年次報告を書いているのは、自分たちに約束したからです。自分たちのやり方で進めると決めたなら、せめてその過程を化粧せずに語ろう、と。以下は、実際の数字と、まだ少し痛む失敗が並んだ収支報告です。読みやすくはないかもしれませんが、誠実ではあるはずです。
 
         この一年で、想像していたよりもずっと多くのことを学びました。特に、表からは見えない部分でです。見積もりの書き方、断るべきタイミング、罪悪感を持たずに請求する方法、そして請求できなかった一時間あたりの本当のコスト。書類仕事は派手ではありませんが、ここを軽く見るとあっという間に体力と利益が削られていきます。一年分の学びを三つのブロックに整理しました。数字、傷跡、そしてまったく同じようにもう一度やるであろうこと。最後に来年の優先事項を短く添えます。
 

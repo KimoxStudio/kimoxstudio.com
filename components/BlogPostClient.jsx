@@ -138,7 +138,7 @@ export default function BlogPostClient({ post, hideLangSwitch }) {
             <div>{t(I.footer.rights, lang)}</div>
             <div style={{ display: 'flex', gap: 24 }}>
               <a href={`mailto:${I.meta.email}`}>{I.meta.email}</a>
-              <Link href={localePath(lang, '/')}>Home</Link>
+              <Link href={localePath(lang, '/')} prefetch={false}>Home</Link>
             </div>
           </div>
         </div>

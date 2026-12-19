@@ -30,7 +30,7 @@ export function EntryComponent({ props }: TemplateRenderProps<Props>) {
             data-part="description"
             style={{ marginLeft: "0.5rem", opacity: 0.75 }}
           >
-            — {props.description}
+            · {props.description}
           </span>
         ) : null}
         {props.tag ? (

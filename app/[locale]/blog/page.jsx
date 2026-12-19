@@ -7,17 +7,17 @@ import BlogClient from '@/components/BlogClient';
 // names Las Palmas and the pricing article for local searches.
 const META = {
   es: {
-    title: 'Blog de diseño y desarrollo web en Las Palmas — Kimox Studio',
+    title: 'Blog de diseño y desarrollo web en Las Palmas | Kimox Studio',
     description:
       'Cuaderno de un estudio de Las Palmas de Gran Canaria: cuánto cuesta una página web, notas técnicas sobre desarrollo web, SEO, diseño de producto y migraciones.',
   },
   en: {
-    title: 'Web Development & SEO Blog — Kimox Studio',
+    title: 'Web Development & SEO Blog | Kimox Studio',
     description:
       "The studio's notebook: technical notes on web development, SEO, product design and migrations.",
   },
   ja: {
-    title: 'ウェブ開発とSEOのブログ — Kimox Studio',
+    title: 'ウェブ開発とSEOのブログ | Kimox Studio',
     description:
       'スタジオのノート: ウェブ開発、SEO、プロダクトデザイン、移行に関する技術メモ。',
   },

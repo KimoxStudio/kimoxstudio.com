@@ -8,6 +8,7 @@ import { submitContact } from "@/app/actions/contact";
 import { normalizePhone } from "@/lib/phone";
 import { track } from "@vercel/analytics";
 import { trackAdsConversion } from "@/lib/cookie-consent";
+import { CONTACT_NEED_EVENT, SPONSOR_NEED_ES } from "@/lib/contact-need";
 import { useEffect, useId, useMemo, useRef, useState, useTransition } from "react";
 import type { z } from "zod";
 import type { contactSectionSchema } from "./schema";
@@ -118,6 +119,24 @@ export function ContactSectionComponent({ props }: TemplateRenderProps<Props>) {
     formRef.current?.querySelector<HTMLElement>("[data-step-title]")?.focus();
   }, [step, status.state === "sent"]);
 
+  // A sponsorship request has no budget: skip that question.
+  const skipsBudget = (i: number | null) => i != null && props.needs.es[i] === SPONSOR_NEED_ES;
+
+  // Another section (the sponsorship band) can open the form with a need chosen.
+  useEffect(() => {
+    const onNeed = (e: Event) => {
+      const i = props.needs.es.indexOf((e as CustomEvent<string>).detail);
+      if (i < 0) return;
+      setNeedIdx(i);
+      setBudgetIdx(null);
+      setStatus({ state: "idle", error: null });
+      moved.current = true;
+      setStep(skipsBudget(i) ? 2 : 1);
+    };
+    window.addEventListener(CONTACT_NEED_EVENT, onNeed);
+    return () => window.removeEventListener(CONTACT_NEED_EVENT, onNeed);
+  }, [props.needs.es]);
+
   const goTo = (next: number) => {
     moved.current = true;
     if (next > step) track("contact_step", { step: next + 1 });
@@ -157,7 +176,7 @@ export function ContactSectionComponent({ props }: TemplateRenderProps<Props>) {
         const result = await submitContact(null, formData);
         if (result?.ok) {
           track("contact_sent", { channel });
-          if (result.mode === "sent") trackAdsConversion();
+          if (result.mode === "sent" && !skipsBudget(needIdx)) trackAdsConversion();
           moved.current = true;
           setStatus({ state: "sent", error: null });
         } else {
@@ -290,7 +309,7 @@ export function ContactSectionComponent({ props }: TemplateRenderProps<Props>) {
                   {resolveLocalized(stepTitles[step], lang, "es")}
                 </h3>
                 {step === 0 &&
-                  chips(needs, needIdx, (i) => { setNeedIdx(i); goTo(1); }, "needs", titleId)}
+                  chips(needs, needIdx, (i) => { setNeedIdx(i); setBudgetIdx(null); goTo(skipsBudget(i) ? 2 : 1); }, "needs", titleId)}
                 {step === 1 && (
                   <>
                     {chips(budgets, budgetIdx, (i) => { setBudgetIdx(i); goTo(2); }, "budgets", titleId)}
@@ -361,7 +380,7 @@ export function ContactSectionComponent({ props }: TemplateRenderProps<Props>) {
                       <span className="note">{UI.note[lang]}</span>
                     </div>
                     <div className="step-nav">
-                      <button type="button" className="step-link" onClick={() => goTo(1)}>
+                      <button type="button" className="step-link" onClick={() => goTo(skipsBudget(needIdx) ? 0 : 1)}>
                         {UI.back[lang]}
                       </button>
                     </div>

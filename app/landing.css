@@ -240,6 +240,50 @@
     .kit-digital-band .btn-primary { flex: none; white-space: nowrap; }
     .kit-digital-band .btn-primary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 
+    /* ── Sponsorship band (event organisers → contact form) ───── */
+    .sponsor-band {
+      padding: 56px 0;
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+    }
+    .sponsor-band .sb-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 32px;
+      padding-left: 24px;
+      border-left: 3px solid var(--orange);
+    }
+    .sponsor-band .sb-text { max-width: 720px; }
+    .sponsor-band .sb-eyebrow {
+      display: block; margin-bottom: 8px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 11px; letter-spacing: .14em; text-transform: uppercase;
+      color: var(--orange); font-weight: 600;
+    }
+    .sponsor-band h2 {
+      font-family: "Familjen Grotesk", sans-serif;
+      font-weight: 700; font-size: clamp(24px, 3vw, 36px);
+      line-height: 1.1; letter-spacing: -0.03em;
+      color: var(--ink); margin: 0 0 12px;
+      text-wrap: balance;
+    }
+    .sponsor-band p {
+      font-family: "Familjen Grotesk", sans-serif;
+      font-size: 18px; line-height: 1.45; color: var(--ink-2); margin: 0;
+    }
+    .sponsor-band .sb-kinds {
+      display: flex; flex-wrap: wrap; gap: 8px;
+      list-style: none; margin: 20px 0 0; padding: 0;
+    }
+    .sponsor-band .sb-kinds li {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 12px; letter-spacing: .06em; text-transform: uppercase;
+      color: var(--ink-2);
+      border: 1px solid var(--rule);
+      padding: 4px 10px;
+    }
+    .sponsor-band .btn-primary { flex: none; white-space: nowrap; }
+    .sponsor-band .btn-primary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
     /* ── Manifesto poster ───── */
     .manifesto .grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 80px; align-items: start; }
     .manifesto .body p {
@@ -945,17 +989,18 @@
       color: var(--ink);
     }
     .t-meta {
-      display: grid; grid-template-columns: 48px 1fr;
+      display: grid; grid-template-columns: 1fr;
       gap: 14px; align-items: center;
       font-family: "IBM Plex Mono", monospace; font-size: 12px;
       padding-top: 22px; border-top: 1px solid var(--rule);
     }
-    .t-meta .avatar {
-      width: 48px; height: 48px;
-      background: var(--orange); color: var(--bg);
-      display: flex; align-items: center; justify-content: center;
-      font-family: "Familjen Grotesk", sans-serif;
-      font-weight: 700; font-size: 18px;
+    .t-meta:has(.t-logo) { grid-template-columns: 1fr auto; }
+    .t-meta .t-logo {
+      width: 64px; height: 64px;
+      background-color: var(--ink-2);
+      opacity: .45;
+      -webkit-mask: var(--logo) center / contain no-repeat;
+      mask: var(--logo) center / contain no-repeat;
     }
     .t-meta .name { color: var(--ink); font-weight: 600; font-size: 14px; letter-spacing: 0; font-family: "Familjen Grotesk", sans-serif; }
     .t-meta .role { color: var(--ink-3); display: block; margin-top: 2px; }
@@ -1544,6 +1589,9 @@
       .kit-digital-band { padding: 32px 0; }
       .kit-digital-band .kdb-inner { flex-direction: column; align-items: stretch; gap: 24px; }
       .kit-digital-band .btn-primary { justify-content: center; min-height: 44px; }
+      .sponsor-band { padding: 40px 0; }
+      .sponsor-band .sb-inner { flex-direction: column; align-items: stretch; gap: 24px; padding-left: 16px; }
+      .sponsor-band .btn-primary { justify-content: center; min-height: 44px; }
       .web-service .ws-price .pnote { font-size: 16px; }
       .web-service .ws-stage { aspect-ratio: 4 / 3; }
       .web-service .ws-illu .wsi-draw { stroke-width: 2px; }

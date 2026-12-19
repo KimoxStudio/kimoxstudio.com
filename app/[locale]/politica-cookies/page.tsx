@@ -12,7 +12,7 @@ import { requireSpanish } from "../_shared/service-page";
 // banner is gated (lib/cookie-consent.ts); drop `robots` and add it to the
 // sitemap (app/sitemap.js) when the banner launches.
 export const metadata: Metadata = {
-  title: "Política de cookies — Kimox Studio",
+  title: "Política de cookies | Kimox Studio",
   description: "Qué cookies usa kimoxstudio.com, para qué sirven y cómo cambiar tu elección.",
   robots: { index: false, follow: false },
 };

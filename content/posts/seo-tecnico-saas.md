@@ -13,9 +13,9 @@ title:
   en: "Technical SEO for SaaS: 12 things no plugin is going to do for you."
   ja: "SaaS向けテクニカルSEO: プラグインではできない12のこと。"
 excerpt:
-  es: "El SEO no es marketing pegado al final. Es arquitectura. Aquí van las decisiones que tomamos antes de la primera línea de código."
-  en: "SEO isn't marketing bolted on at the end. It's architecture. Here are the decisions we make before line one of code."
-  ja: "SEOは後付けのマーケティングではなく、アーキテクチャです。最初の1行を書く前の判断を紹介します。"
+  es: "El SEO es parte de la arquitectura. Aquí van las decisiones que tomamos antes de la primera línea de código."
+  en: "SEO is part of the architecture. Here are the decisions we make before line one of code."
+  ja: "SEOはアーキテクチャの一部です。最初の1行を書く前の判断を紹介します。"
 body:
   es: |
     El SEO técnico de un SaaS no se arregla instalando un plugin la semana antes del lanzamiento. Se decide en la pizarra, cuando todavía estamos discutiendo si una ruta es pública o vive detrás del login. Nosotros tratamos el SEO como una capa de arquitectura: si la base está torcida, ninguna meta-description te va a salvar. Aquí van las doce cosas que revisamos antes, durante y después de escribir la primera línea de código.
@@ -51,7 +51,7 @@ body:
     Indexability and crawl:
 
     1. We pick the rendering strategy case by case: SSR for pages that change per user, SSG for landings and static content, ISR when the volume makes full regeneration on every deploy a waste.
-    2. We treat query parameters as second-class citizens: canonical tag pointing to the clean URL whenever `?utm`, `?ref` or table filters don't actually change the content.
+    2. We treat query parameters as second-class citizens: canonical tag pointing to the clean URL whenever `?utm`, `?ref` or table filters don't change the content.
     3. We separate what should not be crawled from what should not be indexed: `robots.txt` to save crawl budget on `/api`, `/admin` or assets, and `noindex` via HTTP headers for pages we want Google to visit but not display.
     4. We turn orphan 404s with real traffic into 410s when the URL is gone for good, and 301s when a clear equivalent exists; leaving indefinite 404s is gifting negative signal.
 
