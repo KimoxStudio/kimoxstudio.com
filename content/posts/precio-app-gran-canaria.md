@@ -1,6 +1,7 @@
 ---
 slug: "precio-app-gran-canaria"
 date: "2026-12-16"
+updated: "2026-12-20"
 read_time: "5 min"
 glyph: "APP"
 featured: false
@@ -9,7 +10,7 @@ category:
 title:
   es: "Cuánto cuesta una app en Gran Canaria: web o móvil."
 excerpt:
-  es: "En Kimox Studio, una app web cuesta desde 1.500 € en pago único o 120 €/mes, sin IGIC; las apps móviles para iOS y Android se presupuestan a medida según lo que tengan que hacer."
+  es: "En Kimox Studio, una app web cuesta desde 1.500 € en pago único o 120 €/mes, sin IGIC. Las apps móviles para iOS y Android se presupuestan a medida."
 body:
   es: |
     **En resumen**
