@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import "../../landing.css";
 import "../../service.css";
 import ServiceNav from "@/components/ServiceNav";
@@ -6,16 +5,15 @@ import type { PageNode } from "@/kx/template-types";
 import { FooterWordmarkComponent } from "@/kx/templates/footer-wordmark/component";
 import { CONTACT_EMAIL } from "@/lib/urls";
 import { FOOTER_PROPS } from "../_shared/content";
-import { requireSpanish } from "../_shared/service-page";
+import { requireSpanish, serviceMetadata } from "../_shared/service-page";
 
-// Spanish-only cookie policy. noindex and out of the sitemap while the consent
-// banner is gated (lib/cookie-consent.ts); drop `robots` and add it to the
-// sitemap (app/sitemap.js) when the banner launches.
-export const metadata: Metadata = {
-  title: "Política de cookies | Kimox Studio",
-  description: "Qué cookies usa kimoxstudio.com, para qué sirven y cómo cambiar tu elección.",
-  robots: { index: false, follow: false },
-};
+// Spanish-only cookie policy, linked from the consent banner and listed in
+// app/sitemap.js.
+export const generateMetadata = serviceMetadata(
+  "/politica-cookies",
+  "Política de cookies | Kimox Studio",
+  "Qué cookies usa kimoxstudio.com, para qué sirven y cómo cambiar tu elección.",
+);
 
 const node: PageNode = { id: "footer", template: "footer-wordmark", props: {} };
 

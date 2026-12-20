@@ -28,6 +28,7 @@ export default function sitemap() {
       changeFrequency: 'monthly',
       priority: 0.9,
     })),
+    { url: localeUrl('es', '/politica-cookies'), changeFrequency: 'yearly', priority: 0.2 },
     ...perLocale('/blog', {
       lastModified: latestPostDate,
       changeFrequency: 'weekly',
