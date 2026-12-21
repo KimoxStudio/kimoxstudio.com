@@ -34,7 +34,7 @@ const CONTENT: ServiceContent = {
       body: "Conectamos tu app con pagos, APIs y modelos de lenguaje cuando aportan algo de verdad.",
     },
     {
-      title: "Diseño y desarrollo juntos",
+      title: "Diseño y programación a medida",
       body: "El mismo equipo diseña la interfaz y escribe el código, así no se pierde nada por el camino.",
     },
     {

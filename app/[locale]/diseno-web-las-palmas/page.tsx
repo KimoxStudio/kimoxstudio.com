@@ -99,8 +99,8 @@ const CONTENT: ServiceContent = {
       a: "Sí. Una tienda online, como una web con panel propio, empieza en 1.500 € en pago único o 120 €/mes, sin IGIC. El precio final depende de sus funcionalidades, y te lo decimos antes de empezar.",
     },
     {
-      q: "¿Hacéis webs en WordPress?",
-      a: "Normalmente programamos la web a medida con Next.js, que da webs más rápidas. Si ya tienes un WordPress o lo necesitas, también trabajamos con él.",
+      q: "¿Hacéis páginas web en WordPress?",
+      a: "Normalmente programamos la web a medida con Next.js, que da webs más rápidas. Si necesitas WordPress, también trabajamos con él. Y si ya tienes una web en WordPress, la revisamos y te decimos si conviene mantenerla o migrarla a otra tecnología.",
     },
     {
       q: "Ya tengo una web. ¿Podéis rehacerla o mantenerla?",
