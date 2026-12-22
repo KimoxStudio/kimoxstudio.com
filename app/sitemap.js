@@ -28,7 +28,13 @@ export default function sitemap() {
       changeFrequency: 'monthly',
       priority: 0.9,
     })),
-    { url: localeUrl('es', '/politica-cookies'), changeFrequency: 'yearly', priority: 0.2 },
+    // lastModified: the day the page stopped carrying noindex.
+    {
+      url: localeUrl('es', '/politica-cookies'),
+      lastModified: new Date('2026-12-21'),
+      changeFrequency: 'yearly',
+      priority: 0.2,
+    },
     ...perLocale('/blog', {
       lastModified: latestPostDate,
       changeFrequency: 'weekly',

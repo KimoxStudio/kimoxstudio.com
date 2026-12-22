@@ -17,6 +17,16 @@ export function generateStaticParams() {
   return getAllProjects().map((p) => ({ slug: p.slug }));
 }
 
+// <title>: name plus the localized category, so each locale gets its own title
+// and it says what the project is. Like blog posts, the brand is only appended
+// when the result still fits a search snippet.
+const TITLE_MAX = 60;
+function projectTitle(project, locale) {
+  const bare = `${project.name}: ${pick(project.category, locale)}`;
+  const branded = `${bare} | ${SITE_NAME}`;
+  return branded.length <= TITLE_MAX ? branded : bare;
+}
+
 export async function generateMetadata({ params }) {
   const { locale, slug } = await params;
   const project = getProject(slug);
@@ -24,7 +34,7 @@ export async function generateMetadata({ params }) {
   return buildMetadata({
     locale,
     path: `/projects/${project.slug}`,
-    title: `${project.name} | ${SITE_NAME}`,
+    title: projectTitle(project, locale),
     description: pick(project.body, locale),
   });
 }
