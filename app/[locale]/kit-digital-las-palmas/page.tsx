@@ -76,6 +76,7 @@ const CONTENT: ServiceContent = {
       "Kimox Studio tiene su base en Las Palmas de Gran Canaria. Hemos hecho webs para negocios de la ciudad como la Cafetería Bonita Vida, en el barrio de Schamann, o el centro Patri Santana Estética.",
       "El reparto es sencillo: nosotros diseñamos y programamos, y el agente digitalizador se ocupa de la ayuda. Y si no la consigues o no quieres esperar, puedes empezar igualmente en pago único o con cuota mensual.",
     ],
+    links: [{ href: "/blog/fin-kit-digital-web", label: "¿Se acaba tu Kit Digital? Qué pasa con tu web y cuánto cuesta mantenerla" }],
   },
   projectsTitle: "Webs que hemos hecho.",
   projects: ["bonitavida", "patri-santana"],
@@ -100,6 +101,10 @@ const CONTENT: ServiceContent = {
     {
       q: "¿Tengo que pagar algo por apuntarme?",
       a: "No. Apuntarte a la lista de aviso es gratis y no te compromete a nada.",
+    },
+    {
+      q: "¿Qué pasa con mi web cuando se acaba el Kit Digital?",
+      a: "Las bases cubren 12 meses de servicio y un mínimo de 12 meses de alojamiento, y el dominio es tuyo. Después, el alojamiento y el mantenimiento se pagan aparte: puedes seguir con tu proveedor, llevar la web a otro o rehacerla. En Kimox Studio, rehacerla empieza en 500 € u 80 €/mes, sin IGIC.",
     },
     {
       q: "¿Puedo hacer la web ya, sin esperar a la ayuda?",
