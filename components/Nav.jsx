@@ -222,13 +222,16 @@ export default function Nav({
     activeSection === section || (section === 'work' && activeWork) ? 'active' : undefined;
   // The Spanish home is a plain <a>: it is served by a rewrite of `/`, and
   // next/link's prefetch of it answered 404 (Lighthouse, 17/12/2026).
+  // A link to the page already open is not prefetched: /blog and
+  // /kit-digital-las-palmas re-downloaded themselves on every visit
+  // (~7-8 KB, Lighthouse 24/12/2026).
   const HomeOrAnchor = ({ href, children, ...rest }) =>
     mode === 'landing' || href === '/' || href.startsWith('/#') ? (
       <a href={href} {...rest}>
         {children}
       </a>
     ) : (
-      <Link href={href} {...rest}>
+      <Link href={href} prefetch={href === pathname ? false : null} {...rest}>
         {children}
       </Link>
     );
