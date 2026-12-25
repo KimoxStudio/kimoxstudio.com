@@ -6,7 +6,7 @@ const PATH = "/desarrollo-apps-las-palmas";
 export const generateMetadata = serviceMetadata(
   PATH,
   "Desarrollo de apps móviles y web en Las Palmas | Kimox Studio",
-  "Desarrollo de aplicaciones web y móviles a medida en Las Palmas de Gran Canaria: iOS, Android y web. Apps web desde 1.500 € o 120 €/mes. Respuesta en 24 h.",
+  "Desarrollo de apps y software a medida en Las Palmas de Gran Canaria: iOS, Android y web. Apps web desde 1.500 € o 120 €/mes. Respuesta en 24 h.",
 );
 
 const CONTENT: ServiceContent = {
@@ -78,6 +78,10 @@ const CONTENT: ServiceContent = {
     {
       q: "¿Cuánto cuesta una app en Gran Canaria?",
       a: "En Kimox Studio, estudio de Las Palmas de Gran Canaria, una aplicación web empieza en 1.500 € en pago único o 120 €/mes, sin IGIC. Las apps móviles, los SaaS y las plataformas más complejas se presupuestan a medida según sus funcionalidades.",
+    },
+    {
+      q: "¿Hacéis programación a medida para empresas?",
+      a: "Sí. En Kimox Studio programamos aplicaciones web a medida para gestionar las reservas, los clientes o los procesos internos de tu negocio. Empiezan en 1.500 € en pago único o 120 €/mes, sin IGIC, y el precio final depende de sus funcionalidades.",
     },
     {
       q: "¿Hacéis aplicaciones móviles para iOS y Android?",
