@@ -1,7 +1,7 @@
 ---
 slug: "wordpress-o-web-a-medida"
 date: "2026-12-01"
-updated: "2026-12-15"
+updated: "2026-12-26"
 read_time: "6 min"
 glyph: "WP"
 featured: false
@@ -56,7 +56,7 @@ body:
 
     Con la cuota mensual, el precio cubre el diseño y el desarrollo, el hosting, el mantenimiento técnico, el soporte y las mejoras. Hay un compromiso mínimo al empezar, porque la web se construye desde cero; después sigues mes a mes. En [cuánto cuesta una página web en Gran Canaria](/blog/precio-pagina-web-gran-canaria) explicamos qué sube el precio y cómo se suma el IGIC.
 
-    Si ya tienes un WordPress, también lo mantenemos o lo migramos a otra tecnología (en [WordPress → headless](/blog/wordpress-headless) contamos cómo lo hacemos paso a paso). El precio depende del estado en que esté la web, así que primero la revisamos.
+    Si ya tienes un WordPress, también lo mantenemos o lo migramos a otra tecnología (en [WordPress → headless](/blog/wordpress-headless) contamos cómo lo hacemos paso a paso). El precio depende del estado en que esté la web, así que primero la revisamos. Si te la hicieron con el Kit Digital y se acaba el año incluido, en [qué pasa con tu web cuando se acaba el Kit Digital](/blog/fin-kit-digital-web) explicamos qué es tuyo y qué caminos tienes.
 
     ## Cinco preguntas para decidir
 

@@ -1,7 +1,7 @@
 ---
 slug: "precio-pagina-web-gran-canaria"
 date: "2026-11-22"
-updated: "2026-12-19"
+updated: "2026-12-26"
 read_time: "5 min"
 glyph: "EUR"
 featured: false
@@ -42,7 +42,7 @@ body:
     - **¿Entra gente con usuario y contraseña?** En cuanto hay usuarios, datos guardados o un panel para que tú cambies el contenido, pasas de una landing a una web con base de datos y panel.
     - **¿En cuántos idiomas?** Si vendes al turismo, puede que necesites la web en español, en inglés o en otros idiomas, cada uno bien indexado en Google. Cada idioma es otra versión de cada página que hay que preparar y mantener.
     - **¿Con qué se conecta?** Reservas, pagos, una API externa o un modelo de lenguaje. Cada integración se diseña, se programa y se prueba por separado.
-    - **¿Partes de cero o ya tienes web?** También mantenemos webs existentes, las migramos a otra tecnología o refactorizamos su código. Lo que cuesta depende del estado en que esté.
+    - **¿Partes de cero o ya tienes web?** También mantenemos webs existentes, las migramos a otra tecnología o refactorizamos su código. Lo que cuesta depende del estado en que esté. Si tu web la pagó el Kit Digital y se acaba el año incluido, en [qué pasa con tu web cuando se acaba el Kit Digital](/blog/fin-kit-digital-web) explicamos qué es tuyo y cuánto cuesta mantenerla.
 
     Hay cosas que no suben el precio porque van siempre: el diseño a medida, el SEO técnico (estructura, metadatos, datos estructurados, sitemap y velocidad), una web que cargue rápido en el móvil y el contacto a un toque, sea por teléfono, WhatsApp, formulario o reservas.
 
